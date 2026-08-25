@@ -1,0 +1,346 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost,supplier,discontinued
+P-772 ,Cascade Binder Series 3,office supplies,BINDERS,55.69,39.79,Globex,TRUE
+P-616,ДРАКО LAPTOP LITE,Tech,Laptops,7.04,4.85,Soylent Corp,TRUE
+P-637,Pinnacle Accessorie Pro,technology,Accessories,$1541.29,1048.50,,FALSE
+p-782,Pinnacle Binder X200,office supplies,BINDERS,175.81,86.49,umbrella ltd,no
+P-593,Ironclad Paper Pro  ,office supplies,PAPER,29.04,22.74,Umbrella Ltd,no
+p-606,Solstice Binder X200,OFFICE SUPPLIES,binders,224.75,129.06,NULL,Y
+P-687,Ironclad Bookcase Plus,FURNITURE,bookcases,134.14,$92.28,umbrella ltd,1
+P-742,  Solstice Bookcase 2000,furniture,Bookcases,6.74,3.21,Initech,0
+P-576 ,Ironclad Binder Mini,office supplies,BINDERS,368.75,250.22,Soylent Corp,Y
+p-565,Solstice Storage Ultra,Office Supplies,storage,$102.12,$70.56,globex,TRUE
+p-550,Acme Paper Mini,office supplies,Paper,53.04,  36.98 ,INITECH,Y
+P-799 ,BlueOak Accessorie Elite,Tech,Accessories,25.45,  18.69 ,NULL,TRUE
+P-717,Драко Paper Elite,Office-Supplies,paper,221.66,134.07,globex,
+P-730 ,Ironclad Binder Elite,office supplies,BINDERS,134.35,$71.52,,1
+p-509,Ironclad Bookcase Mini,furniture,Book Cases,USD 86.93,$39.14,umbrella ltd,
+P-668,Cascade Table Mini,furniture,TABLES,1594.60,USD 911.11,Umbrella Ltd,Y
+p-812,BlueOak Bookcase 2000,Furniture,bookcases,-191.95,130.43,Umbrella Ltd,yes
+P-510,Pinnacle Binder Max,Office-Supplies,Binders,,30.35,globex,N
+p-758,Vertex Binder Ultra  ,OFFICE SUPPLIES,BINDERS,24.34,$11.53,INITECH,yes
+P-640 ,Meridian Table Mini,furnishings,tables,5.28,3.06,,no
+P-698 ,Acme Storage 2000,office supplies,STORAGE,USD 222.77,102.85,INITECH,1
+P-581,Kestrel Paper Ultra,Office Supplies,PAPER,155.59,122.50,Initech,Y
+p-635,Драко Chair 2000,furnishings,Chairs,23.16,16.03,Globex,
+P-573,Zephyr Storage Ultra,Office Supplies,STORAGE,$161.46,101.65,umbrella ltd,FALSE
+P-683,Драко Table Elite,Furniture,tables,155.67,70.33,Soylent Corp,0
+P-718 ,Драко Phone 2000,technology,PHONES,77.09,$54.14,globex,yes
+P-596 ,Драко Chair Pro  ,furnishings,Chairs,  28.63 ,$15.47,globex,
+p-765, BlueOak Bookcase Max ,furniture,Book Cases,26.23,13.68,Soylent Corp,yes
+P-544,  Solstice Phone Plus,technology,phones,220.27,  143.41 ,NULL,1
+P-607 ,Pinnacle Chair Max,Furniture,Chairs,214.91,158.73,Globex,0
+P-644 ,Zephyr Binder Series 3,office supplies,Binders,37.07,26.93,INITECH,TRUE
+p-563,Vertex Paper 2000,Office Supplies,paper,238.52,$190.67,globex,yes
+P-629,Acme Binder Series 3,OFFICE SUPPLIES,BINDERS,$998.69,784.36,umbrella ltd,0
+P-778,Meridian Storage Mini,Office Supplies,storage,35.74,27.71,NULL,FALSE
+P-728 ,Lumina Laptop Elite,TECHNOLOGY,Laptops,$173.51,129.35,INITECH,TRUE
+p-815,  Zephyr Storage Ultra,office supplies,Storage,190.86,132.36,Soylent Corp,
+p-715,Acme Table X200,FURNITURE,tables,16.61,  7.52 ,Soylent Corp,
+p-704,Zephyr Paper Elite,Office Supplies,Paper,237.14,176.41,INITECH,N
+p-731,Acme Laptop Mini,Technology,Laptops,10.06,USD 6.56,INITECH,Y
+p-783,Kestrel Bookcase Ultra,FURNITURE,bookcases,206.34,137.98,Umbrella Ltd,0
+P-653 ,  Kestrel Bookcase 2000,Furniture,bookcases,1352.73,$945.14,globex,yes
+p-798,Solstice Phone Pro,Technology,Phones,135.31,$69.07,globex,N
+P-789,Kestrel Chair Pro,furniture,Chairs,$9.35,7.27,Initech,TRUE
+P-712 ,Zephyr Accessorie Series 3,Technology,accessories,11.31,7.01,umbrella ltd,1
+P-531 ,  Cascade Phone Series 3,tech,Phones,USD 36.67,27.97,Soylent Corp,no
+P-543 ,Nordica Storage X200,OFFICE SUPPLIES,Storage,28.39,$19.68,NULL,0
+P-631 ,Nordica Paper Plus,Office-Supplies,Paper,990.90,448.30,Initech,FALSE
+P-579,Zephyr Laptop Pro,Technology,Computers,8.78,4.62,Soylent Corp,yes
+p-679,BlueOak Binder Plus,office supplies,BINDERS,37.29,19.48,NULL,TRUE
+P-553 ,Acme Laptop Max,TECHNOLOGY,laptops,  709.50 ,546.46,Soylent Corp,0
+P-611 ,Драко Storage Max,Office Supplies,Storage,$151.16,$100.15,NULL,Y
+p-710,Lumina Phone X200,Technology,phones,145.15,  70.18 ,NULL,1
+P-690,Драко Binder Pro,office supplies,binders,64.18,  49.49 ,Soylent Corp,yes
+P-810 ,Kestrel Chair X200,furniture,CHAIRS,$244.86,$183.81,Globex,TRUE
+P-604 ,Acme Phone X200,technology,phones,  11.51 ,9.02,Globex,TRUE
+p-791,Nordica Storage Plus,OFFICE SUPPLIES,storage,1373.96,$682.11,Globex,N
+P-759 ,Ironclad Accessorie Series 3,Tech,Accessories,232.51,153.90,Globex,no
+P-682 ,Nordica Paper Plus,Office-Supplies,paper,  21.77 ,13.06,NULL,no
+p-655,Драко Chair 2000,furniture,chairs,$83.42,45.01,Soylent Corp,FALSE
+P-711 ,Cascade Binder Series 3,office supplies,BINDERS,-188.12,,Initech,TRUE
+p-627,nordica binder pro,Office-Supplies,Binders,32.49,18.88,globex,no
+P-736 ,  Vertex Table Pro,FURNITURE,tables,$163.40,99.31,Umbrella Ltd,Y
+p-559,Kestrel Bookcase Ultra,FURNITURE,Book Cases,$10.71,8.50,globex,FALSE
+p-796,blueoak bookcase plus,Furniture,Bookcases,120.36,$78.08,INITECH,0
+p-520,ACME PAPER MAX  ,office supplies,Paper,USD 105.93,57.51,Umbrella Ltd,TRUE
+p-692,Nordica Table Max  ,furniture,TABLES,$690.00,427.03,,0
+P-764 ,NORDICA ACCESSORIE PLUS,Tech,Accessories,$641.88,$408.58,Initech,1
+p-679,BlueOak Binder Plus,office supplies,BINDERS,37.29,19.48,NULL,TRUE
+p-575,Zephyr Storage Plus,Office Supplies,Storage,428.48,USD 216.64,Umbrella Ltd,no
+P-670 ,  Pinnacle Binder Series 3,office supplies,BINDERS,1209.48,$905.64,Globex,N
+P-700 ,Cascade Storage 2000,Office-Supplies,STORAGE,27.27,19.65,Umbrella Ltd,N
+P-623, Lumina Chair Elite ,Furniture,CHAIRS,805.41,428.72,NULL,0
+p-667,Solstice Table Lite,FURNITURE,TABLES,770.25,,Soylent Corp,
+P-634 ,Acme Binder Elite  ,Office-Supplies,BINDERS,24.42,11.25,Globex,Y
+P-521,Solstice Chair Lite,Furniture,chairs,1123.76,665.07,Initech,
+P-527,Acme Phone 2000,Tech,phones,21.81,$15.76,umbrella ltd,TRUE
+p-817,Pinnacle Accessorie Max,technology,Accessories,41.77,23.00,NULL,N
+P-538,Meridian Binder Series 3,Office-Supplies,BINDERS,$1781.03,1263.99,Umbrella Ltd,1
+P-535,ironclad phone series 3,tech,PHONES,21.78,$12.69,Umbrella Ltd,FALSE
+P-675 ,Ironclad Phone Series 3  ,Technology,PHONES,$1464.88,"$1,078.67",Globex,N
+P-726,  Cascade Accessorie Lite,TECHNOLOGY,Accessories,27.73,,NULL,TRUE
+P-638 ,Ironclad Laptop Mini  ,tech,laptops,181.64,141.38,NULL,FALSE
+P-788,Solstice Paper Elite  ,office supplies,paper,$26.11,$15.38,globex,TRUE
+P-669,Acme Paper Max,Office-Supplies,PAPER,0,$95.45,Umbrella Ltd,yes
+P-658,kestrel table x200,furniture,Tables,1625.54,USD 1145.11,globex,1
+P-652,Zephyr Accessorie Elite,tech,accessories,87.62,$40.83,INITECH,no
+P-501 ,Ironclad Binder Ultra  ,Office-Supplies,BINDERS,USD 28.90,$13.31,Soylent Corp,Y
+p-506,Zephyr Binder Max,Office-Supplies,Binders,62.37,40.12,globex,TRUE
+P-682 ,Nordica Paper Plus,Office-Supplies,paper,  21.77 ,13.06,NULL,no
+P-617 ,Meridian Accessorie 2000,Technology,accessories,29.66,$14.34,Umbrella Ltd,
+P-542,Драко Laptop Elite  ,Technology,Computers,$91.13,68.49,Soylent Corp,
+p-599,Acme Paper Elite,Office Supplies,Paper,-70.30,USD 797.19,umbrella ltd,TRUE
+p-584,Nordica Chair Lite,Furniture,chairs,717.96,500.67,globex,1
+p-551,драко phone plus,TECHNOLOGY,phones,$523.20,299.92,globex,N
+P-799 ,BlueOak Accessorie Elite,Tech,Accessories,25.45,  18.69 ,NULL,TRUE
+p-807,Zephyr Chair 2000,FURNITURE,chairs,  21.89 ,USD 10.92,INITECH,N
+p-713,Nordica Phone Mini,TECHNOLOGY,phones,USD 19.98,10.66,INITECH,1
+p-724,Pinnacle Binder Plus,Office Supplies,BINDERS,24.98,$11.35,Soylent Corp,N
+p-663,Meridian Phone 2000,TECHNOLOGY,phones,57.22,USD 28.88,Globex,1
+p-647,Lumina Table X200,FURNITURE,Tables,USD 39.03,28.82,Initech,N
+P-608,BLUEOAK STORAGE PLUS,OFFICE SUPPLIES,STORAGE,$25.44,19.35,umbrella ltd,FALSE
+p-740,Vertex Paper Mini,office supplies,paper,693.75,355.38,Umbrella Ltd,FALSE
+P-684 ,Vertex Accessorie Elite,Tech,Accessories,USD 17.66,13.03,Soylent Corp,yes
+p-511,BlueOak Storage Pro,Office Supplies,STORAGE,1159.40,$861.42,Initech,TRUE
+p-524,Lumina Accessorie Max,tech,Accessories,$628.50,315.75,umbrella ltd,0
+P-603 ,Nordica Table Elite  ,furniture,tables,138.89,104.26,umbrella ltd,N
+p-752, Nordica Storage Pro ,office supplies,STORAGE,35.68,18.79,globex,0
+p-628,ZEPHYR STORAGE ULTRA,Office Supplies,STORAGE,"$1,665.69",879.34,,1
+P-586,Zephyr Accessorie X200,Technology,Accessories,243.65,132.90,umbrella ltd,yes
+p-627,nordica binder pro,Office-Supplies,Binders,32.49,18.88,globex,no
+P-756 ,  BlueOak Storage Series 3,Office Supplies,storage,USD 181.64,81.95,NULL,
+P-699 , MERIDIAN PHONE PRO ,TECHNOLOGY,PHONES,$82.97,44.39,Globex,Y
+P-535,ironclad phone series 3,tech,PHONES,21.78,$12.69,Umbrella Ltd,FALSE
+P-590 ,Kestrel Phone Elite  ,TECHNOLOGY,PHONES,1004.87,$667.81,Umbrella Ltd,N
+P-750,  Nordica Storage X200,OFFICE SUPPLIES,storage,$122.85,87.86,Soylent Corp,TRUE
+P-532,Pinnacle Laptop 2000,Tech,Computers,5.94,$2.83,Soylent Corp,no
+p-633,blueoak storage x200,Office-Supplies,STORAGE,1303.30,782.26,Umbrella Ltd,yes
+p-704,Zephyr Paper Elite,Office Supplies,Paper,237.14,176.41,INITECH,N
+P-725 ,Lumina Storage Pro,Office Supplies,Storage,11.38,8.57,INITECH,FALSE
+P-776,Ironclad Chair Pro,Furniture,CHAIRS,43.29,31.39,Umbrella Ltd,FALSE
+P-708,Meridian Laptop Series 3,Technology,Computers,19.39,11.82,Globex,Y
+p-748,Nordica Accessorie Mini,tech,Accessories,USD 756.77,391.24,Globex,1
+P-751 ,Драко Laptop X200,tech,Computers,"1,447.77",  1107.43 ,Umbrella Ltd,0
+P-515 ,Meridian Bookcase X200,FURNITURE,Book Cases,USD 1701.86,"1,145.17",,FALSE
+p-618,BlueOak Binder Max,Office-Supplies,BINDERS,$243.74,126.55,umbrella ltd,no
+P-699 , MERIDIAN PHONE PRO ,TECHNOLOGY,PHONES,$82.97,44.39,Globex,Y
+P-529 ,IRONCLAD BINDER MINI,Office Supplies,BINDERS,$161.71,$87.78,umbrella ltd,N
+P-512 ,Zephyr Accessorie X200,tech,ACCESSORIES,$36.72,$18.39,NULL,
+p-770,Pinnacle Storage Lite,office supplies,STORAGE,$19.10,13.72,Soylent Corp,N
+p-651,Nordica Chair Series 3  ,furnishings,chairs,212.00,115.52,,1
+p-660,Драко Table Ultra,furniture,TABLES,151.10,100.92,globex,Y
+p-820,Meridian Phone Pro,technology,phones,423.66,210.43,Soylent Corp,1
+p-678,  Ironclad Phone Ultra,Technology,PHONES,$875.41,602.34,Initech,Y
+p-615,  Solstice Accessorie Ultra,tech,ACCESSORIES,127.07,69.90,umbrella ltd,Y
+p-671,Pinnacle Chair Pro,furnishings,chairs,$1017.49,550.00,umbrella ltd,no
+P-668,Cascade Table Mini,furniture,TABLES,1594.60,USD 911.11,Umbrella Ltd,Y
+P-630,BlueOak Bookcase X200,furniture,Book Cases,-47.95,$226.90,Umbrella Ltd,0
+P-784,kestrel phone 2000,technology,PHONES,9.67,5.49,Globex,TRUE
+p-819,Meridian Bookcase Mini,Furniture,Bookcases,$14.65,7.91,INITECH,Y
+P-763 ,PINNACLE BOOKCASE PRO  ,Furniture,Bookcases,204.11,$159.85,Globex,N
+p-761,Solstice Storage Elite,office supplies,STORAGE,$934.09,USD 665.25,globex,1
+P-734,Lumina Phone Ultra,tech,PHONES,0,931.31,Globex,yes
+P-745 ,Nordica Binder Elite,office supplies,Binders,  11.22 ,6.11,Globex,1
+p-746,Solstice Accessorie X200,Tech,accessories,  865.00 ,640.18,,no
+p-737,  Acme Accessorie 2000,tech,accessories,  152.53 ,$102.98,Globex,1
+p-605,Kestrel Chair Max,furnishings,chairs,384.14,$247.88,Globex,0
+P-554 ,Zephyr Bookcase Series 3,furniture,bookcases,1357.86,632.16,Initech,
+P-526 ,BlueOak Laptop X200,Technology,Computers,$1256.03,731.35,Globex,yes
+P-753,Vertex Storage Series 3,OFFICE SUPPLIES,storage,$198.41,USD 119.62,INITECH,N
+p-744,Solstice Table Lite,furniture,TABLES,$208.76,101.17,Initech,0
+P-518 ,BlueOak Phone Mini,tech,phones,30.04,USD 15.49,Initech,FALSE
+p-720,Meridian Laptop Lite,Tech,Laptops,1145.34,,Umbrella Ltd,TRUE
+P-755,Acme Storage Series 3,Office-Supplies,STORAGE,1621.19,1071.17,globex,FALSE
+p-619,Pinnacle Laptop Pro  ,Tech,laptops,"1,469.68",  999.27 ,globex,0
+p-546, Nordica Storage Series 3 ,office supplies,STORAGE,0,$27.13,Soylent Corp,TRUE
+P-569,BlueOak Accessorie Series 3,Technology,Accessories,162.38,104.42,Initech,yes
+p-724,Pinnacle Binder Plus,Office Supplies,BINDERS,24.98,$11.35,Soylent Corp,N
+P-805,Pinnacle Table Mini,furniture,Tables,$241.12,$163.62,umbrella ltd,Y
+P-773 ,Cascade Storage 2000,OFFICE SUPPLIES,STORAGE,975.38,771.75,Globex,0
+P-556 ,Ironclad Laptop Max,Technology,Computers,38.07,$30.38,Umbrella Ltd,TRUE
+P-649 ,Драко Laptop Pro,Tech,laptops,$139.29,$87.08,Globex,TRUE
+p-732,Ironclad Chair 2000,FURNITURE,CHAIRS,368.27,227.26,umbrella ltd,N
+p-676,Solstice Binder Ultra,office supplies,BINDERS,-75.82,723.34,INITECH,0
+p-706,Kestrel Table Elite,furnishings,TABLES,$50.81,$39.16,,
+P-610 ,Nordica Bookcase Ultra,FURNITURE,bookcases,17.48,9.64,,Y
+p-605,Kestrel Chair Max,furnishings,chairs,384.14,$247.88,Globex,0
+P-600,Nordica Laptop Pro,Tech,Laptops,15.76,,Globex,Y
+P-766,Acme Phone Series 3,technology,phones,33.17,18.45,Initech,N
+P-707 ,Драко Bookcase Max,furnishings,bookcases,  28.70 ,  15.57 ,Initech,TRUE
+P-781,PINNACLE ACCESSORIE MAX,TECHNOLOGY,ACCESSORIES,$7.33,$3.43,Initech,1
+P-574 ,BlueOak Storage Mini,Office Supplies,storage,33.58,23.29,Globex,Y
+P-762 ,blueoak laptop lite,TECHNOLOGY,Laptops,239.08,108.94,INITECH,0
+P-705 ,Ironclad Table X200,furniture,Tables,$24.61,11.63,Umbrella Ltd,
+P-774,Meridian Chair Plus,FURNITURE,chairs,$679.71,$393.19,Umbrella Ltd,1
+P-583,ironclad table series 3,Furniture,Tables,1051.75,641.65,,TRUE
+P-774,Meridian Chair Plus,FURNITURE,chairs,$679.71,$393.19,Umbrella Ltd,1
+p-558,Cascade Storage Ultra,OFFICE SUPPLIES,storage,$51.75,38.23,,0
+P-797,Ironclad Storage Plus  ,OFFICE SUPPLIES,STORAGE,39.59,30.93,NULL,yes
+P-592,Zephyr Laptop Ultra,Technology,laptops,$1463.89,  1080.58 ,NULL,TRUE
+P-614,Acme Accessorie X200,Tech,accessories,387.99,222.46,,no
+P-533,Cascade Bookcase X200,furniture,Bookcases,473.74,376.17,Soylent Corp,0
+P-685,Nordica Chair Ultra,furnishings,Chairs,1175.73,$589.15,INITECH,1
+P-517 ,Lumina Bookcase Lite,FURNITURE,bookcases,$209.34,94.39,Initech,N
+p-602,Ironclad Bookcase Series 3,FURNITURE,Book Cases,72.46,$44.65,umbrella ltd,FALSE
+p-613,Pinnacle Table Pro,furniture,tables,1062.21,$588.72,Soylent Corp,Y
+P-778,Meridian Storage Mini,Office Supplies,storage,35.74,27.71,NULL,FALSE
+p-792,Ironclad Accessorie Mini,technology,ACCESSORIES,$38.77,  30.72 ,umbrella ltd,yes
+P-591,Lumina Accessorie Max,Technology,Accessories,  139.96 ,106.53,globex,TRUE
+P-780 ,Zephyr Table Plus,furnishings,Tables,$217.00,148.67,umbrella ltd,no
+p-738,Meridian Laptop Elite,TECHNOLOGY,Laptops,142.22,106.35,Soylent Corp,1
+P-557 ,Meridian Accessorie Ultra,Tech,Accessories,5.25,$2.72,,TRUE
+p-665,Lumina Storage Plus,Office Supplies,STORAGE,1200.30,876.62,Soylent Corp,no
+p-662, Acme Table 2000 ,furnishings,Tables,$786.37,$357.44,globex,yes
+P-622 ,Cascade Chair Pro,FURNITURE,Chairs,$26.22,17.72,Soylent Corp,N
+P-626 ,Vertex Chair 2000,Furniture,Chairs,166.46,,Globex,N
+p-694,Vertex Phone Plus,Technology,phones,16.55,12.73,,FALSE
+P-757 ,BlueOak Bookcase Ultra,furnishings,Bookcases,0,  125.37 ,umbrella ltd,1
+P-562 ,Acme Storage Plus,office supplies,Storage,98.60,USD 69.16,NULL,0
+p-677,Kestrel Chair Series 3,FURNITURE,chairs,,548.44,Initech,FALSE
+P-680 ,Solstice Laptop Lite,Tech,Computers,$146.06,107.58,,
+P-585 ,blueoak bookcase mini,furnishings,Book Cases,18.34,10.45,umbrella ltd,no
+p-674,BlueOak Bookcase X200,furnishings,bookcases,USD 151.92,119.09,Globex,Y
+P-561 ,Драко Bookcase Max,furnishings,Book Cases,12.99,9.71,Umbrella Ltd,yes
+P-545 ,Ironclad Storage Series 3,office supplies,storage,,27.34,globex,TRUE
+P-643 ,Kestrel Accessorie Elite,TECHNOLOGY,Accessories,9.17,,globex,N
+P-672 ,Cascade Paper X200,Office-Supplies,PAPER,32.05,15.78,NULL,0
+p-817,Pinnacle Accessorie Max,technology,Accessories,41.77,23.00,NULL,N
+p-767,Ironclad Paper Max,Office Supplies,PAPER,"1,420.28",$1082.15,,
+p-738,Meridian Laptop Elite,TECHNOLOGY,Laptops,142.22,106.35,Soylent Corp,1
+p-739,Ironclad Phone Ultra,Technology,Phones,221.16,102.43,Soylent Corp,0
+P-659,Vertex Storage Series 3,OFFICE SUPPLIES,storage,15.83,,NULL,Y
+p-795,Zephyr Paper Elite  ,Office Supplies,Paper,149.21,106.66,Umbrella Ltd,
+P-523,Solstice Binder Series 3,OFFICE SUPPLIES,binders,USD 1005.30,655.25,Soylent Corp,0
+p-802,BlueOak Table Mini,FURNITURE,tables,6.51,3.70,Initech,0
+P-629,Acme Binder Series 3,OFFICE SUPPLIES,BINDERS,$998.69,784.36,umbrella ltd,0
+p-787,  Kestrel Table Series 3,Furniture,Tables,"$1,514.14",$816.06,Umbrella Ltd,yes
+P-502,IRONCLAD LAPTOP SERIES 3,technology,laptops,1198.94,935.18,Umbrella Ltd,TRUE
+P-570,Ironclad Bookcase Elite  ,FURNITURE,Bookcases,159.32,76.51,globex,Y
+P-771 ,Solstice Laptop Max,technology,Laptops,36.52,20.45,Initech,0
+P-536,Acme Accessorie Pro,Tech,ACCESSORIES,391.97,200.62,Umbrella Ltd,TRUE
+P-507 ,  Zephyr Bookcase 2000,furnishings,Bookcases,243.57,177.74,Initech,N
+p-620,Lumina Table Elite,FURNITURE,TABLES,211.07,127.52,umbrella ltd,N
+p-703,Solstice Table Ultra,furnishings,tables,1773.28,,Initech,FALSE
+P-656 ,Vertex Table Max,Furniture,Tables,$946.39,  467.96 ,NULL,FALSE
+P-645,zephyr bookcase max,FURNITURE,Bookcases,31.67,  24.67 ,NULL,1
+P-664 ,Zephyr Accessorie Series 3,technology,ACCESSORIES,$122.69,USD 79.72,,Y
+P-650,Cascade Chair Ultra,FURNITURE,chairs,$216.82,100.18,globex,no
+p-719,Solstice Binder X200,OFFICE SUPPLIES,Binders,24.05,12.83,umbrella ltd,no
+P-514,Meridian Table Lite,FURNITURE,TABLES,174.94,$125.94,Umbrella Ltd,TRUE
+p-632,Solstice Paper Ultra,Office Supplies,Paper,$176.43,82.36,globex,N
+P-548 ,Lumina Paper Pro,Office-Supplies,paper,30.27,21.02,INITECH,
+P-800 ,VERTEX CHAIR X200,Furniture,chairs,$21.11,11.59,Initech,no
+P-557 ,Meridian Accessorie Ultra,Tech,Accessories,5.25,$2.72,,TRUE
+p-689,Acme Storage 2000,office supplies,storage,7.77,4.55,Umbrella Ltd,
+P-555,Драко Binder Max,Office-Supplies,BINDERS,8.19,5.94,NULL,FALSE
+p-654,BlueOak Storage 2000,Office Supplies,Storage,167.47,86.28,NULL,0
+P-691,Kestrel Table 2000,FURNITURE,TABLES,207.98,$117.59,,TRUE
+p-695,Драко Chair X200,Furniture,Chairs,USD 33.18,18.84,umbrella ltd,yes
+P-504 ,Zephyr Phone Mini,TECHNOLOGY,Phones,278.15,157.43,Initech,N
+p-595,Kestrel Storage Mini,Office-Supplies,Storage,83.70,54.08,globex,
+P-572,  Драко Phone X200,technology,PHONES,$1209.83,$613.34,NULL,
+p-625,Драко Phone Elite,technology,PHONES,11.21,$7.83,Globex,0
+P-513,  Solstice Bookcase Plus,Furniture,Book Cases,,$14.83,Umbrella Ltd,no
+P-589, Kestrel Chair Pro ,furniture,Chairs,$381.80,255.78,,TRUE
+P-743 ,LUMINA PHONE 2000,technology,PHONES,15.19,11.91,INITECH,Y
+P-693 ,Cascade Binder Series 3,office supplies,BINDERS,227.47,$136.31,Soylent Corp,TRUE
+p-785,Ironclad Storage X200,office supplies,Storage,"1,617.91",1006.86,Umbrella Ltd,FALSE
+P-577 ,cascade laptop lite,Technology,laptops,$1021.07,616.54,INITECH,FALSE
+p-815,  Zephyr Storage Ultra,office supplies,Storage,190.86,132.36,Soylent Corp,
+P-573,Zephyr Storage Ultra,Office Supplies,STORAGE,$161.46,101.65,umbrella ltd,FALSE
+p-727,Solstice Table Plus,Furniture,Tables,381.17,  259.05 ,Umbrella Ltd,FALSE
+P-537 , vertex accessorie pro ,Tech,accessories,"1,340.16",$825.11,umbrella ltd,Y
+P-516 ,  Ironclad Bookcase Ultra,furnishings,Book Cases,"$1,422.31",1133.36,INITECH,0
+P-541,Zephyr Laptop Ultra,Technology,Computers,14.55,$8.23,Soylent Corp,Y
+p-729,Acme Bookcase Plus,furniture,Book Cases,$23.57,$12.17,globex,TRUE
+p-795,Zephyr Paper Elite  ,Office Supplies,Paper,149.21,106.66,Umbrella Ltd,
+P-534,Cascade Accessorie Pro,Technology,accessories,,154.48,globex,yes
+P-776,Ironclad Chair Pro,Furniture,CHAIRS,43.29,31.39,Umbrella Ltd,FALSE
+P-760 ,BlueOak Laptop Series 3,tech,laptops,USD 13.31,USD 10.62,Initech,Y
+p-563,Vertex Paper 2000,Office Supplies,paper,238.52,$190.67,globex,yes
+p-813, Драко Binder Plus ,office supplies,Binders,700.23,492.98,Initech,FALSE
+P-528,Vertex Storage Pro  ,Office Supplies,Storage,508.10,  402.22 ,Umbrella Ltd,FALSE
+P-779,Драко Chair Mini,Furniture,Chairs,$57.58,44.00,Umbrella Ltd,Y
+P-508,  Pinnacle Paper Ultra,office supplies,PAPER,187.53,$116.94,globex,Y
+p-642,Nordica Bookcase Plus,Furniture,bookcases,-109.42,124.36,INITECH,1
+p-816,Meridian Paper Ultra,Office-Supplies,paper,$872.90,$612.65,,FALSE
+P-624,Acme Laptop Series 3,Tech,laptops,0,$90.60,globex,FALSE
+p-666,Solstice Accessorie Plus,tech,accessories,"$1,487.58",$1005.55,INITECH,N
+P-801 ,Lumina Phone Plus,Tech,phones,1045.52,,umbrella ltd,1
+P-697 ,Nordica Binder Ultra,office supplies,Binders,50.67,30.90,Soylent Corp,0
+P-814 ,Vertex Accessorie X200,tech,Accessories,$14.04,$6.44,INITECH,N
+p-806,Nordica Table Mini,FURNITURE,tables,USD 6.83,,,0
+P-648 ,  Pinnacle Binder 2000,Office Supplies,Binders,1643.51,1058.27,,N
+P-580 , Cascade Binder X200 ,Office-Supplies,binders,1089.65,710.69,umbrella ltd,
+P-768 ,  BlueOak Table 2000,FURNITURE,TABLES,19.82,$12.90,Initech,0
+P-786 ,ACME BOOKCASE MINI,FURNITURE,bookcases,13.58,10.68,umbrella ltd,Y
+P-794,Ironclad Accessorie Plus,TECHNOLOGY,accessories,238.95,USD 170.42,,Y
+p-609,Acme Paper Series 3  ,office supplies,PAPER,1630.82,974.15,Soylent Corp,no
+p-621,Cascade Storage X200,Office-Supplies,Storage,  6.05 ,3.87,INITECH,no
+P-612 ,Solstice Paper 2000,Office-Supplies,paper,7.81,5.38,Globex,FALSE
+p-709,Pinnacle Chair Pro,Furniture,Chairs,$59.46,38.15,Umbrella Ltd,Y
+P-808,Lumina Chair Plus  ,FURNITURE,Chairs,203.03,$123.90,globex,yes
+P-673,acme binder series 3,Office-Supplies,Binders,USD 33.40,18.04,Initech,FALSE
+p-701,Meridian Paper Max,Office-Supplies,paper,$24.03,13.40,NULL,Y
+P-549,Meridian Paper Series 3,office supplies,paper,"$1,554.31","$1,233.21",Initech,N
+p-519,Kestrel Chair Lite  ,Furniture,Chairs,1326.25,721.14,umbrella ltd,0
+P-578 ,Solstice Phone Elite,Tech,phones,222.63,155.95,,0
+p-594,Драко Binder X200,OFFICE SUPPLIES,BINDERS,697.05,444.16,Soylent Corp,TRUE
+P-714, Lumina Paper Mini ,OFFICE SUPPLIES,paper,92.27,53.01,Initech,no
+P-639,Kestrel Laptop Elite,Tech,Laptops,831.75,487.26,Initech,
+p-524,Lumina Accessorie Max,tech,Accessories,$628.50,315.75,umbrella ltd,0
+P-588 ,Драко Paper X200,office supplies,PAPER,176.84,$115.53,Globex,Y
+P-696 ,Pinnacle Table X200,furnishings,tables,$907.14,656.60,globex,0
+P-681,Cascade Accessorie X200,technology,accessories,  103.29 ,$58.36,Umbrella Ltd,no
+P-641,BlueOak Phone Lite,technology,Phones,7.20,$4.10,Globex,
+p-522,Meridian Paper Mini,Office Supplies,paper,172.79,134.58,Soylent Corp,Y
+P-793,ACME PHONE ULTRA,TECHNOLOGY,PHONES,10.72,$6.61,umbrella ltd,yes
+P-539,acme table ultra,FURNITURE,tables,-144.43,119.74,,FALSE
+P-688,Vertex Paper Mini,Office Supplies,PAPER,$541.08,312.63,NULL,
+P-564 ,Ironclad Phone Pro,TECHNOLOGY,PHONES,215.92,$121.25,umbrella ltd,TRUE
+P-808,Lumina Chair Plus  ,FURNITURE,Chairs,203.03,$123.90,globex,yes
+P-552,Cascade Paper Plus,Office-Supplies,Paper,$12.34,7.05,Soylent Corp,FALSE
+P-582 ,BlueOak Table Mini,FURNITURE,TABLES,,124.74,umbrella ltd,
+P-733,Ironclad Bookcase Series 3  ,FURNITURE,bookcases,$1297.08,673.11,INITECH,N
+P-777 ,  Pinnacle Binder Series 3,OFFICE SUPPLIES,BINDERS,158.92,124.94,,TRUE
+p-597,Драко Phone Series 3,tech,PHONES,31.54,24.90,,no
+P-505,Ironclad Storage Plus,office supplies,STORAGE,$37.74,26.40,umbrella ltd,Y
+p-566,Nordica Laptop 2000,technology,Laptops,$223.82,129.47,,
+P-661 ,Ironclad Chair Mini,furnishings,chairs,36.84,$23.79,Umbrella Ltd,1
+p-530,  Ironclad Table 2000,Furniture,TABLES,155.52,87.30,Globex,FALSE
+P-818,Драко Storage Series 3,office supplies,STORAGE,$249.17,126.97,INITECH,
+P-540,Cascade Paper Ultra,Office-Supplies,paper,31.02,17.90,NULL,
+P-754,Solstice Table 2000,Furniture,TABLES,  31.34 ,$20.43,Initech,TRUE
+P-568, Cascade Binder 2000 ,office supplies,BINDERS,31.78,24.73,Umbrella Ltd,no
+P-503 ,cascade phone pro,Tech,phones,$100.35,59.66,Initech,no
+p-547,Cascade Bookcase 2000,furniture,bookcases,"$1,208.92",864.95,Globex,1
+P-525 ,Acme Chair Lite  ,Furniture,Chairs,$167.15,90.01,,N
+p-811,  Meridian Laptop X200,Technology,laptops,6.54,4.93,Umbrella Ltd,Y
+p-790,Zephyr Storage Plus,office supplies,storage,17.51,12.16,umbrella ltd,TRUE
+P-747 ,Meridian Phone Mini,tech,phones,$1252.23,801.82,Initech,1
+P-723 ,MERIDIAN ACCESSORIE PLUS,technology,ACCESSORIES,142.51,99.25,umbrella ltd,N
+P-598,Ironclad Storage 2000,office supplies,Storage,  34.36 ,17.35,NULL,0
+P-735,Nordica Table Plus,furniture,Tables,-177.14,$571.21,globex,yes
+P-803,Pinnacle Chair Series 3  ,furnishings,chairs,  27.80 ,$18.39,Umbrella Ltd,1
+P-749 ,Kestrel Phone Mini,TECHNOLOGY,phones,7.16,,Initech,N
+P-560 ,Lumina Bookcase Series 3,furnishings,bookcases,807.51,$635.81,Umbrella Ltd,FALSE
+P-686 ,Cascade Binder Max,OFFICE SUPPLIES,Binders,$560.74,405.76,Globex,yes
+P-769 ,Meridian Bookcase Ultra,Furniture,Book Cases,809.93,569.76,Globex,TRUE
+P-721,Vertex Phone 2000,tech,PHONES,1335.11,993.59,globex,TRUE
+P-571,Драко Bookcase Ultra,furnishings,Book Cases,656.08,420.81,Umbrella Ltd,N
+P-646,Lumina Paper Max,office supplies,paper,$1496.23,$1095.15,umbrella ltd,
+p-775,Cascade Accessorie Mini  ,Tech,Accessories,39.49,$30.86,NULL,FALSE
+p-702,Ironclad Paper Elite,Office-Supplies,paper,31.66,21.00,,1
+P-601 ,Lumina Bookcase Mini,Furniture,bookcases,"1,043.78",$727.73,NULL,Y
+P-804 ,Ironclad Bookcase 2000,furnishings,Book Cases,$31.33,  24.36 ,NULL,yes
+p-587,Nordica Binder Lite,OFFICE SUPPLIES,Binders,32.58,17.18,,no
+P-716,Zephyr Chair Lite,Furniture,chairs,$19.92,10.38,INITECH,Y
+P-741,Acme Storage Plus,OFFICE SUPPLIES,STORAGE,70.26,USD 41.04,umbrella ltd,no
+P-722 ,Драко Bookcase X200,Furniture,Bookcases,47.73,36.39,NULL,Y
+P-657,Lumina Paper Series 3,OFFICE SUPPLIES,Paper,21.83,$12.58,Initech,0
+P-809 ,Acme Phone Pro,technology,phones,78.14,USD 53.03,Globex,Y
+P-718 ,Драко Phone 2000,technology,PHONES,77.09,$54.14,globex,yes
+P-636 ,ACME LAPTOP MINI,technology,Computers,$108.39,75.04,Soylent Corp,
+P-567 , Nordica Storage Lite ,office supplies,storage,199.45,112.07,Initech,TRUE
+P-722 ,Драко Bookcase X200,Furniture,Bookcases,47.73,36.39,NULL,Y

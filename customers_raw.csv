@@ -1,0 +1,1511 @@
+customer_id,full_name,email,phone,country,city,segment,signup_date,loyalty_tier
+C-1752 ,Michael Dube,michael.dube76@testmail.org,,CA,VANCOUVER,Consumer,n/a,silver
+C1411,Michael Wilson,michael.wilson49#example.com,+1-555-5091,United States, Houston,,,silver
+C-1553,Sarah Taylor,sarah.taylor56@example.com,(555) 294-1583,south africa,Pretoria,Corporate,2023-12-04,Silver
+C-1518 ,Mary Silva  ,mary.silva32@testmail.org,+1-555-7113,U.S., Houston,Consumer,15-Nov-2023,NULL
+C-1183,,michael.kim83@example.com,5552559464,U.K.,manchester,Home Office,2022-11-05,Platinum
+C1259,  William Anderson,william.anderson19@mail.com,(555) 192-9202,AUS,Perth,home office,,
+C-1780,Thomas Mensah,thomas.mensah34@testmail.org,(555) 660-8760,CANADA,Calgary,Corporate,2022-06-14,Gold
+C1062,Chen Martinez, chen.martinez7@example.com ,5552368710,DE,Cologne,home office,2021-11-15,NULL
+C-2139,Lerato Wang,lerato.wang2@testmail.org,5552411026,IN,BANGALORE,Home Office,2023/09/17,gold
+C-1252,Yuki Moore,yuki.moore12@example.com,(555) 568-1352,fr,MARSEILLE,CONSUMER,,gold
+C-2393,Sarah Wilson,sarah.wilson49@testmail.org,unknown,IN,delhi,home office,2022-06-14,Silver
+C-1551,Thomas Okafor,thomas.okafor27@testmail.org,+1-555-3766,india ,Mumbai,corporate,11/08/2023,
+C-1800,Richard Williams,richard.williams4@example.com,+1-555-7147,brasil,BRASILIA,CORPORATE,2021-05-16,Silver
+C-1990 ,Elizabeth Patel,elizabeth.patel83@testmail.org,unknown,fr,lyon,corporate,"May 20, 2022",Silver
+C-1337,Lucas Anderson,,+1-555-3883,Brazil,Sao Paulo,corporate,2024/09/10,Platinum
+c-2156,Elizabeth Johnson,elizabeth.johnson61@mail.com,+1-555-8156,IN,Mumbai,Home Office,27.12.2023,NULL
+C-1592 ,Chen Nkosi,chen.nkosi89@example.com,(555) 787-1749,united states,CHICAGO,Home Office,"Jul 21, 2022",Silver
+c-1880,  Barbara Davis,barbara.davis50@mail.com,unknown,U.S.,Seattle,HOME OFFICE,06/08/2023,Platinum
+C2141,  Omar Wilson,omar.wilson1@example.com,+1-555-6922,U.S.A.,Seattle,Home-Office,2024-02-18,Gold
+C-1943 ,Sofia Jackson,sofia.jackson56@mail.com,5558552077,Germany,Cologne,Home Office,2023-04-02,Bronze
+C-1309 ,Mary Martinez,mary.martinez45@mail.com,+1-555-1351,FRANCE,MARSEILLE,CORPORATE,"Jun 29, 2023",
+C-1991,Michael Wilson,michael.wilson11@mail.com,+1-555-1896,ZA,DURBAN,corporate,2021-05-17,
+c-1667,Barbara Rodriguez,barbara.rodriguez20@mail.com,5559165219,Canada,Toronto,consumer,,Bronze
+c-2324,David Wilson,david.wilson6@testmail.org,,CA,VANCOUVER,Corporate,"Jun 11, 2024",gold
+C-1167 ,OMAR JONES,omar.jones43@testmail.org,5555506097,India,BANGALORE,corporate,"May 02, 2022",bronze
+C-1075,,james.novak20@testmail.org,(555) 533-2821,australia,Sydney,Home Office,05/31/2024,bronze
+C-1714,Elizabeth Silva,elizabeth.silva44@mail.com,,England,manchester,consumer,02.01.2024,NULL
+C-1093,Karen Dube,karen.dube75@testmail.org,unknown,JAPAN,osaka,Corporate,n/a,bronze
+c-2309,Robert Novak,robert.novak18@mail.com,(555) 800-1914,FR,Paris,consumer,,silver
+c-1380,Susan Dube,susan.dube69@mail.com,unknown,brasil,BRASILIA,Consumer,2024/02/11,Gold
+C-1280,James Williams,james.williams18@example.com,unknown,GERMANY,Cologne,HOME OFFICE,2021-10-09,silver
+c-2233,Sofia Silva,sofia.silva23@testmail.org,unknown,U.S.,los angeles,corporate,2022-04-19,bronze
+C-1438 ,Mary Nkosi,mary.nkosi24@mail.com,5552668347,France,lyon,Consumer,"Sep 19, 2023",NULL
+C2003,Patricia Tanaka,patricia.tanaka92@example.com,5553275477,USA, Houston,consumer,29.03.2021,NULL
+C-1293 ,Kwame Williams,kwame.williams71@example.com,5552791270,SOUTH AFRICA,Johannesburg,home office,2023-02-26,silver
+c-2350,William Moore,william.moore15@testmail.org,+1-555-3527,DE,HAMBURG,corporate,"Mar 24, 2022",
+c-1227,Elizabeth Kim,elizabeth.kim79@testmail.org,(555) 181-3654,australia,BRISBANE,corporate,2023-04-09,
+c-1978,Mary Tanaka,mary.tanaka52@testmail.org,(555) 726-6798,germany,Cologne,Home-Office,27/02/2023,Silver
+C1194,Patricia Smith,patricia.smith57@example.com,(555) 873-9955,brasil,rio de janeiro,consumer,2024-07-21,NULL
+c-1687,  Thomas Miller,thomas.miller54@example.com,,INDIA,Chennai,consumer,25/01/2023,silver
+C-1748 ,,sarah.jackson94@testmail.org,unknown,U.K.,London,Home Office,2022-09-20,NULL
+c-1723,Omar Miller,omar.miller38@example.com,,Germany,Cologne,CORPORATE,17/02/2023,
+C-1562 ,Yuki Smith,yuki.smith92@example.com,(555) 691-1407,FR,MARSEILLE,consumer,2023-07-16,bronze
+C-1661,AHMED MILLER  ,AHMED.MILLER9@EXAMPLE.COM,,South Africa,cape town,corporate,2022-01-12,gold
+c-2078,Richard Mensah,richard.mensah62@example.com,,BRAZIL,Sao Paulo,CONSUMER,2023/04/09,gold
+c-1181,Michael Thomas,michael.thomas26@mail.com,(555) 264-1645,gb,Bristol ,Consumer,,bronze
+c-1475,Kwame Smith,KWAME.SMITH77@EXAMPLE.COM,(555) 292-4305,ZA,Johannesburg,Home-Office,n/a,
+C2196,,david.haddad74@mail.com,,AU,BRISBANE,consumer,02/11/2023,Bronze
+c-2221,Ahmed Jackson,ahmed.jackson23@mail.com,(555) 586-1081,CANADA,VANCOUVER,Corporate,2023-02-23,Silver
+c-2318,Charles Tanaka,charles.tanaka56@testmail.org,+1-555-6368,fr,Nice,Home-Office,2023-11-26,gold
+c-1503,Ahmed Brown  ,ahmed.brown53@testmail.org,unknown,DE,Cologne,CORPORATE,05/07/2023,bronze
+C-1273 ,Jennifer Anderson,jennifer.anderson89@testmail.org,unknown,United States, Houston,consumer,2023/07/03,
+c-1127,Omar Smith,,unknown,CANADA,VANCOUVER,home office,02/26/2022,
+C1372,Omar Kim,omar.kim89@mail.com,,BRAZIL,Sao Paulo,HOME OFFICE,2023-05-04,silver
+c-1544,Jennifer Williams,jennifer.williams94@mail.com,unknown,canada,Calgary,Corporate,2024-01-09,silver
+C-1698 ,John Thomas,john.thomas74@example.com,,USA,CHICAGO,,2024/09/06,silver
+C1557,Amara Rodriguez,amara.rodriguez34@example.com,+1-555-8954,brasil,rio de janeiro,Home-Office,04/07/2022,bronze
+C-1399,Jennifer Jones,jennifer.jones6@mail.com,,BRAZIL,rio de janeiro,CORPORATE,2023-11-16,
+c-1923,Robert Anderson  ,robert.anderson37@mail.com,unknown,CA,Toronto,CONSUMER,02/15/2021,gold
+c-2073,Thabo Lopez  ,thabo.lopez36@mail.com,5557688099,England,London,CONSUMER,2022/10/15,Platinum
+C1517,Richard Martinez,richard.martinez70@example.com,,CA,VANCOUVER,Home Office,09.02.2023,
+C-1656,LERATO MILLER,lerato.miller89@example.com,,FRANCE,MARSEILLE,Home Office,n/a,Silver
+C-2262 ,Omar Williams,omar.williams83@testmail.org,5558781265,AUS,BRISBANE,consumer,2024-10-16,
+C-1808,Lucas Wilson,lucas.wilson64@example.com,5551259406,Australia,Perth,consumer,2023-04-10,silver
+c-1875,Elizabeth Rodriguez,elizabeth.rodriguez5@testmail.org,,SOUTH AFRICA,DURBAN,consumer,2024-07-23,Silver
+c-1009,Nina Brown,nina.brown30@testmail.org,+1-555-1117,Australia,BRISBANE,Corporate,28/03/2022,NULL
+C1988,  Jessica Miller,jessica.miller62@mail.com,unknown,south africa,Pretoria,consumer,"Sep 14, 2022",NULL
+C1799,Elizabeth Davis,elizabeth.davis4@example.com,,canada,Calgary,Consumer,07.09.2023,Platinum
+C-2042 ,linda  tanaka,linda.tanaka68@mail.com,unknown,US,New York,Corporate,09.01.2021,silver
+C2173,Robert Patel  ,robert.patel39@mail.com,unknown,CANADA,Calgary,corporate,,Silver
+C2390,James Okafor,james.okafor95@mail.com,+1-555-8108,JP,osaka,HOME OFFICE,01/24/2021,
+C1225,David Novak,david.novak73@example.com,(555) 807-3676,australia,Perth,consumer,2023-03-27,gold
+C1892,Linda Nkosi,linda.nkosi14@testmail.org,+1-555-6160,gb,LEEDS,home office,26/06/2021,silver
+C-1679 ,Nina Lopez,nina.lopez70@testmail.org,5551716378,SOUTH AFRICA,Pretoria,CORPORATE,"Jan 25, 2022",Platinum
+C2352,Priya Wang  ,priya.wang80@mail.com,+1-555-9805,South Africa,DURBAN,Home Office,17.07.2022,Silver
+c-1431,Lucas Dube  , lucas.dube12@example.com ,(555) 862-2902,brasil,rio de janeiro,Consumer,11/28/2022,silver
+C1579,Kwame Tanaka,kwame.tanaka60@mail.com,(555) 629-4054,FR,MARSEILLE,Home Office,2021/03/06,gold
+C-1757,Robert Brown,robert.brown47@mail.com,+1-555-2751,germany,munich,Home-Office,2024-01-15,Bronze
+C-1450,Priya Brown,priya.brown2@example.com,unknown,INDIA,Chennai,home office,,Gold
+c-1712,Elizabeth Wang  ,elizabeth.wang62@testmail.org,(555) 352-7774,U.K.,Bristol ,Home Office,n/a,gold
+C-1638,Michael Nkosi,michael.nkosi87@testmail.org,5551668822,JAPAN,Nagoya,HOME OFFICE,n/a,Platinum
+C-2294 ,Amara Wilson,amara.wilson28@mail.com,unknown,CANADA,Calgary,Corporate,2024-02-03,bronze
+C1589,Mary Jackson,,+1-555-1583,india ,delhi,HOME OFFICE,02-Sep-2022,
+C-1785 ,Jennifer Brown,jennifer.brown70@example.com,,UK,manchester,CORPORATE,2024-05-27,Platinum
+C-1784,David Taylor,david.taylor82@example.com,5554505384,south africa,DURBAN,consumer,2022-08-20,Silver
+C-1938,Lucas Rodriguez,lucas.rodriguez49@testmail.org,5559332423,south africa,Johannesburg,Consumer,2022-03-10,Silver
+C-1433,Charles Jones,charles.jones16@mail.com,5559305150,DE,Berlin,CORPORATE,21-Mar-2024,silver
+c-1741,  Michael Thomas,michael.thomas86@example.com,5556140518,DE,Cologne,Corporate,"Aug 27, 2023",gold
+c-1572, Susan Okafor ,susan.okafor2@example.com,unknown,CA,VANCOUVER,CORPORATE,25/06/2023,Bronze
+C-1843,James Brown,james.brown66@example.com,+1-555-4395,canada,Calgary,consumer,2021-03-21,Bronze
+c-1210, Elizabeth Johnson ,elizabeth.johnson77@testmail.org,(555) 999-5644,US,Seattle,home office,"Jul 29, 2024",Silver
+C1145,Sofia Davis,sofia.davis10@testmail.org,(555) 614-1862,Brazil,rio de janeiro,home office,"Feb 03, 2023",Gold
+c-1837,Charles Nkosi,charles.nkosi85@example.com,(555) 895-9535,U.S.,CHICAGO,consumer,"Jul 22, 2023",Platinum
+C-1881, James Jackson ,james.jackson12@mail.com,(555) 666-5740,gb,London,Consumer,2021-05-07,NULL
+C1811,Lucas Haddad,lucas.haddad78@mail.com,5552409523,brasil,rio de janeiro,HOME OFFICE,"Jun 02, 2024",Bronze
+c-2394,Karen Williams,karen.williams7@example.com,5556642710,JAPAN,KYOTO,consumer,02/23/2023,NULL
+C-1499 ,Robert Nkosi,robert.nkosi26@example.com,,India,Mumbai,Home-Office,2021-04-12,Bronze
+c-2157,Richard Smith,richard.smith51@testmail.org,(555) 208-7885,GERMANY,munich,Home Office,n/a,gold
+c-1231,James Smith,,unknown,INDIA,Mumbai,Corporate,05/09/2023,Platinum
+C-1421 ,William Miller,william.miller45@testmail.org,,CANADA,montreal,CORPORATE,09/28/2023,Silver
+C1143,Lerato Lopez  ,lerato.lopez35@testmail.org,unknown,Germany,HAMBURG,Home-Office,30/08/2021,NULL
+C-1552 ,David Mensah  ,david.mensah16@mail.com,5553295425,Brazil,rio de janeiro,Corporate,2023-06-05,NULL
+C2029,Mary Miller,MARY.MILLER27@EXAMPLE.COM,+1-555-4918,DE,HAMBURG,Home-Office,2022-10-26,Gold
+c-1325,Susan Moore,susan.moore60@example.com,unknown,Canada,Toronto,consumer,01/12/2023,Gold
+c-2160,Mary Jones,mary.jones5@testmail.org,+1-555-6183,japan,Nagoya,Home-Office,2023-05-28,
+C-1972 ,  Patricia Davis,patricia.davis22@testmail.org,(555) 105-6698,us,CHICAGO,Home Office,2021-01-05,gold
+c-1171,Thabo Ivanov,,,U.S.,CHICAGO,Corporate,05/30/2024,Platinum
+c-1949,Kwame Thomas  ,kwame.thomas6@mail.com,+1-555-8091,south africa,cape town,Consumer,24-Jul-2022,gold
+C-2126 ,Sarah Anderson,sarah.anderson53@example.com,5551046574,JP,Tokyo,Home Office,24/05/2022,Bronze
+C-1746,Richard Anderson,richard.anderson69@mail.com,unknown,Japan,Nagoya,Home Office,2021/04/02,silver
+C1354,Michael Mensah,michael.mensah61@mail.com,unknown,south africa,Pretoria,consumer,n/a,gold
+C1776,nina  dube,nina.dube78@example.com,unknown,gb,LEEDS,corporate,03/11/2021,Silver
+C1379,yuki  brown,yuki.brown53@example.com,5551312439,Australia,melbourne,CONSUMER,2023-09-19,bronze
+C1154, Priya Ivanov ,priya.ivanov29@example.com,5559882399,AUS,melbourne,Corporate,"Jul 30, 2022",Bronze
+C-1597 ,Omar Davis,omar.davis58@example.com,5559936647,BRAZIL,BRASILIA,consumer,12/30/2021,Platinum
+c-2038,  Patricia Patel,patricia.patel14@testmail.org,(555) 679-8919,JP,osaka,corporate,2022-09-14,Gold
+C-2377,James Miller,james.miller38@mail.com,,canada,Toronto,Corporate,2023-09-16,gold
+c-1513,Nina Novak,nina.novak51@testmail.org,unknown,IN,Mumbai,home office,"May 05, 2023",gold
+C-1646 ,  William Smith,william.smith91@example.com,+1-555-6806,gb,Bristol ,CONSUMER,2021-05-11,
+C-1021,Amara Wang,amara.wang53@mail.com,,JAPAN,osaka,corporate,"Apr 05, 2023",Gold
+C-1897,  David Jackson,david.jackson36@testmail.org,5556629822,Canada,VANCOUVER,CONSUMER,2021-04-13,Bronze
+C-2371,Sarah Miller,sarah.miller64@testmail.org,5554775141,England,Bristol ,consumer,2022-09-27,Bronze
+C1132,Susan Dube,susan.dube79@example.com,unknown,fr,lyon,corporate,2022-02-28,NULL
+C2161,Lerato Hernandez,lerato.hernandez70@testmail.org,,Canada,VANCOUVER,CORPORATE,2024-07-02,Gold
+c-2382,James Jones,james.jones4@testmail.org,+1-555-8462,CANADA,montreal,CORPORATE,11-Nov-2023,Gold
+C-2330 ,James Rodriguez,james.rodriguez50@testmail.org,5553234175,AU,BRISBANE,Home-Office,29/10/2021,bronze
+C-1137,Nina Smith,nina.smith55@testmail.org,+1-555-8826,Brazil,Sao Paulo,corporate,"Sep 28, 2021",Silver
+C1332,Karen Brown,,,Great Britain,London,Home Office,2023-05-16,bronze
+C-2136 ,Thabo Kim  ,thabo.kim1@testmail.org,,FR,lyon,CONSUMER,07/25/2021,
+C1612,Elizabeth Martinez,elizabeth.martinez40@mail.com,,South Africa,Pretoria,CONSUMER,28-Feb-2024,Bronze
+C-1907,James Jones,james.jones18@testmail.org,5558659445,FR,MARSEILLE,CONSUMER,01/14/2021,Platinum
+C-1760,Barbara Mensah,barbara.mensah30@example.com,(555) 800-7467,japan,Tokyo,Corporate,"Apr 06, 2021",Bronze
+C-1769,Kwame Brown,kwame.brown1@mail.com,+1-555-6847,Canada,Toronto,Corporate,2022-12-16,Bronze
+C1408,  William Rodriguez,william.rodriguez28@mail.com,unknown,fr,Nice,corporate,2023-04-23,Bronze
+C-1328 ,Thomas Thomas,,,Great Britain,LEEDS,Home-Office,19-Apr-2021,NULL
+c-1620,JOHN SILVA,JOHN.SILVA41@EXAMPLE.COM,,japan,osaka,Corporate,2024-09-09,
+c-2331,  William Tanaka,william.tanaka91@example.com,5556293979,india ,delhi,Home Office,2023-10-14,Gold
+C-1017,Elizabeth Jackson,elizabeth.jackson17@example.com,(555) 915-1653,gb,manchester,CORPORATE,2022/09/24,Platinum
+C-2114,David Novak,david.novak1@mail.com,,brasil,rio de janeiro,corporate,2024-06-14,silver
+c-1040,JOHN SILVA,JOHN.SILVA24@TESTMAIL.ORG,,japan,KYOTO,CONSUMER,12-Jun-2023,Gold
+C-1786 ,Robert Williams,robert.williams60@testmail.org,(555) 108-1174,U.S.,New York,Consumer,2023-04-14,Platinum
+C-1829 ,William Brown,william.brown82@mail.com,5556454315,CANADA,montreal,corporate,2022-04-29,
+C-1362 ,Chen Dube,chen.dube37@testmail.org,(555) 232-3839,canada,Toronto,home office,2021-06-26,Bronze
+C-2144 ,Susan Nkosi,susan.nkosi77@example.com,5556284723,Brazil,rio de janeiro,Corporate,2022-06-12,Platinum
+C1451,Thabo Wilson,thabo.wilson35@example.com,,France,MARSEILLE,Corporate,2023-06-18,Silver
+C-1526,John Kim,john.kim4@example.com,(555) 815-8364,gb,manchester,home office,2022-10-20,silver
+C-1334,Jennifer Tanaka,jennifer.tanaka68@mail.com,unknown,japan,Nagoya,CORPORATE,2023-05-25,NULL
+C-1216,Lucas Williams,lucas.williams93@mail.com,,JAPAN,Tokyo,HOME OFFICE,2023-04-01,NULL
+C-2128 ,  Jennifer Patel,jennifer.patel16@example.com,+1-555-1717,BR,BRASILIA,,2022-03-20,Gold
+C-1911,Michael Wilson,michael.wilson31@mail.com,unknown,GERMANY,Cologne,HOME OFFICE,01.01.2024,Gold
+C-1739,Lerato Novak,lerato.novak20@example.com,5553239478,CA,VANCOUVER,consumer,n/a,Gold
+C-2292,Charles Mensah  ,charles.mensah92@mail.com,,AU,melbourne,Corporate,2024-09-28,bronze
+C-2363,Sarah Silva,sarah.silva39@example.com,+1-555-4448,Japan,Tokyo,CORPORATE,10/12/2022,silver
+c-1373,Thabo Johnson,thabo.johnson78@mail.com,unknown,AUS,Sydney,CORPORATE,14/08/2021,Silver
+C-1795,Kwame Nkosi,kwame.nkosi73@testmail.org,(555) 294-2775,germany,munich,Home Office,03/02/2022,Bronze
+c-2218,Ahmed Tanaka,ahmed.tanaka51@testmail.org,,U.K.,London,home office,2021-08-10,Silver
+C-1151 ,Jessica Brown,jessica.brown8@example.com,+1-555-4246,australia,Sydney,,2021/09/25,
+C-2400 ,Priya Garcia,priya.garcia22@example.com,5559968324,U.K.,manchester,Home-Office,16/04/2022,
+C-1375 ,Ahmed Silva  ,ahmed.silva12@testmail.org,5557633663,Deutschland,Berlin,home office,09/22/2024,Silver
+C-2119,Priya Moore,PRIYA.MOORE95@EXAMPLE.COM,5555371673,BRAZIL,BRASILIA,Home-Office,2021/07/15,Bronze
+C-1347 ,Susan Tanaka,susan.tanaka13@testmail.org,5558900934,Canada,Toronto,Home-Office,01.05.2021,gold
+C-1895,Thomas Hernandez,thomas.hernandez52@example.com,5554579179,US,CHICAGO,Corporate,2022/01/11,Platinum
+C-1138, Robert Moore ,robert.moore28@testmail.org,+1-555-7745,Germany,munich,Home-Office,2021-11-07,Platinum
+c-1912,Michael Moore,michael.moore7@example.com,(555) 729-5825,USA,los angeles,consumer,03/02/2024,Gold
+C-1879,Jessica Davis  ,jessica.davis71@mail.com,(555) 936-3574,Brazil,BRASILIA,Corporate,2021-03-03,bronze
+c-1828,Omar Johnson,omar.johnson23@example.com,unknown,gb,manchester,Consumer,2023-07-26,silver
+C-1748 ,,sarah.jackson94@testmail.org,unknown,U.K.,London,Home Office,2022-09-20,NULL
+C-2208 ,Thomas Johnson  ,,+1-555-7703,DE,munich,Consumer,2023-04-24,NULL
+C-1326 ,Joseph Jackson,joseph.jackson9@mail.com,+1-555-7020,AU,Perth,consumer,2024-10-22,bronze
+C-1057,karen  taylor,karen.taylor52@mail.com,+1-555-9032,brasil,BRASILIA,CONSUMER,08/10/2021,NULL
+C-1006 ,Robert Wilson,robert.wilson71@example.com,5555476583,Canada,VANCOUVER,home office,,Gold
+c-1759,Charles Lopez,charles.lopez37@mail.com,unknown,FR,Paris,Home Office,26-May-2022,Silver
+C-2369,Sarah Nkosi,sarah.nkosi68@mail.com,5552842842,JP,Nagoya,Corporate,2022-10-05,Platinum
+C-1046,Omar Patel,omar.patel49@mail.com,unknown,South Africa,cape town,corporate,07-Jul-2024,Platinum
+C-1563 ,William Miller  ,william.miller61@testmail.org,,U.K.,LEEDS,Consumer,06/03/2024,Platinum
+c-1599,Richard Kim,richard.kim61@testmail.org,+1-555-6287,BR,BRASILIA,Corporate,2022-02-14,silver
+C-1448 ,John Okafor,john.okafor68@example.com,5559618195,France,Nice,CONSUMER,2021-12-25,silver
+C-1120 ,Robert Garcia,robert.garcia47@mail.com,+1-555-9123,GERMANY,HAMBURG,,"May 21, 2022",Platinum
+c-1436,Michael Wang,michael.wang22@example.com,+1-555-6825,RSA,DURBAN,CONSUMER,2021-07-16,Bronze
+c-1789,William Mensah,william.mensah10@example.com,+1-555-5505,France,MARSEILLE,corporate,14/07/2023,Bronze
+C1069,William Lopez,william.lopez87@testmail.org,unknown,AU,BRISBANE,Home-Office,2021-04-18,Silver
+C-2103,Linda Taylor,linda.taylor54@example.com,5554663171,FR,lyon,CORPORATE,10/09/2024,
+C-1317,Joseph Smith,joseph.smith82@mail.com,(555) 527-3938,Australia,Sydney,home office,2021-09-12,gold
+C-1177 ,,lucas.thomas94@mail.com,+1-555-6279,Canada,montreal,CORPORATE,2021-01-29,NULL
+C-1904,Lucas Ivanov,lucas.ivanov34@example.com,(555) 612-5375,CANADA,VANCOUVER,CORPORATE,2022-05-10,Platinum
+C-1817 ,Mary Patel,mary.patel72@mail.com,5555820173,south africa,Johannesburg,Home-Office,02/02/2021,NULL
+C-1678,william  williams,william.williams94@example.com,+1-555-8046,IN,BANGALORE,Home-Office,2024-06-23,Gold
+C-2199,  Robert Rodriguez,robert.rodriguez84@testmail.org,5551797935,united states,los angeles,Consumer,23/04/2024,Platinum
+c-2283,Lerato Davis,lerato.davis73@example.com,,Brazil,Sao Paulo,Home-Office,22/10/2022,Bronze
+C-1671,Charles Tanaka,charles.tanaka80@testmail.org,unknown,ZA,Johannesburg,CONSUMER,2023-05-06,Gold
+C-1209,Chen Okafor,chen.okafor15@mail.com,,Germany,munich,Home-Office,2024-10-14,NULL
+c-2374,Lerato Dube,lerato.dube51@mail.com,5557334110,JP,osaka,CORPORATE,2023/07/14,bronze
+C1822,Sarah Jackson,sarah.jackson41@testmail.org,5553162530,RSA,Johannesburg,Home Office,2024-06-10,Bronze
+C-1364,Elizabeth Kim,elizabeth.kim59@example.com,+1-555-2669,INDIA,Mumbai,CORPORATE,2021-08-05,
+C1485,Lerato Kim,lerato.kim67@testmail.org,unknown,Germany,Berlin,Corporate,08/01/2021,Silver
+C-2107 ,Linda Lopez,linda.lopez92@mail.com,,Germany,Cologne,home office,04/22/2023,NULL
+C-2011 ,Lerato Miller,lerato.miller29@testmail.org,,Brazil,rio de janeiro,Consumer,04/25/2022,bronze
+c-1198,Charles Novak  , charles.novak99@example.com ,(555) 107-2072,U.S., Houston,Corporate,07-Jan-2024,Platinum
+C-1292 ,Thabo Anderson,thabo.anderson70@example.com,unknown,australia,BRISBANE,Home Office,07.01.2021,bronze
+C-1178,Karen Garcia,karen.garcia94@testmail.org,5553244614,JAPAN,KYOTO,CONSUMER,2024/05/06,Platinum
+C-1377,Amara Wilson,amara.wilson24@mail.com,+1-555-9649,United Kingdom,London,corporate,2021-02-19,bronze
+C-2043,Nina Jackson,,+1-555-5879,gb,Bristol ,Home-Office,06-Mar-2022,NULL
+C2056,Robert Mensah,robert.mensah24@mail.com,5556575585,india ,Chennai,home office,13/04/2021,Gold
+C1091,Michael Wilson,michael.wilson97@example.com,+1-555-9341,Germany,munich,home office,2022-02-12,NULL
+C2212,Karen Brown,karen.brown39@example.com,+1-555-6454,united states,CHICAGO,HOME OFFICE,09/06/2024,Silver
+C-2049,Lucas Okafor,lucas.okafor47@testmail.org,,U.K.,manchester,Consumer,2021-10-18,silver
+C2158,Yuki Tanaka,yuki.tanaka67@example.com,,BR,BRASILIA,consumer,22.07.2021,NULL
+C-2236 ,Omar Miller,omar.miller67@mail.com,(555) 215-2103,United States,New York,HOME OFFICE,2022/02/15,Silver
+C1775,Jennifer Haddad,jennifer.haddad44@example.com,+1-555-1188,Canada,VANCOUVER,Home-Office,03/09/2021,
+c-2036,Lerato Kim,lerato.kim11@mail.com,+1-555-9761,INDIA,Chennai,CONSUMER,20.04.2023,NULL
+C-2238 ,CHARLES NOVAK,,(555) 681-1851,INDIA,BANGALORE,consumer,09.05.2023,gold
+C-1083,Linda Jones,linda.jones12@testmail.org,5555871470,FRANCE,lyon,HOME OFFICE,17.10.2022,Silver
+C-1670 , Chen Ivanov ,chen.ivanov63@testmail.org,+1-555-6633,JP,osaka,Home Office,2024-03-06,silver
+C2205,Kwame Garcia,kwame.garcia10@example.com,,RSA,DURBAN,CORPORATE,10/12/2021,NULL
+C-2108,Charles Nkosi,charles.nkosi63@testmail.org,(555) 866-1827,canada,montreal,Home Office,2021-12-23,Platinum
+c-1418, William Haddad ,william.haddad37@testmail.org,5552342445,india ,Chennai,home office,07/08/2023,Platinum
+c-1758,Susan Haddad,susan.haddad66@example.com,unknown,AUS,Perth,Consumer,04/16/2023,Platinum
+C1460,  Omar Okafor,omar.okafor76@testmail.org,5559809266,CA,montreal,corporate,2021-01-19,Bronze
+C1613,SUSAN WANG,SUSAN.WANG49@MAIL.COM,,fr,Paris,CONSUMER,17/02/2024,
+C-1012 ,Yuki Smith,yuki.smith55@testmail.org,(555) 258-4111,Germany,Berlin,Consumer,13/02/2024,NULL
+C1222,Amara Thomas,amara.thomas36@mail.com,,Japan,KYOTO,CONSUMER,2022-03-31,NULL
+C-2367 ,Thomas Wilson  ,thomas.wilson64@testmail.org,+1-555-9014,Great Britain,LEEDS,Home-Office,2024-04-23,silver
+c-1201,Charles Patel,charles.patel94@testmail.org,+1-555-1182,Canada,Calgary,consumer,04-Feb-2023,gold
+C1507,lucas  moore,lucas.moore13@example.com,5554253632,BR,rio de janeiro,corporate,21/08/2024,Platinum
+C2265,Barbara Rodriguez,barbara.rodriguez58@testmail.org,(555) 754-8586,united states,New York,Home-Office,2023-10-04,Silver
+C-1030,Karen Kim,karen.kim69#example.com,+1-555-7071,England,Bristol ,CORPORATE,"May 28, 2023",Silver
+c-1770,Richard Mensah,RICHARD.MENSAH58@EXAMPLE.COM,5554425296,germany,Cologne,consumer,2022-04-08,Platinum
+C-2060 ,NINA JOHNSON,NINA.JOHNSON44@MAIL.COM,(555) 546-2261,CA,montreal,home office,2022-06-06,Silver
+c-1353,Thomas Garcia, thomas.garcia27@example.com ,(555) 898-7592,Canada,VANCOUVER,Home Office,2021/11/30,Silver
+c-1327,Robert Lopez,robert.lopez16@example.com,5557714837,DE,Cologne,HOME OFFICE,20-May-2023,bronze
+c-1942,JOSEPH BROWN,joseph.brown9@mail.com,5555568225,Deutschland,Cologne,corporate,18-Feb-2021,Bronze
+C-1447,Lerato Dube,lerato.dube94@example.com,,Brazil,BRASILIA,Consumer,10-Sep-2023,gold
+c-1181,Michael Thomas,michael.thomas26@mail.com,(555) 264-1645,gb,Bristol ,Consumer,,bronze
+C2311,  Jennifer Nkosi,jennifer.nkosi97@example.com,(555) 955-4776,CA,montreal,Home Office,2024-05-31,silver
+c-1302,N/A,richard.hernandez36@example.com,5553872281,INDIA,BANGALORE,Home-Office,08/16/2021,NULL
+c-2084,Elizabeth Kim,elizabeth.kim26@mail.com,+1-555-1203,canada,VANCOUVER,Corporate,2021-08-23,Gold
+C-1192,Amara Tanaka,amara.tanaka86@testmail.org,unknown,Germany,Berlin,Consumer,2023-05-05,Silver
+c-2150,Priya Brown,,,AUS,BRISBANE,CORPORATE,2023-03-03,Gold
+C-2210,JAMES RODRIGUEZ,james.rodriguez35@mail.com,+1-555-2897,USA,CHICAGO,CORPORATE,24.05.2024,
+C-2089,  Amara Silva,amara.silva62@testmail.org,5551837366,FR,Nice,corporate,09/06/2021,NULL
+c-1620,John Silva,john.silva41@example.com,,japan,osaka,Corporate,2024-09-09,
+C1267,Richard Hernandez,richard.hernandez5@testmail.org,,DE,Berlin,corporate,10/06/2021,NULL
+C-1793,David Anderson,david.anderson16@example.com,unknown,brasil,BRASILIA,consumer,2021-07-29,Silver
+C1268,Mary Miller,mary.miller20@mail.com,unknown,BRAZIL,Sao Paulo,corporate,2021-03-05,Bronze
+C-1888,Elizabeth Rodriguez,elizabeth.rodriguez56@mail.com,unknown,Brazil,rio de janeiro,corporate,2021-12-29,Silver
+C-2359,Jessica Kim,jessica.kim71@example.com,5557992491,BR,BRASILIA,home office,2021-07-02,Platinum
+C-1506,Ahmed Novak,ahmed.novak24@mail.com,5558594054,germany,Berlin,consumer,2021-02-28,Platinum
+c-1261,Elizabeth Garcia,elizabeth.garcia40@testmail.org,(555) 741-3960,south africa,Johannesburg,corporate,,
+C-1933,James Thomas  ,james.thomas71@example.com,,gb,LEEDS,corporate,18/02/2024,gold
+C-1376,KAREN JACKSON  ,KAREN.JACKSON70@TESTMAIL.ORG,+1-555-9548,United States,Seattle,Consumer,2021-04-19,
+C-1350,Ahmed Anderson,ahmed.anderson46#example.com,(555) 568-9077,Germany,HAMBURG,corporate,2024-02-23,NULL
+C2370,Jessica Lopez,jessica.lopez8#example.com,5554597014,Australia,melbourne,CORPORATE,20-Jul-2023,Bronze
+C-2040 ,Michael Wang, michael.wang19@example.com ,5554917508,UK,LEEDS,corporate,2023/08/08,Silver
+C2246,Amara Williams,amara.williams17@testmail.org,+1-555-5912,india ,delhi,Consumer,30/01/2023,
+c-1528,Priya Lopez,priya.lopez10@testmail.org,+1-555-3083,Brazil,rio de janeiro,Home-Office,2021-06-10,Gold
+C-2399 ,Jennifer Haddad,jennifer.haddad51@mail.com,+1-555-9163,U.S.,CHICAGO,CONSUMER,2023-12-22,Bronze
+C-1865,N/A,lerato.smith74@mail.com,+1-555-5894,CA,Calgary,corporate,06-Oct-2021,NULL
+C-2020,  Chen Jones,chen.jones28@testmail.org,5555556644,DE,Cologne,Home Office,2022-07-07,Silver
+c-1900,Jennifer Wang,jennifer.wang73@mail.com,+1-555-1173,U.S.A.,New York,CONSUMER,2021-05-02,Gold
+C1653,Jennifer Wang,jennifer.wang67@mail.com,,BR,rio de janeiro,Home Office,2024-01-24,
+C-1195 ,Yuki Johnson,yuki.johnson33@example.com,(555) 826-3536,U.K.,London,Home-Office,2022-11-08,NULL
+C-1717 ,Jessica Wilson,jessica.wilson44@example.com,unknown,SOUTH AFRICA,Johannesburg,corporate,06/06/2022,NULL
+C1409,Ahmed Wilson,ahmed.wilson2@mail.com,,United Kingdom,London,Corporate,2021-08-23,
+C-2033 ,John Johnson,john.johnson53@example.com,(555) 230-4969,England,London,,21-Apr-2021,Silver
+c-1537,John Davis,john.davis85@mail.com,unknown,australia,BRISBANE,Home-Office,2021-03-06,Platinum
+C-1077 ,MARY WILSON,mary.wilson48@mail.com,(555) 907-2106,Brazil,BRASILIA,CORPORATE,2021-02-03,gold
+c-2129,William Tanaka,william.tanaka60@testmail.org,,South Africa,Johannesburg,HOME OFFICE,2024-05-08,
+C-1176,Barbara Silva,barbara.silva82@example.com,unknown,south africa,Pretoria,consumer,2021-01-10,Platinum
+c-1640,Thomas Silva,thomas.silva42@testmail.org,+1-555-6710,australia,BRISBANE,Corporate,2023-04-02,bronze
+C-1117,Priya Johnson,priya.johnson99@testmail.org,5551497036,BRAZIL,rio de janeiro,HOME OFFICE,2024-05-04,Platinum
+c-1405,Charles Miller,charles.miller48@testmail.org,(555) 434-7731,Canada,montreal,home office,2021-01-23,silver
+C1116,,john.garcia19@testmail.org,unknown,india ,BANGALORE,CONSUMER,03/27/2023,bronze
+C1987,Chen Garcia,chen.garcia17@example.com,(555) 725-8146,CA,Calgary,CONSUMER,2022-10-25,Bronze
+C-1478 ,Lucas Johnson,lucas.johnson20@testmail.org,5553392808,RSA,Johannesburg,home office,09.07.2024,Silver
+c-1596,Omar Miller,omar.miller21@testmail.org,unknown,U.K.,LEEDS,consumer,04/02/2023,gold
+C-2387 ,Kwame Ivanov,kwame.ivanov15@example.com,unknown,australia,Perth,Corporate,11/09/2022,gold
+C-1830 ,Joseph Garcia,joseph.garcia34@mail.com,,AU,Sydney,CONSUMER,2024-03-28,gold
+C-2018,William Williams,william.williams96@testmail.org,(555) 770-7387,GERMANY,Berlin,,2023-08-26,Gold
+C-2185,Thabo Johnson,thabo.johnson73@example.com,(555) 980-7583,CANADA,montreal,CONSUMER,2021-02-09,gold
+C2125,Thabo Rodriguez,thabo.rodriguez8@testmail.org,,Australia,BRISBANE,consumer,10/22/2024,silver
+C-1915 ,Joseph Ivanov,joseph.ivanov13@testmail.org,(555) 235-2163,RSA,Johannesburg,consumer,2024-01-06,Bronze
+C-1441,  Susan Tanaka,,5557024113,JP,Nagoya,corporate,09/06/2022,Silver
+C1573,Sarah Johnson,sarah.johnson91@mail.com,unknown,JAPAN,Nagoya,HOME OFFICE,2022-07-16,Bronze
+C-1704,THOMAS TAYLOR,THOMAS.TAYLOR90@TESTMAIL.ORG,5554497183,England,Bristol ,Home-Office,n/a,
+c-1123,Thomas Wang,THOMAS.WANG77@EXAMPLE.COM,unknown,France,MARSEILLE,HOME OFFICE,2023/09/09,bronze
+C-2137 ,  David Miller,david.miller18@mail.com,,FRANCE,MARSEILLE,home office,05/07/2022,Silver
+C-1968,Charles Moore,charles.moore70@mail.com,+1-555-9183,RSA,Johannesburg,corporate,2024-01-03,Gold
+C-1788,Karen Okafor,karen.okafor74@mail.com,,Great Britain,Bristol ,Consumer,11-Aug-2021,Platinum
+C-2083 ,  Linda Ivanov,linda.ivanov17@mail.com,+1-555-4578,Canada,VANCOUVER,CONSUMER,2022-07-31,
+C-1098, Joseph Jackson ,joseph.jackson23@example.com,+1-555-9116,japan,Tokyo,CORPORATE,25.03.2023,NULL
+C1827,Thabo Taylor,thabo.taylor35@mail.com,(555) 258-1535,RSA,Johannesburg,home office,10/05/2021,silver
+C1015,William Taylor,william.taylor2@testmail.org,5553253031,India,Mumbai,CONSUMER,02/10/2024,gold
+C-1733,Lerato Anderson,lerato.anderson65@example.com,(555) 438-8206,AUS,melbourne,Home Office,2021-11-11,Bronze
+C-1774,Robert Davis,robert.davis43@testmail.org,(555) 145-8007,USA,los angeles,consumer,10/06/2021,bronze
+C-2132 ,Sofia Brown,sofia.brown58@example.com,,France,lyon,consumer,2022-08-30,bronze
+C-1805, Karen Rodriguez ,karen.rodriguez7@example.com,,IN,BANGALORE,Corporate,03/22/2023,bronze
+C1668,Jennifer Hernandez  ,jennifer.hernandez9@mail.com,5558970642,south africa,DURBAN,HOME OFFICE,2024/06/30,Silver
+C-1980 ,Nina Nkosi,nina.nkosi77@mail.com,,U.K.,London,Corporate,"Sep 21, 2022",Gold
+C-1885 ,Omar Garcia,omar.garcia70@mail.com,unknown,JAPAN,Tokyo,CORPORATE,2024-02-17,gold
+c-2194,THABO TANAKA,THABO.TANAKA36@TESTMAIL.ORG,unknown,USA, Houston,Home-Office,2024-06-10,bronze
+C1349,Lucas Martinez,lucas.martinez41@mail.com,unknown,SOUTH AFRICA,Johannesburg,Consumer,2021-12-04,Gold
+C-2378 ,  Thabo Anderson,thabo.anderson13@mail.com,unknown,US,Seattle,corporate,2021-10-29,silver
+C1211,Barbara Okafor,barbara.okafor77@testmail.org,+1-555-4765,Japan,osaka,HOME OFFICE,"May 21, 2021",bronze
+C1011,Lucas Garcia,LUCAS.GARCIA71@EXAMPLE.COM,+1-555-1828,GERMANY,munich,home office,2021-07-20,Bronze
+C2222,,john.martinez54@example.com,(555) 208-4921,brasil,BRASILIA,Home-Office,10/07/2024,Bronze
+c-2080,Jennifer Kim,jennifer.kim37@testmail.org,unknown,united states, Houston,home office,n/a,Platinum
+C-1281,Lucas Okafor,lucas.okafor65@mail.com,+1-555-9948,Deutschland,Cologne,consumer,22.04.2023,bronze
+C-2249 ,Michael Silva,michael.silva61@example.com,,AU,Perth,Consumer,10-Feb-2023,Platinum
+C-1359 ,Jennifer Martinez,jennifer.martinez20@testmail.org,unknown,FRANCE,lyon,Home Office,2023-07-01,Platinum
+C-1989 ,Amara Smith,amara.smith94@mail.com,(555) 270-1923,FR,lyon,consumer,2022-03-23,
+C-1959,Elizabeth Hernandez,elizabeth.hernandez50@mail.com,(555) 829-5173,GERMANY,Cologne,Corporate,30-Dec-2023,bronze
+C-2200,  Linda Wilson,linda.wilson6@example.com,unknown,CA,VANCOUVER,CONSUMER,2022-08-21,silver
+C-2176 ,Susan Haddad,susan.haddad63@mail.com,unknown,United Kingdom,LEEDS,corporate,2024-06-18,Gold
+C-1215 ,Priya Silva,priya.silva96@example.com,,japan,Tokyo,Consumer,"Jul 04, 2023",
+C-2058 ,David Miller,david.miller53@testmail.org,unknown,JP,osaka,CORPORATE,"Mar 03, 2021",Gold
+C-1386 ,,thomas.wang87@testmail.org,+1-555-6292,BRAZIL,rio de janeiro,Consumer,2021-04-17,Gold
+C-2065,Joseph Nkosi,joseph.nkosi8@example.com,(555) 211-4587,BRAZIL,BRASILIA,home office,2022/12/18,Silver
+C2310,Yuki Hernandez,yuki.hernandez5@testmail.org,,RSA,Pretoria,CONSUMER,2021-12-24,NULL
+C1684,Kwame Nkosi,kwame.nkosi81@testmail.org,unknown,india ,Mumbai,consumer,2022-04-14,gold
+c-2134,Robert Miller,robert.miller8@testmail.org,+1-555-5328,IN,Chennai,CORPORATE,2023-02-08,bronze
+C-2383 ,Jennifer Smith,jennifer.smith11@mail.com,5554651932,France,Paris,consumer,2022/09/30,bronze
+C1754,John Dube,john.dube5@example.com,,UK,LEEDS,Home Office,23.04.2021,gold
+C1736,Kwame Moore,kwame.moore76@mail.com,(555) 943-3424,INDIA,Chennai,consumer,12/06/2022,Platinum
+C1136,William Kim, william.kim86@example.com ,(555) 153-7493,india ,Mumbai,Consumer,2024-08-21,silver
+C-1032 ,Amara Garcia,amara.garcia77@testmail.org,(555) 629-4130,AU,Perth,Corporate,07/20/2022,
+c-2231,Robert Dube,robert.dube45@example.com,5557580894,SOUTH AFRICA,Pretoria,corporate,25/05/2022,Platinum
+C2335,Susan Okafor,susan.okafor78@mail.com,+1-555-1948,south africa,Pretoria,HOME OFFICE,05.12.2022,bronze
+C1491,Omar Mensah  ,omar.mensah12@example.com,unknown,Japan,Nagoya,,22.02.2021,gold
+c-1066,Linda Moore,linda.moore83@example.com,(555) 249-5193,Great Britain,manchester,consumer,"Apr 29, 2022",
+C1443,Jessica Williams  ,jessica.williams9@mail.com,(555) 471-6464,JP,KYOTO,,04.08.2024,Platinum
+C1935,Barbara Haddad,barbara.haddad80@mail.com,(555) 771-1807,DE,munich,consumer,2022-03-09,
+C-2190 ,Patricia Okafor  ,patricia.okafor48@example.com,5553671838,BRAZIL,rio de janeiro,Home Office,2022-05-26,silver
+C-1873 ,Elizabeth Ivanov,elizabeth.ivanov94@mail.com,(555) 561-8182,FRANCE,MARSEILLE,CONSUMER,2024-10-29,NULL
+C-1635,KAREN MOORE,KAREN.MOORE57@MAIL.COM,+1-555-9867,brasil,rio de janeiro,Consumer,2021/09/13,bronze
+c-1792,Lerato Anderson,lerato.anderson38@testmail.org,unknown,AU,melbourne,Corporate,03/24/2021,NULL
+C-1482,Sarah Taylor,sarah.taylor28@mail.com,5552046902,England,Bristol ,Corporate,09.03.2024,Platinum
+C-2277 ,Thabo Lopez,thabo.lopez98@mail.com,unknown,ZA,Johannesburg,home office,2022-06-12,Bronze
+C-1658 ,John Tanaka,JOHN.TANAKA15@EXAMPLE.COM,(555) 910-9004,CA,montreal,corporate,25-Aug-2021,Platinum
+C-1974 ,Ahmed Silva,ahmed.silva72@example.com,,DE,Berlin,consumer,25.10.2023,Platinum
+C-2239,James Williams,james.williams45@testmail.org,unknown,united states,Seattle,Consumer,08/08/2024,Bronze
+c-1348,John Nkosi,john.nkosi60@example.com,(555) 827-9690,germany,Berlin,CONSUMER,03.07.2021,Gold
+C-1263,KAREN HERNANDEZ,karen.hernandez23@example.com,unknown,japan,Tokyo,corporate,2024/10/08,bronze
+c-1555,Thabo Moore,thabo.moore86@mail.com,5559069153,South Africa,cape town,corporate,2023-10-01,silver
+C-1697,Susan Brown,susan.brown15@example.com,+1-555-8458,AU,Sydney,CONSUMER,2022-04-26,Platinum
+C1001,Mary Haddad  ,mary.haddad95@testmail.org,(555) 132-1488,UK,London,HOME OFFICE,2021-06-28,Gold
+C2050,John Mensah  ,john.mensah90@testmail.org,5553297699,RSA,DURBAN,Corporate,,Gold
+C-1836,Linda Okafor,linda.okafor24@example.com,unknown,U.S., Houston,Corporate,05-Sep-2021,silver
+c-1586,Sofia Garcia,sofia.garcia11@mail.com,5553699181,INDIA,Chennai,Consumer,27.07.2021,Platinum
+c-1604,Joseph Smith  ,,5553859007,INDIA,BANGALORE,Home Office,08/11/2023,Silver
+C-1264 ,Robert Martinez,robert.martinez68@mail.com,+1-555-4438,Canada,Calgary,Home-Office,11.12.2023,Gold
+c-1625,N/A,linda.dube52@testmail.org,+1-555-5344,ZA,Johannesburg,Consumer,2023-02-04,Platinum
+C-1701,William Novak,william.novak19@testmail.org,(555) 747-3612,AU,Sydney,consumer,01/12/2022,NULL
+C-1130 ,Lerato Anderson,lerato.anderson11@testmail.org,(555) 399-1535,CA,montreal,Home-Office,05-Mar-2021,NULL
+C-1869,Sarah Tanaka,sarah.tanaka33@testmail.org,+1-555-7361,DE,Cologne,home office,2023-11-25,bronze
+C-1600,Ahmed Moore,ahmed.moore21@example.com,unknown,DE,Cologne,Home Office,2023/08/05,NULL
+C-2243 ,richard  garcia,richard.garcia93@mail.com,(555) 649-4397,fr,MARSEILLE,consumer,2021-02-27,
+C1877,Ahmed Moore,ahmed.moore73@testmail.org,5552022082,brasil,rio de janeiro,CONSUMER,2023-05-22,
+C-1300,Ahmed Johnson,ahmed.johnson4@mail.com,unknown,japan,Nagoya,CORPORATE,2023-11-21,silver
+C-2076,David Jones,david.jones81@testmail.org,+1-555-9842,IN,Chennai,Home Office,2022-10-21,silver
+C-1213,Priya Nkosi,priya.nkosi11@mail.com,+1-555-9908,Canada,Toronto,Home Office,05/10/2024,gold
+C-1834,N/A,susan.kim74@example.com,5552551474,GERMANY,Cologne,HOME OFFICE,04/16/2024,silver
+C-2152,Thabo Kim,thabo.kim53@example.com,(555) 929-5387,RSA,Pretoria,Consumer,2021-04-04,Bronze
+C-1404, Susan Wilson ,susan.wilson73@mail.com,unknown,CANADA,Toronto,Home-Office,2024-08-01,bronze
+C2097, Lucas Mensah ,lucas.mensah21@example.com,(555) 803-4840,brasil,rio de janeiro,Home-Office,2022-02-27,gold
+C-2021,Priya Hernandez  ,priya.hernandez84@mail.com,5553247082,CA,VANCOUVER,CORPORATE,2024-05-19,bronze
+c-1527,  Lucas Mensah,lucas.mensah13@example.com,unknown,Deutschland,Berlin,HOME OFFICE,"Mar 10, 2021",
+c-1524,Kwame Taylor,kwame.taylor51@example.com,unknown,RSA,DURBAN,CORPORATE,08/14/2024,Platinum
+C-1042,Lerato Brown,lerato.brown21@mail.com,(555) 665-7684,Australia,Perth,CONSUMER,03-Feb-2024,NULL
+C1342,Sofia Ivanov,sofia.ivanov21@testmail.org,unknown,australia,Perth,Consumer,2022-06-19,
+C-1008,Patricia Davis,PATRICIA.DAVIS98@EXAMPLE.COM,5553770370,FR,lyon,Corporate,2023-12-27,gold
+c-1906,Elizabeth Davis,ELIZABETH.DAVIS95@EXAMPLE.COM,5551778376,GERMANY,Berlin,HOME OFFICE,2021-03-07,Gold
+C-2004 ,Susan Wilson,susan.wilson45@testmail.org,5554506199,AUS,Sydney,CORPORATE,12.05.2024,Platinum
+C2225,Charles Silva,charles.silva11@testmail.org,5558180834,Japan,KYOTO,home office,14-Jul-2023,bronze
+c-1548,Omar Tanaka  ,omar.tanaka44@testmail.org,5552237362,DE,Cologne,Home Office,31/05/2024,Silver
+C-1950,David Silva,david.silva51@mail.com,,United Kingdom,Bristol ,consumer,12/19/2023,bronze
+C-2028 ,Joseph Davis  ,joseph.davis58@example.com,unknown,IN,BANGALORE,CONSUMER,16.07.2021,Gold
+c-1577,Ahmed Williams,ahmed.williams25@testmail.org,(555) 154-7214,ZA,cape town,Home Office,2021-09-29,silver
+C1924, Yuki Wilson ,yuki.wilson31@example.com,unknown,South Africa,DURBAN,consumer,2023-07-18,Gold
+c-1333,Michael Tanaka,michael.tanaka44@example.com,,Australia,melbourne,Consumer,06/13/2024,silver
+C1310,Nina Taylor,nina.taylor34@example.com,5553488704,japan,Nagoya,Home-Office,19-Sep-2023,Gold
+c-1642,Charles Silva,charles.silva12@testmail.org,5553445538,brasil,rio de janeiro,Home Office,09.05.2024,Gold
+C-1993,Joseph Thomas  ,joseph.thomas11@example.com,,South Africa,Pretoria,CONSUMER,16/02/2022,gold
+c-1186,Patricia Smith,patricia.smith22@example.com,+1-555-6253,Deutschland,munich,Home Office,2023-10-04,
+C-2008,Lerato Miller,lerato.miller18@testmail.org,,Germany,munich,Corporate,07/29/2021,Bronze
+c-1920,Sofia Jones,sofia.jones85@testmail.org,unknown,japan,osaka,corporate,15.03.2024,Silver
+C2009,Lerato Wilson,lerato.wilson78@testmail.org,unknown,canada,VANCOUVER,CORPORATE,08-Jan-2021,gold
+C1204,Sarah Mensah,sarah.mensah60@mail.com,unknown,Canada,VANCOUVER,CONSUMER,2023-01-05,bronze
+C-2273,David Tanaka,david.tanaka72@example.com,(555) 451-4718,US,Seattle,Corporate,01-Oct-2022,gold
+C-1277 ,Michael Wang,MICHAEL.WANG28@EXAMPLE.COM,,Great Britain,LEEDS,Home-Office,2021-10-12,gold
+C1495,Susan Smith  ,susan.smith17@mail.com,unknown,gb,LEEDS,home office,15.07.2022,silver
+C1051,Chen Moore,chen.moore62@mail.com,(555) 579-2233,DE,HAMBURG,Home Office,,NULL
+C-1519,Patricia Williams,patricia.williams77@example.com,+1-555-8888,Australia,melbourne,HOME OFFICE,19/08/2022,silver
+C-1244 ,Thomas Lopez,thomas.lopez37@testmail.org,5551110206,CANADA,montreal,Consumer,03.02.2021,Gold
+c-1155,Yuki Lopez,yuki.lopez90@mail.com,unknown,FRANCE,Nice,CONSUMER,2024-04-26,silver
+C-1585 ,James Okafor,james.okafor25@example.com,,BR,rio de janeiro,corporate,"Mar 09, 2022",Bronze
+C1672,NINA ANDERSON,nina.anderson98@testmail.org,unknown,India,Mumbai,Corporate,2023-07-28,Bronze
+C-1122 ,Sarah Mensah,sarah.mensah70@example.com,,CA,Toronto,Home Office,2024-10-28,Gold
+C-2293, Ahmed Anderson ,ahmed.anderson48@example.com,unknown,gb,Bristol ,Home Office,2022-08-29,Gold
+c-1307,Robert Jackson,robert.jackson84@mail.com,5556376490,brasil,BRASILIA,corporate,2024-04-03,
+C-1707,Yuki Dube  ,yuki.dube23@mail.com,,Japan,osaka,consumer,24/08/2022,Bronze
+C-1703,James Novak,james.novak40@example.com,(555) 945-4428,France,Paris,consumer,"Apr 12, 2023",bronze
+c-2186,DAVID GARCIA,david.garcia84@example.com,(555) 970-2237,fr,MARSEILLE,Home-Office,2021-07-15,Silver
+C1522,Thabo Thomas  ,thabo.thomas48@testmail.org,,FR,lyon,,18/07/2022,Bronze
+C-1168 ,David Martinez,david.martinez78@testmail.org,,fr,Paris,CONSUMER,02-Jul-2021,Platinum
+c-2218,Ahmed Tanaka,ahmed.tanaka51@testmail.org,,U.K.,London,home office,2021-08-10,Silver
+C-1901 ,Kwame Johnson,kwame.johnson98@mail.com,unknown,australia,Sydney,consumer,n/a,Platinum
+C1853,Omar Novak  ,omar.novak58@mail.com,unknown,brasil,rio de janeiro,HOME OFFICE,"Dec 05, 2023",Gold
+C1152,Jennifer Novak,jennifer.novak74#example.com,,GERMANY,HAMBURG,CONSUMER,2023-06-07,Silver
+C-1053,Karen Thomas,karen.thomas59@mail.com,+1-555-9850,U.S., Houston,corporate,n/a,gold
+C-1008,Patricia Davis,PATRICIA.DAVIS98@EXAMPLE.COM,5553770370,FR,lyon,Corporate,2023-12-27,gold
+C1632,Patricia Dube,patricia.dube22@mail.com,(555) 796-3713,BRAZIL,Sao Paulo,Home Office,2021/11/22,Platinum
+C-1306 ,John Martinez,john.martinez74@example.com,5559635845,Brazil,Sao Paulo,home office,2021-06-15,Silver
+c-1502,William Williams,william.williams69@example.com,+1-555-5254,fr,Paris,Home-Office,2021-04-18,Silver
+C-1274 ,Ahmed Martinez,ahmed.martinez79@mail.com,,England,London,consumer,15/01/2023,Silver
+c-1926,Priya Ivanov  ,priya.ivanov71@mail.com,5554508371,australia,melbourne,HOME OFFICE,2021-07-09,
+C1512,Thabo Brown,,(555) 465-9156,JAPAN,KYOTO,consumer,28.03.2022,bronze
+C-1101,Patricia Wang  ,patricia.wang91@mail.com,(555) 476-4618,FR,lyon,Home-Office,29-Aug-2021,
+C-1276 ,Kwame Miller,kwame.miller70@testmail.org,+1-555-3835,Great Britain,Bristol ,consumer,2022-04-29,Platinum
+C-1429 ,John Jones,john.jones71@mail.com,(555) 218-8899,JP,osaka,consumer,11.12.2021,Bronze
+C2388, Mary Kim ,mary.kim77#example.com,,Canada,Toronto,home office,04/10/2024,Platinum
+C-1385 ,Richard Mensah,richard.mensah22@testmail.org,(555) 166-3101,U.S.A.,Seattle,HOME OFFICE,2022-02-01,Bronze
+C-1190 ,Patricia Jackson,patricia.jackson23@testmail.org,,united states,Seattle,CORPORATE,2024-03-30,silver
+c-1610,lerato  garcia,lerato.garcia39@example.com,(555) 753-9824,Australia,melbourne,HOME OFFICE,27-Jun-2023,
+C-1314 ,Jennifer Jackson,jennifer.jackson51@example.com,5551940322,US,los angeles,Home Office,2023-10-02,Gold
+C1286,Omar Thomas,omar.thomas30@mail.com,unknown,AU,Sydney,home office,2024-10-31,NULL
+C-2371,Sarah Miller,sarah.miller64@testmail.org,5554775141,England,Bristol ,consumer,2022-09-27,Bronze
+C-1531 ,Jennifer Novak,jennifer.novak5#example.com,,japan,osaka,,"Oct 15, 2023",silver
+C-2023 ,Sarah Martinez,sarah.martinez85@testmail.org,5559232507,BR,Sao Paulo,Consumer,07/01/2021,NULL
+C2124,Sarah Jackson,sarah.jackson31@example.com,5551542718,SOUTH AFRICA,cape town,CORPORATE,2024/09/09,Bronze
+C1584,David Wilson,david.wilson55@testmail.org,unknown,South Africa,cape town,CONSUMER,2023-03-18,gold
+C-1913,david  ivanov,david.ivanov47@testmail.org,+1-555-4215,FRANCE,Paris,Consumer,18-May-2024,Silver
+C-1070 ,Karen Patel, karen.patel72@example.com ,+1-555-6381,SOUTH AFRICA,DURBAN,,11.02.2023,gold
+C-1704,Thomas Taylor,thomas.taylor90@testmail.org,5554497183,England,Bristol ,Home-Office,n/a,
+C-1957,Ahmed Williams,ahmed.williams85@example.com,,IN,Chennai,consumer,23/08/2022,
+C2250,  Jessica Miller,jessica.miller47@example.com,(555) 241-7223,BRAZIL,BRASILIA,CONSUMER,2021-11-27,bronze
+C-2328,  John Patel,john.patel74@testmail.org,unknown,CA,Calgary,Home-Office,06/11/2021,Platinum
+c-1730,Elizabeth Taylor,elizabeth.taylor3@example.com,,CA,montreal,Home Office,2023-06-19,Silver
+C-2278 ,Joseph Williams,joseph.williams80@testmail.org,5551995162,CA,Toronto,Home-Office,20/11/2022,Silver
+c-1237,Jennifer Davis,jennifer.davis98@testmail.org,+1-555-1979,south africa,Pretoria,HOME OFFICE,03-May-2021,
+C-1798 ,Yuki Lopez,yuki.lopez72@mail.com,unknown,CA,VANCOUVER,consumer,2023-05-23,Gold
+C1267,RICHARD HERNANDEZ,RICHARD.HERNANDEZ5@TESTMAIL.ORG,,DE,Berlin,corporate,10/06/2021,NULL
+C2097, LUCAS MENSAH ,LUCAS.MENSAH21@EXAMPLE.COM,(555) 803-4840,brasil,rio de janeiro,Home-Office,2022-02-27,gold
+C-1245,Elizabeth Brown  ,elizabeth.brown75@example.com,unknown,BRAZIL,BRASILIA,consumer,"Apr 23, 2022",Silver
+C1052,Ahmed Lopez,ahmed.lopez14@testmail.org,+1-555-8724,gb,Bristol ,corporate,2022-04-24,Bronze
+c-1971,Thomas Jackson  ,thomas.jackson66@testmail.org,,japan,Tokyo,HOME OFFICE,2021-08-18,NULL
+C-2167,Susan Brown,susan.brown7@testmail.org,(555) 332-6287,BRAZIL,BRASILIA,consumer,29-Jul-2021,NULL
+C-2202,Karen Ivanov,karen.ivanov1@example.com,(555) 396-2507,Great Britain,Bristol ,corporate,2023/12/03,bronze
+C-1188 ,Ahmed Hernandez,ahmed.hernandez13@testmail.org,unknown,fr,Paris,CONSUMER,"Mar 31, 2022",Platinum
+C1650,  James Smith,james.smith73@mail.com,unknown,BR,rio de janeiro,CONSUMER,05/23/2021,
+c-1221,Richard Davis,richard.davis32@testmail.org,+1-555-3555,AU,Sydney,HOME OFFICE,"Dec 31, 2022",gold
+c-1633,Ahmed Hernandez,AHMED.HERNANDEZ91@EXAMPLE.COM,,AUS,melbourne,CONSUMER,"Feb 13, 2024",silver
+C-1728,william  patel,william.patel1@mail.com,unknown,FR,Nice,HOME OFFICE,08/02/2023,Platinum
+C-2127 ,,chen.thomas67@mail.com,(555) 932-1849,Germany,Cologne,Home Office,2021-04-10,Silver
+c-2287,Jessica Jackson,,+1-555-2258,gb,Bristol ,Consumer,08/02/2022,bronze
+C-2174 ,David Jackson,david.jackson26@example.com,unknown,JAPAN,osaka,Corporate,07/11/2021,bronze
+C1954,William Garcia,william.garcia44@testmail.org,(555) 305-3186,us,los angeles,,,gold
+C-1064 ,Barbara Jones,barbara.jones86@mail.com,+1-555-7505,canada,Toronto,Home-Office,2021-05-28,Platinum
+c-2272,Sarah Garcia,sarah.garcia95@mail.com,(555) 376-6658,France,Paris,CORPORATE,2021-10-18,gold
+C-1689,  Amara Nkosi,amara.nkosi17@mail.com,unknown,INDIA,delhi,CORPORATE,2021-05-11,Platinum
+c-1603,John Silva,john.silva48@testmail.org,,JAPAN,KYOTO,CONSUMER,2023-01-13,Platinum
+C-2280,Karen Lopez  ,karen.lopez93@example.com,5558908455,CA,Calgary,CONSUMER,2021-08-08,gold
+C-1124,Priya Garcia,priya.garcia97@mail.com,(555) 110-2615,FRANCE,Nice,home office,06/01/2023,NULL
+c-1171,THABO IVANOV,,,U.S.,CHICAGO,Corporate,05/30/2024,Platinum
+C2376,Lerato Williams  ,,5555075757,IN,Mumbai,consumer,2022-06-19,silver
+C1134,Omar Moore,omar.moore63@mail.com,5558691502,United Kingdom,Bristol ,Home Office,06/04/2024,gold
+c-1048,Jessica Thomas,jessica.thomas86@example.com,+1-555-5712,JAPAN,KYOTO,corporate,2023-08-11,Gold
+C-2187 ,Barbara Moore  ,barbara.moore32@testmail.org,5555753123,south africa,cape town,HOME OFFICE,"May 09, 2024",Gold
+C-2203 ,Susan Anderson,susan.anderson55@example.com,,japan,Tokyo,Home Office,05/24/2024,Gold
+C-1205,Mary Kim,mary.kim28@example.com,(555) 656-9842,U.K.,Bristol ,Home-Office,2024-02-04,
+C2045,Susan Taylor,susan.taylor3@mail.com,+1-555-9658,England,manchester,Home-Office,07-Dec-2021,
+C-1488,Lerato Haddad,lerato.haddad86@mail.com,+1-555-4471,UK,Bristol ,CORPORATE,2023/05/12,Platinum
+C-1433,CHARLES JONES,CHARLES.JONES16@MAIL.COM,5559305150,DE,Berlin,CORPORATE,21-Mar-2024,silver
+C-2013,Robert Smith,robert.smith91@mail.com,(555) 263-5435,India,Mumbai,Home-Office,24.07.2021,Silver
+C2130,Lerato Ivanov,lerato.ivanov81@testmail.org,5555723052,ZA,cape town,consumer,10/08/2021,bronze
+c-2101,Robert Taylor,robert.taylor54@testmail.org,5559834501,U.S.,New York,Consumer,23/12/2021,gold
+c-2147,Elizabeth Ivanov,elizabeth.ivanov62@example.com,,Brazil,rio de janeiro,Corporate,2022-11-07,gold
+C1428,Mary Patel,mary.patel87@mail.com,,SOUTH AFRICA,Johannesburg,corporate,24-Apr-2022,NULL
+C-2048 , David Miller ,david.miller51@testmail.org,,fr,Nice,Consumer,2021-03-19,gold
+c-1339,Lucas Miller,lucas.miller53@mail.com,+1-555-1916,fr,Nice,Corporate,2024/04/22,Silver
+C-2362,John Thomas,john.thomas84@testmail.org,,Japan,KYOTO,Home-Office,2022-03-07,Bronze
+C1440,Linda Moore,linda.moore85@example.com,unknown,England,manchester,CORPORATE,24.05.2022,gold
+C-1193,Thomas Jones,thomas.jones5@mail.com,(555) 730-4675,IN,Mumbai,Home Office,"Jul 16, 2023",gold
+C-1765 ,  Barbara Patel,barbara.patel42@testmail.org,,JP,osaka,corporate,2024-02-09,Gold
+c-2036,Lerato Kim,lerato.kim11@mail.com,+1-555-9761,INDIA,Chennai,CONSUMER,20.04.2023,NULL
+c-1179,  Joseph Davis,joseph.davis16@mail.com,unknown,United States,Seattle,consumer,2024-08-25,bronze
+c-1422,Ahmed Wang,ahmed.wang21@example.com,unknown,India,delhi,CONSUMER,2021-08-28,Gold
+C-1543,  Charles Okafor,charles.okafor76@example.com,unknown,australia,melbourne,Home-Office,n/a,Silver
+C-1701,William Novak,william.novak19@testmail.org,(555) 747-3612,AU,Sydney,consumer,01/12/2022,NULL
+c-1383,James Wang,james.wang98@mail.com,,united states,New York,Home Office,2024-01-08,Silver
+c-1606,  Joseph Haddad,joseph.haddad43@testmail.org,+1-555-5447,BRAZIL,BRASILIA,Corporate,18-May-2021,silver
+C-1101,Patricia Wang  ,patricia.wang91@mail.com,(555) 476-4618,FR,lyon,Home-Office,29-Aug-2021,
+C-1471 ,Ahmed Jones,ahmed.jones18#example.com,5558125430,India,Mumbai,consumer,08/29/2021,Silver
+C1654,Lerato Brown,lerato.brown99@mail.com,+1-555-1903,U.S.A.,Seattle,Home-Office,11/01/2024,Bronze
+c-2138,KWAME PATEL,kwame.patel24@example.com,,FRANCE,lyon,CONSUMER,2024-03-24,silver
+C2268,Jennifer Dube,jennifer.dube48@mail.com,unknown,AU,melbourne,corporate,2024-10-21,Gold
+C-1958,THOMAS ANDERSON,THOMAS.ANDERSON24@MAIL.COM,unknown,SOUTH AFRICA,cape town,home office,2021-04-13,bronze
+C1254,Elizabeth Anderson,elizabeth.anderson27@testmail.org,5553317095,FRANCE,Nice,CONSUMER,11/10/2021,Silver
+C-1260 ,Richard Novak,richard.novak92@example.com,+1-555-2494,JAPAN,osaka,Home Office,n/a,Silver
+c-1140,Yuki Brown,yuki.brown2@mail.com,unknown,AUS,Perth,consumer,,bronze
+c-1080,Lucas Okafor, lucas.okafor85@example.com ,,U.K.,Bristol ,CORPORATE,2022-08-29,Bronze
+c-1751, Jennifer Lopez ,jennifer.lopez93@example.com,5553446335,south africa,cape town,CORPORATE,,Platinum
+c-2182,Jennifer Martinez,jennifer.martinez33@example.com,+1-555-8886,France,Nice,consumer,2023-06-07,Platinum
+C-1219 ,Thomas Tanaka,thomas.tanaka97@mail.com,+1-555-8548,japan,Tokyo,Corporate,2023-07-29,gold
+C1815,Priya Mensah,priya.mensah88@testmail.org,(555) 908-7412,Deutschland,Berlin,CONSUMER,03/25/2024,gold
+C-1156 ,,joseph.smith26@example.com,+1-555-3907,JP,osaka,HOME OFFICE,29.11.2022,gold
+c-1445,Omar Thomas,omar.thomas85@example.com,5551886921,BR,BRASILIA,home office,20.10.2021,
+C-1291 ,Michael Ivanov  ,MICHAEL.IVANOV74@EXAMPLE.COM,+1-555-8305,Japan,Nagoya,CORPORATE,05/29/2022,NULL
+C-1816 ,Kwame Haddad,kwame.haddad74@example.com,unknown,Deutschland,HAMBURG,HOME OFFICE,07-Apr-2023,gold
+C-2017 ,  Kwame Taylor, kwame.taylor32@example.com ,,USA,Seattle,Corporate,2021-10-07,
+C2230,Robert Novak,robert.novak13@example.com,(555) 934-7354,JAPAN,Nagoya,Home Office,"Jul 17, 2022",silver
+C-2032,James Martinez  ,james.martinez18@testmail.org,+1-555-2756,united states,los angeles,CORPORATE,2022-11-11,Platinum
+c-2198,Sarah Rodriguez,sarah.rodriguez85@example.com,+1-555-9740,fr,Paris,consumer,15/07/2022,silver
+c-1242,Karen Williams  ,karen.williams69@mail.com,unknown,gb,Bristol ,Home-Office,24/01/2022,Platinum
+C-1886 ,  Robert Nkosi,robert.nkosi17@example.com,unknown,AUS,Perth,,28/06/2021,Bronze
+C-1488,Lerato Haddad,lerato.haddad86@mail.com,+1-555-4471,UK,Bristol ,CORPORATE,2023/05/12,Platinum
+C-1115,Jennifer Patel,jennifer.patel8@testmail.org,5558279795,India,Mumbai,Home-Office,2021-01-20,bronze
+c-1691,  Patricia Patel,patricia.patel20@example.com,+1-555-6234,us,CHICAGO,Home Office,2023-10-23,Bronze
+C1903,Barbara Jackson,barbara.jackson88@testmail.org,+1-555-3400,South Africa,Johannesburg,home office,11/29/2022,Bronze
+C1623,Michael Lopez,michael.lopez84@mail.com,+1-555-2383,CA,VANCOUVER,Corporate,2022-04-15,NULL
+C1876,Thomas Rodriguez,thomas.rodriguez27@testmail.org,unknown,India,Mumbai,CORPORATE,01/11/2023,Silver
+C-1394,  James Lopez,james.lopez38@mail.com,(555) 144-1486,germany,munich,corporate,2022-02-03,NULL
+C1015,William Taylor,william.taylor2@testmail.org,5553253031,India,Mumbai,CONSUMER,02/10/2024,gold
+C1319,Priya Johnson,PRIYA.JOHNSON25@EXAMPLE.COM,unknown,CA,VANCOUVER,corporate,10-Jul-2024,gold
+C-1057,karen  taylor,karen.taylor52@mail.com,+1-555-9032,brasil,BRASILIA,CONSUMER,08/10/2021,NULL
+C1695,Yuki Haddad,yuki.haddad63@mail.com,unknown,Australia,Sydney,Home-Office,2024-02-23,Gold
+c-1250,Patricia Davis,,5551381650,UK,manchester,HOME OFFICE,16/08/2021,Silver
+c-2150,PRIYA BROWN,,,AUS,BRISBANE,CORPORATE,2023-03-03,Gold
+C1807,Sofia Garcia,sofia.garcia78@mail.com,+1-555-7979,INDIA,BANGALORE,CORPORATE,24-Apr-2022,Bronze
+C-2068,John Jackson,john.jackson22@testmail.org,5557231119,GERMANY,Berlin,HOME OFFICE,2021-04-06,silver
+c-2336,Ahmed Lopez,ahmed.lopez76@example.com,+1-555-9724,CANADA,Toronto,Home Office,2022-09-30,Silver
+c-1492,Jessica Patel,jessica.patel49@mail.com,+1-555-1847,Deutschland,Berlin,Home-Office,2024-09-12,Gold
+C-1112 ,Lerato Haddad,lerato.haddad18@testmail.org,unknown,India,Mumbai,Consumer,2024-01-25,silver
+C2154,Chen Wilson,chen.wilson60@example.com,unknown,France,MARSEILLE,Corporate,12/26/2022,gold
+c-1166,Linda Anderson,linda.anderson13@example.com,5559986438,canada,VANCOUVER,home office,27/02/2024,Silver
+c-2260,Lucas Okafor,lucas.okafor83@example.com,,Germany,Cologne,CONSUMER,01/08/2021,silver
+C1898,John Jackson,john.jackson81#example.com,+1-555-1451,Japan,Tokyo,HOME OFFICE,2022-09-26,Bronze
+c-1611,Karen Ivanov  ,karen.ivanov99@mail.com,unknown,England,Bristol ,corporate,2021-12-18,Gold
+C-1994 ,Thabo Jackson,thabo.jackson24@mail.com,5558468718,DE,HAMBURG,Corporate,09-May-2021,
+C-1591 ,N/A,karen.anderson33@testmail.org,(555) 956-8101,RSA,DURBAN,Home-Office,2024/08/30,silver
+c-1239,Robert Moore,robert.moore59@example.com,unknown,germany,munich,consumer,30/07/2024,Platinum
+C-1796 ,Mary Jackson,mary.jackson54@example.com,unknown,CANADA,montreal,Home-Office,08/07/2024,NULL
+c-2138,KWAME PATEL,kwame.patel24@example.com,,FRANCE,lyon,CONSUMER,2024-03-24,silver
+C1287,Michael Ivanov,michael.ivanov35@mail.com,unknown,US, Houston,Corporate,07/08/2022,silver
+C1459,William Okafor  ,william.okafor73#example.com,unknown,U.S.,Seattle,CONSUMER,05/05/2021,NULL
+C-2060 ,Nina Johnson,nina.johnson44@mail.com,(555) 546-2261,CA,montreal,home office,2022-06-06,Silver
+c-1343,James Wilson, james.wilson21@example.com ,5557883963,DE,Cologne,CONSUMER,05/27/2022,gold
+C-1366 ,Jessica Jones  ,jessica.jones53@mail.com,+1-555-6927,RSA,Johannesburg,CORPORATE,"Nov 24, 2023",Platinum
+C-2200,  Linda Wilson,linda.wilson6@example.com,unknown,CA,VANCOUVER,CONSUMER,2022-08-21,silver
+c-2140,  Robert Miller,robert.miller37@example.com,(555) 288-8086,canada,Calgary,Corporate,2022-03-14,NULL
+C1951,Chen Jackson,chen.jackson29@example.com,(555) 655-7078,IN,delhi,Home Office,05/29/2021,Silver
+C-1663,,john.nkosi61@testmail.org,(555) 389-7336,FR,MARSEILLE,home office,2024/08/13,
+c-2106,Priya Lopez,priya.lopez11@testmail.org,+1-555-8202,USA, Houston,corporate,2023/12/28,NULL
+C-1175,Thabo Johnson,thabo.johnson88@mail.com,(555) 523-1885,UK,LEEDS,Home-Office,22.12.2023,Silver
+C-1970 ,Linda Okafor,linda.okafor15@testmail.org,+1-555-8145,INDIA,delhi,,2021-10-16,Silver
+C-2308 ,Karen Taylor, karen.taylor86@example.com ,,japan,Tokyo,Home-Office,2023-11-21,gold
+C-2188,Nina Anderson,nina.anderson25@mail.com,,JAPAN,Nagoya,Corporate,12/23/2021,gold
+c-1054,Nina Taylor  ,nina.taylor70@testmail.org,+1-555-1992,FR,Paris,Home-Office,2023-01-05,gold
+C-1434 ,Barbara Kim,barbara.kim21@example.com,5558942696,U.S., Houston,HOME OFFICE,2024-01-28,silver
+C1581,Chen Okafor,chen.okafor30#example.com,unknown,india ,Mumbai,CONSUMER,2023/11/05,NULL
+c-1487,LINDA IVANOV,LINDA.IVANOV21@TESTMAIL.ORG,unknown,South Africa,Johannesburg,consumer,2023-06-12,Platinum
+c-2016,nina  tanaka,nina.tanaka5@example.com,,CANADA,Toronto,Corporate,02/05/2024,Bronze
+C1719,Michael Jackson  ,michael.jackson55@example.com,unknown,IN,BANGALORE,Corporate,03/23/2021,Gold
+c-2096,Richard Dube,richard.dube87@testmail.org,,australia,melbourne,Corporate,04/01/2024,Bronze
+C-1541,Linda Patel,linda.patel41@example.com,+1-555-4734,fr,Paris,CORPORATE,08/02/2024,bronze
+C2071,Linda Jones  ,linda.jones8@mail.com,+1-555-7435,FRANCE,lyon,Home Office,14/11/2022,Gold
+C1618,Lucas Mensah,lucas.mensah20@testmail.org,unknown,gb,Bristol ,Home Office,2022-11-08,Platinum
+C-2044,John Silva,john.silva20@mail.com,+1-555-1834,CA,Calgary,CORPORATE,2024/11/01,bronze
+c-1680,Ahmed Taylor,ahmed.taylor4@example.com,5557701126,Australia,Perth,CONSUMER,11.10.2022,silver
+C2232,WILLIAM RODRIGUEZ,,unknown,GERMANY,Cologne,HOME OFFICE,2024/07/04,Silver
+C-1918 ,John Taylor,john.taylor99@example.com,unknown,india ,delhi,CONSUMER,2022-04-06,Platinum
+C2275,Patricia Moore,patricia.moore87@mail.com,,United Kingdom,London,CORPORATE,15/12/2022,Gold
+C-1661,Ahmed Miller  ,ahmed.miller9@example.com,,South Africa,cape town,corporate,2022-01-12,gold
+C1737,Sofia Nkosi,sofia.nkosi85@example.com,(555) 546-7650,canada,Calgary,CORPORATE,2022-10-05,silver
+C-1706 ,Michael Taylor,michael.taylor5@mail.com,+1-555-8392,FRANCE,Paris,home office,2022-09-27,Gold
+C-1074,Priya Ivanov,priya.ivanov50@example.com,5552662338,AUS,melbourne,home office,2023-02-07,
+c-1894,Sofia Nkosi,sofia.nkosi33@mail.com,(555) 523-2443,AU,melbourne,HOME OFFICE,2023/08/26,bronze
+C2105,Barbara Jackson,barbara.jackson91@example.com,(555) 764-8354,U.S.,CHICAGO,CORPORATE,27-May-2022,Gold
+c-1467,Linda Thomas,linda.thomas37@mail.com,+1-555-6467,CANADA,montreal,CORPORATE,06/06/2021,Silver
+c-1055,david  dube,david.dube27@testmail.org,5551047572,FRANCE,lyon,CONSUMER,2022/03/19,Silver
+C1852,Jennifer Davis,jennifer.davis77@testmail.org,,United Kingdom,LEEDS,HOME OFFICE,n/a,bronze
+C-1850 ,  Elizabeth Miller,elizabeth.miller35@example.com,(555) 880-6280,UK,LEEDS,consumer,2022-04-23,Bronze
+C-1740,Michael Johnson,michael.johnson25@example.com,unknown,RSA,Johannesburg,corporate,12/03/2023,Gold
+C1768,Sofia Brown,sofia.brown12@mail.com,+1-555-2946,US,CHICAGO,Consumer,30/04/2022,silver
+C-1842 ,Nina Lopez,NINA.LOPEZ57@EXAMPLE.COM,(555) 480-5670,AUS,BRISBANE,consumer,"Apr 23, 2024",
+C1479,  Sarah Nkosi,sarah.nkosi59@mail.com,+1-555-5194,Great Britain,Bristol ,corporate,2023/08/28,Silver
+C-2109 ,Omar Williams,omar.williams25@mail.com,(555) 702-9981,CA,Calgary,Home Office,12/02/2023,
+c-2396,OMAR SMITH,omar.smith17@example.com,+1-555-5081,brasil,BRASILIA,Home Office,08.09.2021,Silver
+C1259,  William Anderson,william.anderson19@mail.com,(555) 192-9202,AUS,Perth,home office,,
+c-2195,Omar Dube,omar.dube51@example.com,,IN,BANGALORE,Corporate,2022-10-25,bronze
+C1675,Ahmed Patel  ,ahmed.patel91@example.com,+1-555-2329,DE,munich,consumer,02/13/2022,silver
+C-1854 ,John Anderson,john.anderson24@example.com,+1-555-2394,BR,BRASILIA,Home-Office,2023-02-18,Platinum
+c-1743,Karen Ivanov,karen.ivanov51@example.com,,UK,Bristol ,Home Office,2022/12/08,
+C-1575 ,James Wang,JAMES.WANG25@EXAMPLE.COM,(555) 846-5368,BRAZIL,Sao Paulo,Corporate,2023-10-25,Bronze
+C-2398,Linda Anderson,linda.anderson65@example.com,+1-555-1073,INDIA,Chennai,consumer,2023-08-23,Silver
+C-1476,  Patricia Hernandez,patricia.hernandez37@mail.com,(555) 422-7400,united states,New York,HOME OFFICE,"Oct 22, 2023",Silver
+C-1410, William Garcia ,william.garcia95@mail.com,(555) 787-1183,india ,BANGALORE,Consumer,11/12/2021,
+c-1534,Jessica Martinez,jessica.martinez10@example.com,(555) 310-9108,JAPAN,KYOTO,HOME OFFICE,05/28/2022,NULL
+c-1973,Amara Dube,amara.dube71@testmail.org,unknown,USA,Seattle,Consumer,2021-01-04,Platinum
+C1452, Sofia Haddad ,sofia.haddad62@testmail.org,(555) 531-9012,CA,Calgary,Home Office,29.06.2022,Bronze
+C-1725,Patricia Rodriguez,patricia.rodriguez19@mail.com,(555) 334-7708,Japan,osaka,Home-Office,07/25/2022,Silver
+C2171,Joseph Garcia,joseph.garcia9@testmail.org,,France,Nice,corporate,2022-12-12,
+C2348,William Tanaka,william.tanaka34@mail.com,,FRANCE,lyon,consumer,2024-02-28,silver
+c-2159,Ahmed Jackson  ,ahmed.jackson47@mail.com,,UK,manchester,CONSUMER,28/02/2024,
+C-1398 ,Sarah Nkosi,sarah.nkosi27@example.com,(555) 983-4840,australia,Perth,Home-Office,"Feb 20, 2022",Gold
+C-1870,Priya Taylor,priya.taylor92@mail.com,(555) 753-7963,Germany,munich,HOME OFFICE,23-Jun-2022,
+C-2282,Michael Hernandez,michael.hernandez87@mail.com,,UK,manchester,Home Office,05/23/2024,Bronze
+C1778,Yuki Lopez,yuki.lopez20@mail.com,5553504386,FRANCE,MARSEILLE,Consumer,"Feb 13, 2023",Platinum
+c-1330,Karen Novak  ,karen.novak63@example.com,,BR,BRASILIA,corporate,11.03.2024,gold
+C1822,Sarah Jackson,sarah.jackson41@testmail.org,5553162530,RSA,Johannesburg,Home Office,2024-06-10,Bronze
+C2179,James Garcia,james.garcia35@mail.com,(555) 996-7542,south africa,cape town,corporate,2024-10-31,silver
+C1417,Yuki Moore,YUKI.MOORE63@EXAMPLE.COM,(555) 153-3318,Japan,osaka,Corporate,2021-05-24,
+C1966,John Jones,john.jones30@mail.com,(555) 784-3525,fr,lyon,Home Office,05/16/2022,NULL
+c-2356,Sarah Smith,,unknown,US, Houston,home office,2022-03-25,Gold
+C-2346 ,Nina Haddad,nina.haddad79@testmail.org,,BR,Sao Paulo,Consumer,02.05.2022,silver
+c-2312,Sofia Miller,sofia.miller30@example.com,unknown,india ,Chennai,corporate,12/06/2022,gold
+C-2368 ,CHARLES LOPEZ,charles.lopez25@testmail.org,5558719487,Australia,Sydney,home office,07.03.2023,
+C1084,Lerato Smith,lerato.smith71@example.com,,FR,Nice,consumer,2024-06-07,bronze
+C-1960,  Michael Jones,michael.jones66@example.com,+1-555-6679,DE,Berlin,home office,2022-04-28,silver
+C-1090,James Kim,james.kim98@mail.com,5554265774,IN,Mumbai,home office,2023-01-20,bronze
+C-2006 ,  Jessica Thomas,jessica.thomas77@mail.com,(555) 519-1076,germany,munich,Home Office,2024-08-24,Platinum
+C-1407 ,Lerato Taylor,lerato.taylor59@mail.com,(555) 727-3869,JP,Nagoya,CONSUMER,2022-09-02,Bronze
+C1501,  Jennifer Jackson,jennifer.jackson59@mail.com,+1-555-2989,CANADA,Toronto,CONSUMER,2024-08-05,Platinum
+C-1357 ,Amara Nkosi,amara.nkosi44@example.com,,India,Mumbai,Consumer,09/03/2022,Platinum
+C-1729 ,  Sofia Garcia,SOFIA.GARCIA48@EXAMPLE.COM,,IN,BANGALORE,,04-Sep-2022,silver
+C-1570,Robert Novak,robert.novak61@mail.com,unknown,SOUTH AFRICA,Pretoria,home office,"Sep 12, 2022",gold
+C-2025,James Garcia,james.garcia88@testmail.org,(555) 467-6387,GERMANY,Berlin,Consumer,2021-10-31,Gold
+c-1240,Lerato Silva,lerato.silva15@example.com,+1-555-2092,FRANCE,Paris,consumer,n/a,Platinum
+C1360,LERATO HADDAD,lerato.haddad66@testmail.org,+1-555-8993,canada,VANCOUVER,corporate,2024-06-06,
+C1700,Elizabeth Hernandez,elizabeth.hernandez45@mail.com,5557842181,BRAZIL,Sao Paulo,CONSUMER,2021-10-30,
+C-1437 ,Jessica Wilson,jessica.wilson96@mail.com,5557410589,gb,Bristol ,consumer,2024-10-05,NULL
+C1172,Michael Smith,michael.smith88@example.com,5556454894,japan,KYOTO,HOME OFFICE,2023/09/14,Platinum
+c-1868,Lucas Garcia  ,lucas.garcia98@mail.com,,USA,CHICAGO,Home Office,,bronze
+c-1018,Elizabeth Ivanov,elizabeth.ivanov53@example.com,5555163555,JP,Tokyo,Consumer,2022-01-03,
+C-1395,Barbara Miller,barbara.miller87@example.com,,FRANCE,MARSEILLE,CONSUMER,16.02.2023,Platinum
+c-1874,Yuki Wang,yuki.wang2@testmail.org,(555) 920-2102,Brazil,rio de janeiro,Corporate,n/a,silver
+C-1787,David Mensah,david.mensah90@mail.com,+1-555-5647,Great Britain,manchester,Home-Office,2022-06-25,Bronze
+C-1781,Elizabeth Wang,elizabeth.wang93@example.com,+1-555-6038,FRANCE,Nice,CONSUMER,05-Dec-2023,NULL
+C-1415,James Davis,james.davis95@mail.com,,brasil,Sao Paulo,Corporate,2022-05-14,
+C1191,Omar Hernandez  ,omar.hernandez90@testmail.org,unknown,INDIA,delhi,corporate,2023/11/16,Silver
+C-2247 ,James Patel,james.patel22@mail.com,unknown,germany,munich,home office,2023/09/01,silver
+c-1296,linda  thomas,linda.thomas44@testmail.org,5553304005,UK,London,CORPORATE,2024-10-21,Platinum
+C-1916,Susan Brown,susan.brown36@example.com,unknown,Germany,munich,Home Office,23/06/2024,gold
+C1823,John Jones,john.jones30@example.com,5556469014,United States,los angeles,,2022-04-30,silver
+C-2118 ,Robert Dube,robert.dube46@example.com,+1-555-4914,U.K.,LEEDS,corporate,n/a,bronze
+c-1110,Jessica Tanaka,jessica.tanaka37@mail.com,5556174467,australia,Perth,home office,2023-08-13,silver
+c-2112,Lerato Hernandez,lerato.hernandez5@testmail.org,5557438163,FRANCE,lyon,Consumer,09.06.2024,Silver
+C1253,Karen Davis,karen.davis4@testmail.org,(555) 255-6599,South Africa,Pretoria,Home-Office,07/28/2022,Platinum
+C-1236,Chen Novak,chen.novak82@mail.com,,FRANCE,Paris,Home-Office,27/10/2022,Silver
+c-1962,N/A,ahmed.garcia20@example.com,5556377143,FR,lyon,Consumer,"Aug 20, 2021",silver
+C2087,William Davis,william.davis65@mail.com,5553776760,australia,BRISBANE,Home Office,2024-03-18,NULL
+C1659,Charles Martinez  ,charles.martinez26@example.com,+1-555-9158,india ,Chennai,Corporate,n/a,Platinum
+C-1538,Patricia Dube,patricia.dube37@testmail.org,(555) 686-9501,canada,Calgary,Corporate,2023-08-08,Gold
+C2244,Chen Davis,chen.davis76@testmail.org,(555) 263-7355,Germany,Cologne,home office,2021-12-01,gold
+C-2169 ,Joseph Mensah,joseph.mensah3@example.com,(555) 237-6231,U.S., Houston,Corporate,2023-06-04,
+c-1643,  Jennifer Hernandez,jennifer.hernandez86@mail.com,(555) 329-4587,JAPAN,osaka,corporate,2021-02-23,
+C-1914 ,David Jones,david.jones14@example.com,+1-555-4177,FR,MARSEILLE,Home Office,2023-02-03,Bronze
+C1265,Amara Rodriguez,amara.rodriguez94@testmail.org,5554904421,CANADA,Toronto,home office,2023-10-17,silver
+C1272,Michael Miller,michael.miller37@testmail.org,unknown,US,New York,home office,2022-05-17,Platinum
+C2304,Omar Moore,omar.moore55@testmail.org,(555) 471-9820,japan,Tokyo,Home-Office,2024-09-16,bronze
+C-1937 ,Joseph Nkosi,joseph.nkosi36@mail.com,(555) 426-5119,Canada,VANCOUVER,corporate,03/04/2021,gold
+c-1228,  Nina Anderson,nina.anderson85@mail.com,+1-555-4450,South Africa,Pretoria,Consumer,13/06/2021,bronze
+C-1028,Sofia Rodriguez,sofia.rodriguez45#example.com,(555) 899-1659,INDIA,Mumbai,Corporate,04/05/2022,silver
+C-2172,Yuki Garcia,yuki.garcia37@testmail.org,+1-555-8979,india ,Mumbai,CONSUMER,2021-06-18,bronze
+C1753,Priya Smith,priya.smith41@mail.com,unknown,U.S.,New York,home office,24.06.2021,gold
+c-1056,  Priya Dube,priya.dube17@testmail.org,,U.S.,CHICAGO,consumer,2023-05-13,Bronze
+c-2024,Omar Okafor,omar.okafor36@testmail.org,+1-555-9353,FRANCE,Paris,HOME OFFICE,2022-07-05,Silver
+C1615,Elizabeth Nkosi,elizabeth.nkosi42@testmail.org,+1-555-5271,GERMANY,Berlin,CORPORATE,2024-01-25,
+C-2351,Lerato Moore,lerato.moore71@example.com,unknown,canada,VANCOUVER,Corporate,2023-09-10,
+c-1878,THOMAS WILSON, thomas.wilson94@example.com ,(555) 865-7247,germany,munich,HOME OFFICE,05/10/2024,Silver
+C1469, Elizabeth Williams ,elizabeth.williams41@mail.com,(555) 810-7782,INDIA,Chennai,home office,19/05/2023,NULL
+C-1772 ,Kwame Novak,kwame.novak73@example.com,5555683785,brasil,BRASILIA,Consumer,2023-07-09,NULL
+C2307,Lucas Hernandez  ,lucas.hernandez84@mail.com,(555) 272-5858,France,lyon,Corporate,18-Aug-2022,Bronze
+c-1809,Amara Wang,amara.wang47@example.com,,RSA,cape town,HOME OFFICE,18.11.2022,bronze
+C-1910,Lerato Haddad,lerato.haddad99@example.com,5557231534,Great Britain,London,CORPORATE,28/10/2023,
+C-1279 ,Mary Davis,mary.davis49@mail.com,,INDIA,delhi,CORPORATE,2023-02-21,Silver
+C-1400,Thomas Patel  ,thomas.patel66@testmail.org,+1-555-2280,France,Paris,HOME OFFICE,2024-08-11,gold
+C1363,Priya Novak  ,priya.novak65@example.com,+1-555-6533,us,los angeles,CORPORATE,11-May-2021,NULL
+C2113,  Barbara Davis,barbara.davis55@mail.com,(555) 737-5276,us,Seattle,Consumer,2024/05/31,Platinum
+c-2226,Mary Dube,mary.dube62@testmail.org,(555) 778-2215,GERMANY,munich,consumer,04/23/2021,
+c-2361,Karen Okafor,karen.okafor36@testmail.org,5559679680,gb,Bristol ,home office,2024-01-14,gold
+C-1023 ,Robert Taylor,robert.taylor50@mail.com,,JP,osaka,HOME OFFICE,30/03/2023,bronze
+C-2093,Omar Thomas  ,omar.thomas54@mail.com,unknown,US,Seattle,Home Office,01/09/2023,gold
+C1218,Priya Lopez,priya.lopez52@testmail.org,+1-555-5277,India,BANGALORE,consumer,10.01.2021,NULL
+C-1826 ,Jennifer Johnson,jennifer.johnson54@mail.com,+1-555-3623,INDIA,Chennai,consumer,2023-09-30,Silver
+C1947,Jessica Mensah,jessica.mensah35@mail.com,(555) 638-3807,Japan,KYOTO,CONSUMER,25/06/2022,silver
+C1516,John Thomas,john.thomas52@example.com,unknown,FR,MARSEILLE,CONSUMER,2022-06-20,Silver
+C1677,Richard Garcia,richard.garcia76@mail.com,,U.K.,LEEDS,HOME OFFICE,,Gold
+C-2320 ,Barbara Silva,barbara.silva10@testmail.org,,Canada,Calgary,HOME OFFICE,2023-04-23,bronze
+C1889,Priya Wang,priya.wang56#example.com,5553119441,England,London,Consumer,2023-11-02,Platinum
+C-1465,Jessica Silva,jessica.silva2@example.com,(555) 973-2392,DE,Cologne,corporate,2024-01-16,Bronze
+c-2082,Barbara Jones, barbara.jones76@example.com ,,Brazil,BRASILIA,home office,2022-04-01,Gold
+C-1049 ,Karen Miller  ,karen.miller46@testmail.org,+1-555-5837,Australia,Perth,corporate,2022-08-29,gold
+C-1282,Sarah Taylor,sarah.taylor81@testmail.org,unknown,Germany,HAMBURG,Consumer,21/09/2024,
+C-1587 ,Patricia Martinez,patricia.martinez58@testmail.org,5559976215,Canada,montreal,HOME OFFICE,2023/02/03,bronze
+C-1718 ,  Sarah Moore,sarah.moore63@testmail.org,+1-555-8804,JP,osaka,Consumer,n/a,bronze
+C-2034 ,david  nkosi, david.nkosi4@example.com ,,FR,Nice,Corporate,"Sep 03, 2024",Gold
+C-1370,Priya Brown,priya.brown74@testmail.org,unknown,INDIA,BANGALORE,Home-Office,11-Jan-2021,NULL
+C-1515 ,Karen Smith,karen.smith18#example.com,+1-555-5641,australia,melbourne,Corporate,2022/12/19,Gold
+C-2142 ,John Patel,john.patel64#example.com,5558939697,Great Britain,manchester,Home Office,08/07/2022,Bronze
+C1462,  David Anderson,david.anderson46@example.com,,IN,delhi,Corporate,2022-07-27,Platinum
+C1715,Robert Rodriguez,robert.rodriguez30@mail.com,5556847081,BR,rio de janeiro,Home Office,10/26/2022,silver
+c-2096,Richard Dube,richard.dube87@testmail.org,,australia,melbourne,Corporate,04/01/2024,Bronze
+C1003,Charles Mensah,charles.mensah30#example.com,,brasil,rio de janeiro,CORPORATE,2022-08-16,Gold
+C-2100,Elizabeth Novak,elizabeth.novak6@example.com,5557916680,Japan,Nagoya,Corporate,n/a,NULL
+C-2255 ,Mary Jackson  ,mary.jackson49@example.com,5556669364,GERMANY,munich,consumer,10/17/2022,Bronze
+C2285,Patricia Garcia,patricia.garcia31@testmail.org,,SOUTH AFRICA,DURBAN,consumer,08-Apr-2021,silver
+C-1119,Sofia Brown,sofia.brown42@mail.com,unknown,AUS,melbourne,CONSUMER,2021-01-26,
+C-1488,LERATO HADDAD,LERATO.HADDAD86@MAIL.COM,+1-555-4471,UK,Bristol ,CORPORATE,2023/05/12,Platinum
+C-1744 ,Amara Haddad,amara.haddad90@example.com,,germany,munich,CONSUMER,01/16/2021,Gold
+C2355,Barbara Ivanov,barbara.ivanov96@example.com,unknown,Germany,HAMBURG,Consumer,"Sep 18, 2022",NULL
+C-1238 ,Mary Tanaka  ,mary.tanaka63@testmail.org,unknown,FRANCE,MARSEILLE,home office,"Jun 16, 2023",NULL
+C-1756,Jennifer Davis,jennifer.davis70@example.com,,Japan,KYOTO,Home Office,2024-01-30,Bronze
+c-1967,Kwame Brown  ,kwame.brown98@example.com,(555) 687-9756,United States,New York,CONSUMER,"Mar 31, 2021",bronze
+C-1010 ,Thabo Davis, thabo.davis56@example.com ,+1-555-7939,Germany,Cologne,consumer,2022-12-27,
+C-2090 ,sarah  miller,sarah.miller11@testmail.org,,india ,delhi,Home Office,2023-07-14,bronze
+C-2037 ,Sofia Tanaka,sofia.tanaka20@example.com,unknown,canada,VANCOUVER,corporate,"Jul 20, 2022",Silver
+C-1649,Thomas Thomas,thomas.thomas83@testmail.org,5559789034,Canada,Toronto,Consumer,2021-06-17,Bronze
+C-2120,Thabo Smith,thabo.smith2@testmail.org,+1-555-6225,AUS,melbourne,HOME OFFICE,,silver
+C1709,MARY TANAKA  ,MARY.TANAKA36@MAIL.COM,5552463693,CA,Calgary,Corporate,2024/02/16,bronze
+C1107,Amara Nkosi,amara.nkosi67@example.com,,JAPAN,Tokyo,Home Office,2023-04-27,Platinum
+c-1847,Jessica Mensah,,5556211024,Brazil,Sao Paulo,Consumer,06/04/2023,
+C-1840,Mary Rodriguez,,,FRANCE,Nice,CONSUMER,2021-04-21,bronze
+c-1203,Priya Jones,priya.jones41@mail.com,unknown,RSA,DURBAN,Home Office,2023-07-12,silver
+C1096,Omar Mensah,omar.mensah37@testmail.org,(555) 552-5201,CANADA,VANCOUVER,corporate,06/11/2021,silver
+c-1288,  Kwame Wang,,,brasil,Sao Paulo,corporate,2021-01-25,bronze
+c-1857,Yuki Wilson,yuki.wilson35@mail.com,+1-555-6118,JP,KYOTO,CONSUMER,14.11.2023,silver
+C-1849 ,Karen Patel,karen.patel64@testmail.org,+1-555-2066,U.S., Houston,HOME OFFICE,2022-04-04,Platinum
+C-1928,Richard Taylor,richard.taylor6@testmail.org,+1-555-3498,fr,MARSEILLE,Consumer,n/a,Silver
+c-1047,Michael Taylor,michael.taylor8#example.com,(555) 483-8056,Great Britain,Bristol ,CONSUMER,2022-08-24,Platinum
+C-1065, Linda Wilson ,linda.wilson59@testmail.org,,india ,Mumbai,corporate,2023-01-12,Silver
+c-1297,Chen Jackson,chen.jackson13#example.com,,Germany,Berlin,,18-Jul-2024,Gold
+c-1217,Joseph Okafor,joseph.okafor21@example.com,unknown,BR,BRASILIA,,2022/07/20,NULL
+C-2067 ,Susan Nkosi,susan.nkosi3@mail.com,5558295556,South Africa,Pretoria,CORPORATE,"Jan 02, 2021",Bronze
+C1566, Amara Okafor ,amara.okafor88@example.com,,BR,rio de janeiro,CONSUMER,11-Jun-2024,
+c-1574,Elizabeth Tanaka  ,elizabeth.tanaka16@example.com,(555) 421-2597,Japan,KYOTO,CORPORATE,2023-06-28,gold
+c-1420,  Thabo Miller,thabo.miller94@testmail.org,5557621123,DE,Cologne,Home-Office,2023/02/06,bronze
+c-2334,Karen Brown,karen.brown65@testmail.org,5559625447,AUS,BRISBANE,Home Office,20/01/2022,bronze
+C2223,Mary Garcia,mary.garcia44@mail.com,unknown,united states,CHICAGO,Home-Office,18-Oct-2024,Silver
+C-1147,James Hernandez,james.hernandez40@example.com,+1-555-9680,south africa,DURBAN,Corporate,25/02/2022,gold
+C-1614 ,Yuki Tanaka,yuki.tanaka8@example.com,,U.S.A.,New York,consumer,"Apr 25, 2021",Platinum
+c-1693,Thomas Hernandez,thomas.hernandez37@mail.com,(555) 717-9385,JP,Tokyo,consumer,2021/03/01,silver
+C-2111,,OMAR.SMITH39@EXAMPLE.COM,5552129757,GERMANY,Berlin,Home-Office,2021-04-12,Bronze
+C-2001,Nina Taylor  ,nina.taylor55@testmail.org,5552500390,gb,London,home office,2022-03-02,gold
+c-2252,  Robert Wilson,,5558863923,us, Houston,Corporate,2022-12-16,NULL
+C-1129 ,David Nkosi,david.nkosi83@example.com,(555) 601-5732,CA,Calgary,CORPORATE,11/02/2024,silver
+C1631,Linda Brown,linda.brown71@example.com,(555) 507-9370,AUS,Sydney,CORPORATE,"Oct 31, 2023",NULL
+C1922,Sarah Thomas,sarah.thomas93@mail.com,,japan,Nagoya,corporate,25.07.2024,NULL
+C-1848,Thomas Johnson,thomas.johnson99@testmail.org,(555) 687-1049,gb,London,CONSUMER,n/a,NULL
+C-1128 ,Amara Okafor,amara.okafor59@testmail.org,5553247270,Brazil,Sao Paulo,CONSUMER,2021-12-20,Platinum
+c-1905,  Ahmed Wilson,ahmed.wilson45@example.com,5556253006,AUS,Perth,consumer,2021-05-30,Bronze
+C-1514 ,Linda Smith  ,linda.smith67@mail.com,+1-555-3664,IN,Mumbai,Corporate,07/01/2024,Bronze
+C1095,Priya Wang,priya.wang72@mail.com,,ZA,Pretoria,corporate,04/06/2022,NULL
+C-1466,N/A,sarah.patel70#example.com,+1-555-2680,BR,Sao Paulo,Home Office,08/31/2022,silver
+C-2344 ,OMAR SMITH,omar.smith23@example.com,,germany,Cologne,Home Office,06/21/2022,gold
+C-1026,Yuki Novak,yuki.novak1@mail.com,,CANADA,VANCOUVER,Consumer,09/04/2022,Platinum
+C2347,Yuki Smith,yuki.smith58@example.com,(555) 319-9338,brasil,Sao Paulo,corporate,28/03/2024,gold
+C1393,Karen Anderson,karen.anderson6@mail.com,,JP,osaka,CORPORATE,2022-03-26,Platinum
+C-1007,Barbara Moore,barbara.moore78@example.com,+1-555-7126,brasil,rio de janeiro,,2021/11/10,Gold
+C-2061, Susan Garcia ,susan.garcia62@example.com,,AU,Sydney,consumer,2021-08-06,Gold
+C1265,Amara Rodriguez,amara.rodriguez94@testmail.org,5554904421,CANADA,Toronto,home office,2023-10-17,silver
+c-1686,Lerato Hernandez,lerato.hernandez77@testmail.org,unknown,RSA,DURBAN,Home Office,"Sep 04, 2021",Bronze
+C-1930,John Miller,john.miller20@testmail.org,unknown,DE,munich,CORPORATE,2023-03-12,silver
+C1619,James Davis,james.davis87@mail.com,unknown,USA,los angeles,Corporate,2023-12-27,NULL
+C-1766 ,Richard Patel,richard.patel46@example.com,5555108472,Japan,KYOTO,Corporate,18/02/2023,Platinum
+C2165,Sofia Thomas,sofia.thomas94@example.com,,US,los angeles,CONSUMER,01/27/2022,silver
+C-1125 ,Priya Smith,priya.smith15@testmail.org,(555) 419-6620,Deutschland,Cologne,consumer,18-Oct-2021,gold
+C1602,Chen Anderson,chen.anderson34@example.com,5555105861,germany,HAMBURG,CORPORATE,07-Nov-2022,Gold
+C-1909,NINA BROWN,NINA.BROWN97@TESTMAIL.ORG,+1-555-3964,united states,Seattle,CONSUMER,2021/01/13,NULL
+c-1159,  JAMES RODRIGUEZ,JAMES.RODRIGUEZ14@TESTMAIL.ORG,(555) 495-8179,AU,Perth,CORPORATE,2021-01-03,
+C-1696 ,Karen Taylor, karen.taylor48@example.com ,5552276737,US,New York,Consumer,2022-03-17,Gold
+C-1390 ,Yuki Taylor,yuki.taylor87@example.com,+1-555-9474,Australia,Sydney,Corporate,2023-07-19,NULL
+C1896,Patricia Wilson,patricia.wilson58@example.com,unknown,BR,BRASILIA,CONSUMER,2024-04-19,Gold
+C1713,Mary Miller,mary.miller96@example.com,unknown,CA,Calgary,Home Office,2023-09-09,NULL
+C-2193,Jessica Okafor,jessica.okafor65@example.com,,Japan,Tokyo,home office,27/07/2021,Platinum
+c-1546,David Ivanov,david.ivanov18@testmail.org,+1-555-5700,FR,Nice,CONSUMER,06/18/2022,silver
+C-2155 ,,john.jones33@mail.com,5552510339,JP,KYOTO,Home-Office,2021-10-29,silver
+C-1076,Lerato Okafor,lerato.okafor38@mail.com,+1-555-6780,Great Britain,LEEDS,HOME OFFICE,"Jan 04, 2021",NULL
+C2148,Karen Taylor,karen.taylor55@testmail.org,unknown,CANADA,Toronto,home office,2023-06-28,bronze
+C-1043 ,Sofia Mensah,sofia.mensah50@example.com,5552171218,india ,BANGALORE,HOME OFFICE,2024-05-12,Gold
+c-2291,Sofia Silva,sofia.silva14@example.com,+1-555-7253,brasil,rio de janeiro,home office,03/04/2023,NULL
+C1308,Linda Thomas,linda.thomas89@example.com,(555) 189-2313,australia,Sydney,corporate,2022-01-21,Silver
+c-2121,Yuki Wilson,,+1-555-9912,JAPAN,Tokyo,CORPORATE,01-Feb-2023,bronze
+c-2300,Lerato Lopez,lerato.lopez29@testmail.org,,CA,VANCOUVER,Consumer,02/03/2022,Bronze
+C1241,Thomas Johnson,,+1-555-9051,australia,Perth,Consumer,2024-09-04,Bronze
+C2183,Amara Anderson,amara.anderson53@testmail.org,(555) 246-8009,Brazil,rio de janeiro,CONSUMER,2024-01-28,Platinum
+C-1251,  Yuki Nkosi,yuki.nkosi90@testmail.org,,united states,CHICAGO,CORPORATE,2022-07-10,Platinum
+C-2053 ,Robert Novak, robert.novak30@example.com ,+1-555-7096,germany,HAMBURG,Home Office,04/27/2024,
+c-1256,  JOSEPH OKAFOR,JOSEPH.OKAFOR62@EXAMPLE.COM,(555) 966-8680,JAPAN,Nagoya,CONSUMER,2021-10-02,Bronze
+C1196,Robert Dube,robert.dube65@example.com,5552542590,south africa,cape town,CORPORATE,2023-05-02,NULL
+c-1325,SUSAN MOORE,SUSAN.MOORE60@EXAMPLE.COM,unknown,Canada,Toronto,consumer,01/12/2023,Gold
+C-1558,  Kwame Jones,kwame.jones91@mail.com,(555) 770-1806,japan,osaka,HOME OFFICE,24-Dec-2022,Gold
+c-1688,Ahmed Martinez,,,Japan,Nagoya,Home Office,10/31/2022,Bronze
+c-2242,Omar Novak  , omar.novak47@example.com ,+1-555-7377,United Kingdom,Bristol ,Home Office,11/23/2023,NULL
+C-2392 ,Linda Jones,,(555) 394-4304,south africa,cape town,CONSUMER,08/30/2024,silver
+C-2373 ,Elizabeth Novak, elizabeth.novak17@example.com ,5552267666,gb,manchester,CONSUMER,2024-10-08,bronze
+C-2248 ,Patricia Smith  ,patricia.smith19#example.com,,USA,New York,home office,25-Jul-2022,
+C-1266,Sofia Anderson,sofia.anderson2@testmail.org,5556163566,japan,Tokyo,CORPORATE,17-Feb-2022,Bronze
+C-1164 ,Patricia Mensah,patricia.mensah61@testmail.org,+1-555-8803,BR,Sao Paulo,home office,28.04.2022,silver
+c-2039,Yuki Jackson  ,yuki.jackson82@mail.com,unknown,CANADA,Toronto,corporate,06/02/2022,bronze
+C-1016 ,Thomas Moore,thomas.moore82#example.com,(555) 145-1058,fr,lyon,HOME OFFICE,18/05/2023,bronze
+C-1160 ,Joseph Garcia,joseph.garcia41@mail.com,(555) 450-3787,Japan,Tokyo,Home-Office,03-Aug-2021,Platinum
+c-1803,Richard Miller  ,richard.miller41@mail.com,,Great Britain,London,Corporate,2021/12/17,Silver
+c-1311,Barbara Mensah  ,barbara.mensah74@example.com,unknown,Germany,HAMBURG,CONSUMER,22/06/2023,Silver
+c-1931,Elizabeth Garcia,elizabeth.garcia90@testmail.org,5551023893,fr,Nice,Corporate,2022-01-25,silver
+c-1565,Linda Garcia,,(555) 741-9594,Deutschland,Cologne,corporate,12.10.2023,Gold
+C-1331,Amara Johnson  ,amara.johnson95@testmail.org,5558183134,IN,Chennai,Corporate,02/25/2021,bronze
+c-2145,Susan Jones,susan.jones49@example.com,+1-555-2652,India,BANGALORE,HOME OFFICE,2021-09-25,Bronze
+C1401,Karen Haddad,karen.haddad97@testmail.org,5555728578,india ,Chennai,Consumer,18/01/2024,Silver
+C1486,Yuki Miller,yuki.miller2@mail.com,+1-555-1265,JAPAN,Nagoya,CORPORATE,16/01/2023,NULL
+C-2118 ,ROBERT DUBE,ROBERT.DUBE46@EXAMPLE.COM,+1-555-4914,U.K.,LEEDS,corporate,n/a,bronze
+C-2354 ,Linda Okafor,linda.okafor93@example.com,+1-555-4384,India,Chennai,Consumer,13-Apr-2021,
+C1085,Ahmed Wang,ahmed.wang76@example.com,unknown,AUS,BRISBANE,CORPORATE,2021-09-22,NULL
+C-2270 ,Lerato Miller,lerato.miller31@example.com,,Canada,VANCOUVER,Home Office,03/02/2021,silver
+C-1199 ,  Elizabeth Smith,ELIZABETH.SMITH23@EXAMPLE.COM,,England,Bristol ,Home Office,2022-05-31,bronze
+c-2254,Lerato Tanaka,lerato.tanaka67@example.com,unknown,UK,Bristol ,corporate,,Bronze
+C1998,Kwame Patel  ,kwame.patel15@testmail.org,unknown,AU,Sydney,corporate,2021-04-16,
+C-1598,Richard Patel  ,richard.patel11@testmail.org,(555) 123-6325,canada,Toronto,Consumer,2024/03/14,Platinum
+c-1035,Charles Tanaka,charles.tanaka2@testmail.org,(555) 590-8216,Brazil,rio de janeiro,home office,2022-08-06,
+C-1629,  Richard Garcia,richard.garcia21@mail.com,5559117569,USA,Seattle,Corporate,2022-10-23,
+C-1651 ,N/A,,(555) 398-2765,Deutschland,munich,home office,2021-09-04,gold
+C-2116,Joseph Anderson,joseph.anderson6@example.com,,USA,los angeles,Corporate,2022-11-15,Gold
+C1283,Kwame Anderson,kwame.anderson5@testmail.org,,JP,Tokyo,corporate,05/08/2024,Gold
+C-2012 , Richard Moore ,richard.moore18@mail.com,(555) 140-5292,south africa,Johannesburg,CORPORATE,2022-06-26,Gold
+C-2027 ,Ahmed Haddad,ahmed.haddad70@testmail.org,,fr,Nice,Consumer,,NULL
+c-1567,  Amara Anderson,amara.anderson40@testmail.org,5558693923,United States,New York,Home-Office,2022-01-20,NULL
+C-2054 ,,joseph.haddad38@mail.com,(555) 532-8578,Germany,HAMBURG,consumer,,silver
+C-1500,Mary Patel,mary.patel52@example.com,+1-555-9642,india ,Mumbai,Home Office,2023-12-29,gold
+C1872,Amara Novak,amara.novak7@example.com,5557164406,BRAZIL,rio de janeiro,Corporate,2024-10-16,Silver
+C-1594 ,Priya Mensah,priya.mensah69@testmail.org,unknown,South Africa,Pretoria,CORPORATE,15-Dec-2021,NULL
+C1443,Jessica Williams  ,jessica.williams9@mail.com,(555) 471-6464,JP,KYOTO,,04.08.2024,Platinum
+C1185,  John Williams,john.williams68@testmail.org,unknown,Australia,Perth,Corporate,03/26/2024,Platinum
+c-1118,Charles Dube  ,charles.dube92@testmail.org,+1-555-7383,United Kingdom,LEEDS,corporate,2021-11-12,Platinum
+C-2315,Richard Smith,richard.smith18@testmail.org,unknown,gb,Bristol ,HOME OFFICE,2023-11-08,NULL
+C-1556 ,Linda Garcia,linda.garcia51@testmail.org,(555) 960-9014,Canada,VANCOUVER,Corporate,"Sep 20, 2021",Bronze
+C1727,  William Silva,william.silva8@mail.com,(555) 149-8685,south africa,DURBAN,corporate,04/10/2021,bronze
+C2365,Michael Wilson,michael.wilson86@mail.com,5559999410,IN,BANGALORE,Home-Office,"Nov 07, 2021",
+C-2286,Michael Johnson,michael.johnson58@example.com,(555) 992-6137,CANADA,VANCOUVER,consumer,2021-05-27,Bronze
+C1413,Michael Lopez,michael.lopez50@example.com,+1-555-4606,France,lyon,Home-Office,29.07.2023,NULL
+C-1902,Susan Martinez,susan.martinez36@mail.com,+1-555-1514,IN,Mumbai,corporate,2021/09/16,silver
+c-1072,Sofia Lopez,sofia.lopez58@example.com,5554255051,united states,Seattle,home office,"Dec 30, 2023",NULL
+C-2175 ,  Yuki Anderson,yuki.anderson41@testmail.org,(555) 384-3849,JP,osaka,Corporate,03/19/2023,Bronze
+C1983,Sarah Jackson  ,sarah.jackson72@testmail.org,,germany,munich,home office,2024/03/19,bronze
+C1790,MARY SILVA,MARY.SILVA96@EXAMPLE.COM,+1-555-2572,South Africa,cape town,Consumer,2023-11-30,Platinum
+c-1927, Linda Thomas ,linda.thomas87@example.com,(555) 915-6594,US, Houston,Home-Office,12/20/2023,Platinum
+C-2091,Karen Novak,karen.novak74@example.com,unknown,South Africa,Johannesburg,corporate,03-May-2021,NULL
+c-1645,Jessica Dube,jessica.dube91@mail.com,unknown,south africa,Pretoria,Consumer,2024-01-02,Platinum
+c-1227,ELIZABETH KIM,ELIZABETH.KIM79@TESTMAIL.ORG,(555) 181-3654,australia,BRISBANE,corporate,2023-04-09,
+c-1992,Chen Patel  ,chen.patel68@testmail.org,5552997872,fr,Nice,corporate,08/29/2022,Bronze
+c-2159,Ahmed Jackson  ,ahmed.jackson47@mail.com,,UK,manchester,CONSUMER,28/02/2024,
+C1846,Lucas Okafor,lucas.okafor43@example.com,,CA,Calgary,Home Office,2024-10-06,bronze
+C-2258,William Jackson,william.jackson18@testmail.org,unknown,CA,Calgary,corporate,"Jul 24, 2024",gold
+C1755,  Lerato Martinez,lerato.martinez24@testmail.org,+1-555-3251,United Kingdom,LEEDS,CORPORATE,2021-07-10,silver
+C-1958,Thomas Anderson,thomas.anderson24@mail.com,unknown,SOUTH AFRICA,cape town,home office,2021-04-13,bronze
+C-1532,  Yuki Wang,yuki.wang90@example.com,,Brazil,BRASILIA,CORPORATE,2023-05-31,Bronze
+C-1291 ,Michael Ivanov  ,MICHAEL.IVANOV74@EXAMPLE.COM,+1-555-8305,Japan,Nagoya,CORPORATE,05/29/2022,NULL
+C-2381 ,Michael Miller  ,michael.miller2@mail.com,+1-555-3869,BR,BRASILIA,CONSUMER,2022-07-22,Silver
+c-1081,Omar Lopez  ,omar.lopez57@example.com,,Great Britain,London,home office,2021-09-16,bronze
+C-1369,Charles Miller,charles.miller82@example.com,(555) 915-9846,brasil,BRASILIA,HOME OFFICE,2021-02-17,gold
+c-1189,Thomas Okafor,thomas.okafor59@example.com,unknown,United Kingdom,Bristol ,Home-Office,2022-11-24,
+c-1105,Omar Moore,,unknown,DE,munich,CORPORATE,2022-09-04,bronze
+C-1463 ,Nina Davis, nina.davis24@example.com ,unknown,DE,munich,Consumer,2023/07/30,Platinum
+C1480,Chen Moore,chen.moore34@testmail.org,(555) 858-5011,Australia,BRISBANE,Home-Office,2021-03-29,Platinum
+C-1762 ,LERATO RODRIGUEZ,,unknown,australia,melbourne,corporate,2021-11-21,Platinum
+c-1942,JOSEPH BROWN,JOSEPH.BROWN9@MAIL.COM,5555568225,Deutschland,Cologne,corporate,18-Feb-2021,Bronze
+C1382,Amara Novak,amara.novak35@example.com,unknown,fr,Paris,CONSUMER,2024-09-18,
+C-2296 ,Michael Williams,michael.williams16@testmail.org,,JAPAN,Tokyo,home office,2022-01-30,NULL
+C-2345,Mary Rodriguez,mary.rodriguez43@mail.com,,U.S.A.,CHICAGO,CONSUMER,15/03/2023,NULL
+C2086,Amara Kim,,+1-555-4093,AUS,BRISBANE,home office,"Oct 10, 2023",bronze
+C-1133 ,David Silva,david.silva17@testmail.org,,England,manchester,corporate,2021-09-29,bronze
+C-1306 ,John Martinez,john.martinez74@example.com,5559635845,Brazil,Sao Paulo,home office,2021-06-15,Silver
+C-2316,Thomas Taylor  ,thomas.taylor83@example.com,+1-555-1843,Japan,Tokyo,Corporate,2023-06-07,
+C-1131,Linda Nkosi,linda.nkosi70@example.com,(555) 323-7965,brasil,Sao Paulo,CORPORATE,2023-06-23,bronze
+C-1170 ,Nina Garcia,nina.garcia34@testmail.org,(555) 128-7333,JP,osaka,Corporate,2021-07-05,Bronze
+C-1005 ,Lerato Wilson  ,lerato.wilson69@mail.com,(555) 697-7543,FRANCE,Nice,Consumer,2024-04-12,Silver
+C1058,Yuki Okafor, yuki.okafor90@example.com ,,ZA,Pretoria,consumer,2021-08-23,Gold
+C-1414,William Rodriguez,william.rodriguez87@testmail.org,+1-555-6440,japan,Tokyo,Home-Office,30/09/2021,silver
+C2166,Amara Hernandez,amara.hernandez57@testmail.org,,Great Britain,manchester,corporate,2021-03-09,NULL
+C2375,Michael Dube,michael.dube66@example.com,unknown,BR,rio de janeiro,Home Office,"Nov 24, 2022",NULL
+C1797,Mary Mensah,mary.mensah85@example.com,,Deutschland,HAMBURG,CONSUMER,2021-10-19,NULL
+C-1551,Thomas Okafor,thomas.okafor27@testmail.org,+1-555-3766,india ,Mumbai,corporate,11/08/2023,
+C-2146 ,Robert Garcia,robert.garcia21@example.com,5559350149,USA,los angeles,home office,31-Jan-2022,bronze
+C-1345, Thomas Jones ,thomas.jones2@testmail.org,+1-555-8129,JP,osaka,corporate,13/12/2023,Silver
+C-2245 ,Sarah Ivanov,sarah.ivanov1@example.com,(555) 907-9444,BR,rio de janeiro,Home Office,14/01/2021,silver
+C-1161,Lucas Garcia,lucas.garcia90@testmail.org,(555) 776-5612,Germany,Berlin,HOME OFFICE,2024-01-12,gold
+C-2253,Priya Thomas  ,priya.thomas61@testmail.org,,FR,MARSEILLE,Corporate,2021-07-06,silver
+c-1934,Thomas Jones,thomas.jones89@example.com,+1-555-3644,australia,BRISBANE,CORPORATE,10/18/2021,Silver
+C-1621 ,Yuki Smith,yuki.smith7@mail.com,unknown,United Kingdom,London,HOME OFFICE,18-Jun-2023,bronze
+C-1535,amara  tanaka,amara.tanaka91@testmail.org,unknown,INDIA,BANGALORE,Corporate,23-Sep-2023,Silver
+C2131,Yuki Lopez,yuki.lopez37@mail.com,(555) 260-3750,Brazil,rio de janeiro,Consumer,2023-03-27,Bronze
+C-1368 ,Elizabeth Tanaka,elizabeth.tanaka80@testmail.org,5554310073,Brazil,Sao Paulo,Home Office,25-Jun-2023,Silver
+C-1200,James Patel,james.patel10@mail.com,5552451316,BRAZIL,rio de janeiro,Consumer,27/10/2023,Silver
+C-2323,MICHAEL JACKSON  ,MICHAEL.JACKSON57@TESTMAIL.ORG,(555) 588-1783,France,Nice,CORPORATE,2023/05/14,Silver
+C2281,Mary Haddad, mary.haddad91@example.com ,(555) 354-8141,India,Mumbai,CONSUMER,02/20/2022,
+C-1635,Karen Moore,karen.moore57@mail.com,+1-555-9867,brasil,rio de janeiro,Consumer,2021/09/13,bronze
+c-1525,John Smith,john.smith87@mail.com,(555) 890-4876,gb,Bristol ,Home Office,2022-10-25,Gold
+C1157,Michael Hernandez,michael.hernandez56@testmail.org,unknown,CANADA,Calgary,corporate,25-Sep-2023,Platinum
+C-1397 ,David Kim  ,david.kim85@testmail.org,5559542262,india ,Chennai,CORPORATE,13/05/2021,
+C-1773,Jennifer Kim  ,jennifer.kim95#example.com,unknown,AUS,Sydney,HOME OFFICE,"Dec 29, 2023",silver
+C1424, Sofia Patel ,sofia.patel91@example.com,,CANADA,montreal,CONSUMER,2022-02-10,Platinum
+C-1278 ,Karen Ivanov,karen.ivanov75@example.com,+1-555-9362,IN,Mumbai,,06.06.2024,bronze
+c-1322,Joseph Martinez,joseph.martinez98@example.com,+1-555-1308,GERMANY,Berlin,HOME OFFICE,09/06/2021,Gold
+C1423,Yuki Nkosi,yuki.nkosi12@example.com,(555) 933-3338,BRAZIL,BRASILIA,CONSUMER,2024-07-26,bronze
+C-1660,Jennifer Silva,jennifer.silva19@mail.com,(555) 778-9251,germany,Berlin,CONSUMER,07.05.2024,Silver
+c-2077,Jessica Silva,jessica.silva13@mail.com,unknown,fr,Nice,HOME OFFICE,18/06/2024,gold
+C1952, Jessica Miller ,jessica.miller84@example.com,unknown,united states, Houston,HOME OFFICE,2021-02-08,gold
+C1449,Linda Martinez,,+1-555-7449,BRAZIL,BRASILIA,Consumer,03/10/2024,gold
+C-1315 ,Priya Martinez  ,priya.martinez57@testmail.org,,south africa,Johannesburg,corporate,2023/05/02,gold
+C-1285,John Hernandez,john.hernandez64@mail.com,(555) 776-8211,Deutschland,HAMBURG,corporate,2023-02-24,Silver
+C1732,elizabeth  haddad,elizabeth.haddad81@testmail.org,unknown,England,LEEDS,corporate,"Jan 31, 2023",bronze
+C1709,Mary Tanaka  ,mary.tanaka36@mail.com,5552463693,CA,Calgary,Corporate,2024/02/16,bronze
+C2389,Nina Lopez,nina.lopez20@testmail.org,unknown,INDIA,BANGALORE,corporate,03/03/2024,silver
+C2005,Chen Patel,chen.patel50@mail.com,5556990612,United Kingdom,London,Corporate,05/06/2022,Bronze
+C-1232 ,William Tanaka,WILLIAM.TANAKA81@EXAMPLE.COM,unknown,fr,Nice,consumer,2022-05-06,
+C-1634 ,William Patel,william.patel10@example.com,(555) 511-3022,canada,montreal,CORPORATE,,bronze
+c-2272,Sarah Garcia,sarah.garcia95@mail.com,(555) 376-6658,France,Paris,CORPORATE,2021-10-18,gold
+C-1212,THABO NOVAK,THABO.NOVAK12@MAIL.COM,,Deutschland,Cologne,Consumer,2024-09-12,
+C2135,Omar Anderson,omar.anderson43@mail.com,5559302979,BRAZIL,rio de janeiro,Consumer,10/09/2021,Silver
+C-2088 ,John Rodriguez,john.rodriguez35@example.com,unknown,japan,KYOTO,corporate,2024-08-30,Gold
+c-1229,Thomas Okafor,thomas.okafor30@example.com,unknown,UK,London,CORPORATE,2022-08-05,
+C-2329,Jennifer Williams,jennifer.williams58@mail.com,,SOUTH AFRICA,Pretoria,HOME OFFICE,04/03/2023,NULL
+C1082,David Moore,david.moore15@example.com,5552975701,japan,Nagoya,Home-Office,2022/01/17,
+c-2085,Linda Ivanov,linda.ivanov50@testmail.org,(555) 530-1518,IN,BANGALORE,Consumer,2023/01/12,bronze
+C1031,Barbara Haddad,barbara.haddad60@mail.com,5552453962,canada,montreal,Home-Office,2024-04-28,Bronze
+C1029,Thomas Silva,thomas.silva15@example.com,unknown,AU,Perth,Corporate,30-Sep-2022,silver
+c-1061,Sarah Smith,sarah.smith45@example.com,(555) 679-7566,united states,New York,HOME OFFICE,2022-01-07,gold
+c-1688,Ahmed Martinez,,,Japan,Nagoya,Home Office,10/31/2022,Bronze
+C1932,Lucas Williams, lucas.williams7@example.com ,,canada,Toronto,CONSUMER,2024-02-03,Bronze
+c-2192,Richard Haddad,richard.haddad53@testmail.org,unknown,Canada,Calgary,Home Office,2022-11-04,
+C1539,Jessica Silva,jessica.silva47@mail.com,5553085515,Great Britain,LEEDS,CONSUMER,2024-09-12,Bronze
+C-1255,Robert Jackson,robert.jackson4@mail.com,(555) 410-8258,south africa,Johannesburg,Consumer,04/28/2023,Gold
+C-1289,Susan Okafor  ,susan.okafor17@mail.com,5555250268,US,New York,corporate,06-Sep-2024,gold
+C-2117 ,Sarah Kim,sarah.kim64@mail.com,(555) 867-9757,INDIA,BANGALORE,Consumer,22/02/2021,gold
+C-1813 ,Elizabeth Kim,elizabeth.kim17@mail.com,5559927838,Brazil,rio de janeiro,Corporate,24-Nov-2023,Bronze
+C-1818,Robert Ivanov,robert.ivanov26@testmail.org,5552443011,JP,Nagoya,CORPORATE,2022-11-15,gold
+c-2264,Thabo Jackson,thabo.jackson46@mail.com,+1-555-2520,South Africa,DURBAN,Consumer,12/20/2022,Bronze
+C-1014 ,Jessica Rodriguez,jessica.rodriguez97@example.com,unknown,south africa,DURBAN,CORPORATE,2021/01/20,gold
+C-2014 ,N/A,sarah.jackson72@mail.com,(555) 361-7666,GERMANY,HAMBURG,home office,"Nov 06, 2021",Silver
+c-1402,Joseph Davis,joseph.davis97@mail.com,(555) 910-2406,canada,Calgary,home office,2023-08-03,Silver
+c-2030,Lucas Taylor  ,lucas.taylor35@testmail.org,unknown,CANADA,montreal,HOME OFFICE,2021/02/02,Gold
+C-1387,Nina Hernandez,nina.hernandez4@testmail.org,(555) 176-5095,CA,VANCOUVER,consumer,,Platinum
+C-1318 ,Thabo Nkosi,thabo.nkosi89@example.com,(555) 850-1287,Japan,osaka,CONSUMER,2023-02-04,gold
+c-2333,David Smith,david.smith96@testmail.org,(555) 901-9266,IN,Mumbai,Home Office,2021/12/07,
+C-1490 ,Lucas Davis,lucas.davis74@mail.com,5557763214,Deutschland,munich,consumer,2021-09-21,bronze
+C2064,James Johnson,james.johnson59@example.com,,south africa,DURBAN,Home Office,2022/06/04,Bronze
+C1922,Sarah Thomas,sarah.thomas93@mail.com,,japan,Nagoya,corporate,25.07.2024,NULL
+c-1243,William Dube,william.dube69@testmail.org,,gb,Bristol ,CORPORATE,27/06/2023,silver
+C-1470 ,Yuki Williams,yuki.williams29@testmail.org,+1-555-4853,fr,Nice,consumer,2021-06-28,Silver
+c-1647,Karen Hernandez,karen.hernandez19@testmail.org,5551888704,India,Mumbai,HOME OFFICE,2024-10-27,silver
+C-1412,Joseph Novak,joseph.novak22@example.com,unknown,gb,manchester,HOME OFFICE,2023-05-02,silver
+C-2089,  Amara Silva,amara.silva62@testmail.org,5551837366,FR,Nice,corporate,09/06/2021,NULL
+C-2266 ,  James Williams,james.williams74@example.com,(555) 252-3968,south africa,Pretoria,consumer,2023-04-03,Silver
+C-1331,Amara Johnson  ,amara.johnson95@testmail.org,5558183134,IN,Chennai,Corporate,02/25/2021,bronze
+c-1214,Chen Brown,chen.brown69@mail.com,(555) 726-5514,canada,Calgary,HOME OFFICE,2024-03-02,Gold
+C-1864,Priya Brown,priya.brown30@testmail.org,(555) 312-7901,US,los angeles,Home-Office,2024-01-07,Bronze
+c-1564,Sarah Tanaka,sarah.tanaka41@testmail.org,unknown,U.S.,New York,Home Office,2022-04-28,Bronze
+c-1941,Priya Davis,priya.davis90@testmail.org,5557412776,CA,montreal,HOME OFFICE,"Sep 25, 2022",gold
+C2261,N/A,jessica.anderson51@testmail.org,(555) 511-3816,canada,Calgary,HOME OFFICE,27/11/2021,silver
+C-1578 ,Charles Rodriguez,charles.rodriguez45@testmail.org,unknown,DE,munich,Corporate,2023-12-08,Gold
+C-1682 ,Robert Hernandez  ,robert.hernandez64@example.com,5553660906,gb,LEEDS,Home Office,05/03/2023,NULL
+C1038,Joseph Ivanov,joseph.ivanov26@mail.com,(555) 330-3441,United Kingdom,London,corporate,"Aug 24, 2021",Gold
+C-1738 ,Lerato Ivanov,lerato.ivanov37@example.com,unknown,AU,Sydney,consumer,2024-06-04,NULL
+C-2213,John Garcia,john.garcia29@example.com,unknown,Brazil,BRASILIA,home office,"Mar 01, 2023",Silver
+C-2259,ROBERT MENSAH,robert.mensah71@example.com,(555) 108-8088,FR,MARSEILLE,consumer,13.10.2024,Gold
+C-2342,,jennifer.haddad18@testmail.org,unknown,JAPAN,Tokyo,CONSUMER,2024-07-22,
+C-1605 ,  Thabo Garcia,thabo.garcia44@example.com,unknown,Brazil,BRASILIA,home office,2022/09/26,Bronze
+C-1303 ,Jennifer Anderson,jennifer.anderson60@mail.com,5555157921,FR,lyon,Home-Office,2021/01/30,Bronze
+C-1351,Susan Nkosi,susan.nkosi10@example.com,+1-555-2545,india ,BANGALORE,consumer,2023-10-18,bronze
+C1060,Charles Okafor,charles.okafor85@mail.com,5552927455,us,los angeles,HOME OFFICE,"Apr 05, 2022",NULL
+c-1674,Linda Smith  ,LINDA.SMITH48@EXAMPLE.COM,+1-555-3523,Brazil,BRASILIA,,2021/05/14,bronze
+c-2092,Mary Martinez,mary.martinez44@example.com,unknown,CANADA,montreal,,2022-04-12,silver
+C-2110 ,,barbara.lopez33@testmail.org,+1-555-1800,australia,melbourne,Corporate,12/20/2021,Silver
+C-2357,Sofia Novak,sofia.novak6@testmail.org,(555) 976-5379,india ,delhi,CORPORATE,2023-06-15,Gold
+c-1298,Thabo Tanaka,thabo.tanaka53@example.com,unknown,Canada,VANCOUVER,Consumer,2021-12-24,NULL
+C1838,David Ivanov,david.ivanov18@example.com,unknown,BR,BRASILIA,CORPORATE,"May 06, 2024",bronze
+C1384,Linda Taylor,linda.taylor3@mail.com,(555) 296-2474,USA, Houston,Consumer,2024/10/25,silver
+C-1142,Amara Wilson,amara.wilson31@example.com,unknown,Deutschland,Berlin,CONSUMER,16-May-2022,Bronze
+C-2115,Lerato Rodriguez,lerato.rodriguez85@example.com,+1-555-6173,India,Chennai,Corporate,2023-09-15,gold
+C1022,Susan Anderson,susan.anderson61@testmail.org,+1-555-2389,INDIA,BANGALORE,Corporate,2021-12-14,
+C-1269 ,Sofia Williams,sofia.williams39@example.com,+1-555-5953,INDIA,Mumbai,Consumer,2023/12/12,Silver
+C-1148,Jennifer Nkosi,jennifer.nkosi76@testmail.org,5554972370,australia,BRISBANE,Home Office,08-May-2021,gold
+C-1106,  Sofia Okafor,sofia.okafor58@testmail.org,,USA,Seattle,Consumer,08.10.2024,silver
+C-1873 ,Elizabeth Ivanov,elizabeth.ivanov94@mail.com,(555) 561-8182,FRANCE,MARSEILLE,CONSUMER,2024-10-29,NULL
+C-1013,  Patricia Moore,PATRICIA.MOORE31@EXAMPLE.COM,unknown,Germany,Cologne,Home-Office,07.04.2023,silver
+C1158,John Garcia,john.garcia73@example.com,5554992909,japan,osaka,consumer,10/14/2023,gold
+C-1690 ,Robert Thomas,robert.thomas51@testmail.org,,south africa,Johannesburg,corporate,2021-11-14,NULL
+C-1997,Michael Tanaka,michael.tanaka37@example.com,unknown,germany,Cologne,home office,2024/08/25,gold
+C-1561,Lucas Moore, lucas.moore84@example.com ,+1-555-8723,south africa,Pretoria,home office,26-Mar-2024,NULL
+C-1290,  William Silva,william.silva8@mail.com,(555) 551-2137,india ,delhi,consumer,27-Jun-2022,silver
+C-1381 ,Thomas Mensah,thomas.mensah66@mail.com,5552173318,Japan,Nagoya,CONSUMER,04.04.2021,Platinum
+C-2206,Joseph Johnson,joseph.johnson94@mail.com,5554493137,japan,KYOTO,CONSUMER,06-Jun-2023,
+C-1426,Susan Moore,susan.moore35@mail.com,5556646375,gb,LEEDS,Corporate,08/28/2023,Platinum
+C-1860,Thomas Hernandez,thomas.hernandez22@mail.com,+1-555-5949,us,New York,Consumer,25-Jul-2022,Gold
+C-1165 ,David Johnson,david.johnson81@example.com,,FR,MARSEILLE,HOME OFFICE,2024/05/03,NULL
+c-1802,Sofia Wang,sofia.wang12@testmail.org,unknown,Canada,VANCOUVER,,10/05/2023,Gold
+C-1607,Ahmed Garcia,ahmed.garcia96@example.com,(555) 635-5960,FRANCE,lyon,Home-Office,2021-05-11,Bronze
+c-2229,Robert Miller,robert.miller65@mail.com,5559982062,France,Nice,Corporate,18/02/2023,gold
+C-1493 ,Jennifer Williams,jennifer.williams13@mail.com,(555) 175-8971,DE,Cologne,home office,2021-02-14,Bronze
+c-1571,Jennifer Novak,jennifer.novak92@example.com,unknown,BRAZIL,BRASILIA,Consumer,2023/06/15,gold
+C1705,N/A,lerato.hernandez50@testmail.org,+1-555-7925,US,New York,consumer,20/07/2021,bronze
+c-1508,Patricia Patel,patricia.patel5#example.com,+1-555-5361,U.K.,manchester,Home Office,2024-03-24,Gold
+C1388,Kwame Mensah,kwame.mensah7@mail.com,,us,New York,Consumer,2023-12-01,bronze
+C2070,Omar Nkosi,omar.nkosi32@example.com,(555) 970-5035,FR,lyon,,2021-11-29,NULL
+C-1205,Mary Kim,mary.kim28@example.com,(555) 656-9842,U.K.,Bristol ,Home-Office,2024-02-04,
+c-1694,Karen Mensah,karen.mensah7@testmail.org,unknown,Japan,KYOTO,,2024/07/06,silver
+C-2164,JOHN KIM,john.kim29@mail.com,5554756480,canada,VANCOUVER,home office,2021-10-28,gold
+C-1248 ,Thomas Williams,thomas.williams18@mail.com,unknown,CANADA,montreal,Home Office,2024/02/20,bronze
+C1814,Yuki Wilson,,5556748402,ZA,DURBAN,HOME OFFICE,12/10/2021,silver
+C1494,John Brown,john.brown70@example.com,(555) 859-5169,Deutschland,Berlin,HOME OFFICE,2021-11-21,gold
+c-1489,James Lopez,james.lopez40@mail.com,+1-555-4957,Canada,montreal,HOME OFFICE,10/10/2024,gold
+C-2079 ,Jennifer Dube  ,jennifer.dube45@example.com,(555) 287-6778,ZA,Pretoria,Home Office,06-Aug-2021,Silver
+C-1481 ,Jennifer Lopez,jennifer.lopez14@example.com,,australia,Sydney,Home-Office,05-Jan-2022,
+C-2343 ,Kwame Okafor,kwame.okafor60@example.com,(555) 190-5837,India,BANGALORE,HOME OFFICE,"Oct 24, 2021",Bronze
+C1246,MICHAEL OKAFOR,michael.okafor49@example.com,+1-555-6478,AUS,Sydney,Home Office,25/04/2021,gold
+C-1220,Priya Moore,priya.moore52@testmail.org,5558995273,CA,montreal,corporate,02-Dec-2022,silver
+C-1810 ,David Hernandez,david.hernandez72@testmail.org,unknown,Japan,osaka,Consumer,"Dec 31, 2023",silver
+C-2051,Lucas Okafor,lucas.okafor19@example.com,unknown,England,LEEDS,Corporate,2023/01/25,gold
+C1340,  Thabo Tanaka,thabo.tanaka78@example.com,unknown,SOUTH AFRICA,DURBAN,CORPORATE,09/18/2024,NULL
+C-1439,Robert Moore,robert.moore16@example.com,+1-555-3948,Australia,melbourne,CONSUMER,2024-05-11,Bronze
+c-1355,Joseph Patel,joseph.patel11@mail.com,(555) 181-8825,AUS,BRISBANE,HOME OFFICE,17/08/2023,NULL
+C-2181,Robert Jones,robert.jones57@mail.com,(555) 535-2552,France,MARSEILLE,Consumer,25-Aug-2024,
+C-2366 ,Karen Mensah,karen.mensah52@example.com,(555) 891-5300,JAPAN,osaka,corporate,2021-11-15,
+c-1542,Robert Davis,robert.davis54@example.com,+1-555-7987,brasil,BRASILIA,CORPORATE,2024/08/07,gold
+C-2289,James Taylor,james.taylor4@testmail.org,(555) 958-6253,AUS,Perth,,06-Oct-2024,bronze
+C-1276 ,Kwame Miller,kwame.miller70@testmail.org,+1-555-3835,Great Britain,Bristol ,consumer,2022-04-29,Platinum
+C1067,Nina Wang,nina.wang9@mail.com,5551942411,Australia,BRISBANE,Consumer,"Jun 25, 2023",bronze
+c-1034,Barbara Miller,barbara.miller98@testmail.org,(555) 202-4180,brasil,Sao Paulo,HOME OFFICE,2024-05-07,Bronze
+C-1301 ,Jessica Haddad,jessica.haddad61@testmail.org,unknown,England,manchester,CONSUMER,2023-09-20,gold
+C-1430 ,Amara Novak,amara.novak61@testmail.org,5552517360,GERMANY,Berlin,Home Office,10-Sep-2021,Platinum
+C1899,Kwame Dube,kwame.dube88@testmail.org,unknown,germany,munich,corporate,2021-12-29,Silver
+C-1100 , Amara Williams ,amara.williams42@example.com,5558494978,CA,VANCOUVER,Home-Office,,gold
+c-2235,Susan Davis,susan.davis19@example.com,unknown,united states,CHICAGO,Home Office,31-Jan-2022,
+C-2241,  Patricia Miller,patricia.miller67@mail.com,,brasil,Sao Paulo,Home-Office,n/a,
+C-1622 ,Susan Brown,susan.brown54@example.com,,germany,Berlin,Consumer,,Platinum
+C-2122 ,Charles Tanaka,charles.tanaka31@mail.com,unknown,canada,VANCOUVER,Consumer,06/05/2023,Bronze
+C-1824,Barbara Wang,barbara.wang79@mail.com,,canada,Calgary,corporate,2023-03-02,Bronze
+C2234, Lucas Kim ,lucas.kim38@mail.com,unknown,india ,delhi,HOME OFFICE,08/04/2023,
+c-1720,Priya Mensah,priya.mensah29@example.com,+1-555-4328,brasil,rio de janeiro,Corporate,2023-02-24,
+C-2256 ,Jessica Hernandez,jessica.hernandez92@example.com,unknown,France,lyon,home office,27-Jan-2021,Gold
+C-1883,  Robert Hernandez,robert.hernandez86@mail.com,,australia,BRISBANE,consumer,2023/05/15,silver
+C-2248 ,Patricia Smith  ,patricia.smith19#example.com,,USA,New York,home office,25-Jul-2022,
+C1579,KWAME TANAKA,KWAME.TANAKA60@MAIL.COM,(555) 629-4054,FR,MARSEILLE,Home Office,2021/03/06,gold
+C1871,Joseph Anderson,joseph.anderson69@example.com,5557182333,RSA,cape town,consumer,03-Aug-2023,silver
+C-1173,David Haddad,david.haddad54@mail.com,(555) 697-4111,RSA,Pretoria,CORPORATE,"Mar 07, 2023",NULL
+C1207,Robert Rodriguez,robert.rodriguez47@mail.com,+1-555-8448,fr,MARSEILLE,Home-Office,08/20/2023,gold
+C2395,Thomas Garcia,thomas.garcia1@mail.com,5553214797,U.S.A.,New York,Home Office,05/23/2022,
+C-2294 ,AMARA WILSON,AMARA.WILSON28@MAIL.COM,unknown,CANADA,Calgary,Corporate,2024-02-03,bronze
+c-2194,Thabo Tanaka,thabo.tanaka36@testmail.org,unknown,USA, Houston,Home-Office,2024-06-10,bronze
+C1764,Elizabeth Brown,elizabeth.brown35@testmail.org,+1-555-6082,France,lyon,corporate,24-Nov-2023,NULL
+C-1844,JAMES MOORE,JAMES.MOORE19@TESTMAIL.ORG,+1-555-2772,BR,BRASILIA,home office,2021-03-04,silver
+C-2133,richard  wang,richard.wang93@testmail.org,,South Africa,DURBAN,Home-Office,2021-07-04,Gold
+C-1777 ,Thabo Martinez,thabo.martinez98@mail.com,+1-555-1695,JAPAN,Nagoya,,2023-10-24,Gold
+C1891,William Tanaka,william.tanaka54@example.com,,Germany,Berlin,HOME OFFICE,09-Mar-2023,Bronze
+C-2123 ,  Lerato Johnson,lerato.johnson87@testmail.org,+1-555-2518,Canada,montreal,CONSUMER,2021-08-29,bronze
+C-1540 ,John Lopez,john.lopez75@example.com,5554016609,australia,BRISBANE,CONSUMER,2022-07-21,Bronze
+C1985,Mary Ivanov  ,mary.ivanov73@example.com,,France,Nice,Consumer,17/06/2023,Silver
+c-1794,Nina Rodriguez,nina.rodriguez81@mail.com,+1-555-7158,us,CHICAGO,CORPORATE,07/02/2024,silver
+c-2322,amara  anderson,amara.anderson55@example.com,unknown,CA,Calgary,Home-Office,04-Jun-2022,silver
+C1163,Yuki Garcia,yuki.garcia34@mail.com,(555) 331-5400,gb,London,CORPORATE,2023-08-11,silver
+C-1946 ,Kwame Okafor,kwame.okafor32@mail.com,5554714587,brasil,Sao Paulo,corporate,2022-11-08,silver
+C-1844,James Moore,james.moore19@testmail.org,+1-555-2772,BR,BRASILIA,home office,2021-03-04,silver
+C-1419 ,Thabo Smith  ,thabo.smith39@testmail.org,,DE,HAMBURG,Home Office,06/01/2024,gold
+C-2320 ,Barbara Silva,barbara.silva10@testmail.org,,Canada,Calgary,HOME OFFICE,2023-04-23,bronze
+c-1710,William Williams,william.williams48@testmail.org,+1-555-8829,us,New York,CONSUMER,23-Jun-2022,Platinum
+C-1523 ,KAREN JOHNSON,karen.johnson18@mail.com,unknown,JP,KYOTO,HOME OFFICE,2023-07-28,Silver
+C-1212,Thabo Novak,thabo.novak12@mail.com,,Deutschland,Cologne,Consumer,2024-09-12,
+C-2214 ,Joseph Mensah,joseph.mensah93@mail.com,5556421773,England,LEEDS,corporate,2024-05-06,Gold
+C-2066 ,Linda Mensah,linda.mensah99@testmail.org,,JAPAN,KYOTO,home office,30/05/2023,Gold
+C-1909,Nina Brown,nina.brown97@testmail.org,+1-555-3964,united states,Seattle,CONSUMER,2021/01/13,NULL
+c-2305,Thabo Patel,thabo.patel54@mail.com,unknown,AU,melbourne,home office,,Silver
+c-1102,Susan Silva,susan.silva68@mail.com,unknown,BR,BRASILIA,CONSUMER,18/12/2023,bronze
+c-1455,  Lucas Smith,lucas.smith40@testmail.org,,Germany,Cologne,corporate,2024-07-21,gold
+c-1880,  BARBARA DAVIS,BARBARA.DAVIS50@MAIL.COM,unknown,U.S.,Seattle,HOME OFFICE,06/08/2023,Platinum
+C2197,Joseph Miller  ,joseph.miller50@example.com,,CANADA,VANCOUVER,Consumer,2021-12-14,silver
+C-2057 ,  Nina Anderson,nina.anderson49@testmail.org,5554464951,USA,Seattle,Home Office,28-Feb-2022,gold
+c-1955,Michael Miller,michael.miller33@mail.com,,CA,Toronto,Home Office,18/08/2023,gold
+c-1037,Michael Silva, michael.silva31@example.com ,,JAPAN,KYOTO,corporate,22-Dec-2021,
+C-1580,Priya Kim,priya.kim13@example.com,+1-555-6018,England,Bristol ,Home Office,04/01/2023,silver
+c-2149,Patricia Nkosi,patricia.nkosi13@mail.com,,U.S.A.,CHICAGO,HOME OFFICE,2022-10-23,gold
+c-1721,William Novak,,(555) 693-7335,JP,Tokyo,Home Office,2022-09-24,Platinum
+C1432,Lucas Hernandez,lucas.hernandez85@testmail.org,unknown,canada,VANCOUVER,corporate,24/04/2024,
+C-2162 ,Yuki Garcia,yuki.garcia66@mail.com,+1-555-4364,SOUTH AFRICA,Pretoria,Corporate,04/22/2023,Silver
+c-1396,Linda Jones,linda.jones48@mail.com,unknown,Great Britain,manchester,corporate,2024-05-12,Bronze
+C-1317,Joseph Smith,joseph.smith82@mail.com,(555) 527-3938,Australia,Sydney,home office,2021-09-12,gold
+C-1917 ,Chen Mensah,chen.mensah97@example.com,+1-555-4831,canada,VANCOUVER,corporate,"Feb 24, 2023",Gold
+C1595,Karen Martinez,karen.martinez75@example.com,+1-555-6761,ZA,Pretoria,Home Office,2024-07-02,bronze
+C-1230 ,Sarah Jackson,sarah.jackson76@testmail.org,5556195254,AU,melbourne,home office,2023-07-25,Silver
+c-1004,William Jackson,william.jackson82@testmail.org,(555) 801-6313,United Kingdom,LEEDS,consumer,15.02.2024,gold
+C-2215 ,James Mensah,james.mensah89@mail.com,+1-555-3510,DE,Berlin,Home Office,06/01/2023,silver
+C-2000 ,Kwame Silva  , kwame.silva32@example.com ,5552338593,fr,Paris,Consumer,06/02/2024,Silver
+c-1320,,priya.mensah48@mail.com,(555) 266-2678,Great Britain,manchester,HOME OFFICE,"Apr 24, 2023",NULL
+C-1982, Omar Novak ,omar.novak5@example.com,,brasil,BRASILIA,Consumer,,NULL
+C-1025 ,Jessica Rodriguez,jessica.rodriguez41@testmail.org,(555) 254-4788,AUS,Sydney,CORPORATE,2021-06-15,silver
+c-1071,Richard Davis,richard.davis65@testmail.org,unknown,AU,melbourne,Home-Office,2023-12-15,
+c-2074,N/A,nina.dube21@testmail.org,+1-555-5400,UK,manchester,consumer,2023-12-28,gold
+C2319,John Jones,john.jones61@testmail.org,5553086609,India,delhi,Corporate,2024/01/05,
+c-1981,Sofia Taylor,sofia.taylor44@example.com,,U.K.,London,CORPORATE,,Silver
+C-1779 ,john  patel,john.patel53@testmail.org,unknown,U.S.,Seattle,consumer,"Jun 11, 2024",bronze
+C1329,Ahmed Miller,ahmed.miller44@testmail.org,+1-555-1289,AU,Perth,Home Office,2024-01-25,Silver
+C-2298,James Anderson,james.anderson91@mail.com,+1-555-4985,UK,Bristol ,CORPORATE,2023-04-13,Silver
+C1268,Mary Miller,mary.miller20@mail.com,unknown,BRAZIL,Sao Paulo,corporate,2021-03-05,Bronze
+C1782,Susan Brown,susan.brown6@mail.com,5557269057,Canada,montreal,Corporate,2022-08-21,NULL
+c-2207,Yuki Wilson,yuki.wilson34@mail.com,5552392561,germany,Berlin,Consumer,2021-01-17,Platinum
+C-1718 ,  Sarah Moore,sarah.moore63@testmail.org,+1-555-8804,JP,osaka,Consumer,n/a,bronze
+C1094,Mary Taylor,mary.taylor65@testmail.org,(555) 822-3262,fr,Nice,CORPORATE,24/08/2023,NULL
+C-1862 ,Nina Rodriguez,nina.rodriguez42@testmail.org,unknown,England,manchester,Home-Office,01/14/2022,
+C1724,Jennifer Anderson,jennifer.anderson34@mail.com,(555) 324-9473,Canada,Calgary,Corporate,2021/11/20,bronze
+c-2379,Joseph Novak,joseph.novak52@mail.com,unknown,us,New York,CORPORATE,06/13/2024,silver
+C-1182,  Lerato Jones,lerato.jones33@testmail.org,+1-555-8483,United Kingdom,manchester,corporate,04/19/2022,Platinum
+C1722,Yuki Smith,yuki.smith68@mail.com,,JP,KYOTO,consumer,22-Oct-2022,Platinum
+C-2098,Sofia Taylor,SOFIA.TAYLOR44@EXAMPLE.COM,5557171740,JP,KYOTO,HOME OFFICE,2024-01-09,silver
+C-1969,DAVID MENSAH,david.mensah73@testmail.org,(555) 753-9592,IN,BANGALORE,Home Office,2023-10-17,Platinum
+C-2041 ,Sarah Nkosi,sarah.nkosi3@mail.com,(555) 144-3977,U.K.,LEEDS,corporate,21-Jul-2021,silver
+C-1835,Sofia Thomas, sofia.thomas15@example.com ,+1-555-7517,USA,los angeles,home office,25-Oct-2021,Silver
+C-1234 ,Sofia Martinez,sofia.martinez43@example.com,unknown,SOUTH AFRICA,cape town,corporate,"Oct 27, 2021",bronze
+c-2072,chen  rodriguez,,,japan,Tokyo,CONSUMER,2024-05-04,silver
+C1498,Susan Wang,susan.wang41@testmail.org,(555) 318-8624,Great Britain,London,Home-Office,2021-01-23,NULL
+C-1791,Jennifer Mensah,JENNIFER.MENSAH96@EXAMPLE.COM,5555261864,CA,Toronto,HOME OFFICE,2022-03-12,bronze
+C-1235 ,Yuki Silva,yuki.silva95@example.com,5556236326,FRANCE,Paris,HOME OFFICE,2023-12-04,Gold
+C-1801 ,Richard Kim,richard.kim48#example.com,,BRAZIL,BRASILIA,CONSUMER,28.03.2022,Silver
+C1576,Sarah Jackson,sarah.jackson12@testmail.org,+1-555-2444,INDIA,BANGALORE,Consumer,"Aug 07, 2023",silver
+C-1079,Priya Kim,priya.kim48@mail.com,,india ,BANGALORE,HOME OFFICE,2023-03-31,Platinum
+c-1425,Michael Kim  ,michael.kim9@mail.com,+1-555-4846,Australia,BRISBANE,Consumer,"Mar 02, 2021",Bronze
+C-2102 ,Barbara Patel  ,barbara.patel1@mail.com,(555) 836-7305,JAPAN,Nagoya,Consumer,28/04/2024,Bronze
+C-2279,Nina Davis,nina.davis30@testmail.org,5559423535,Canada,VANCOUVER,Consumer,02/13/2024,silver
+c-2151,Michael Jones,michael.jones99@testmail.org,(555) 403-1080,south africa,Pretoria,Home Office,,silver
+C-2075,James Hernandez,james.hernandez75@testmail.org,,SOUTH AFRICA,Pretoria,corporate,04.08.2021,gold
+C-2288 ,Jessica Haddad,jessica.haddad91@mail.com,+1-555-8964,Australia,Sydney,consumer,20-Aug-2024,Bronze
+C-1995,Patricia Brown,patricia.brown36@mail.com,,BR,BRASILIA,Home-Office,14.10.2023,silver
+C1305,Thabo Wang,thabo.wang75@example.com,(555) 890-3271,U.S.,CHICAGO,Consumer,2023-07-21,gold
+C1444,Linda Garcia, linda.garcia45@example.com ,+1-555-5620,UK,LEEDS,Home Office,"Mar 17, 2024",NULL
+C-1151 ,Jessica Brown,jessica.brown8@example.com,+1-555-4246,australia,Sydney,,2021/09/25,
+C-2238 ,Charles Novak,,(555) 681-1851,INDIA,BANGALORE,consumer,09.05.2023,gold
+c-1856,John Thomas,john.thomas89@testmail.org,+1-555-4672,canada,Calgary,Consumer,2024/02/18,Gold
+c-1583,Lucas Williams,lucas.williams1@mail.com,(555) 202-8713,FR,Nice,Corporate,2021-11-23,Silver
+C2299,Michael Anderson,michael.anderson65@example.com,unknown,CANADA,Toronto,Corporate,2021-07-01,bronze
+C1091,Michael Wilson,michael.wilson97@example.com,+1-555-9341,Germany,munich,home office,2022-02-12,NULL
+C1224,Sofia Tanaka,sofia.tanaka74@example.com,(555) 933-2636,FR,Nice,CONSUMER,2024-03-25,Platinum
+C-2340 ,Elizabeth Johnson  ,elizabeth.johnson94@example.com,unknown,South Africa,Johannesburg,HOME OFFICE,2021-02-16,Gold
+C-1087,Sofia Okafor,sofia.okafor39@mail.com,+1-555-7653,FRANCE,Nice,home office,05/17/2022,gold
+C-2035,Yuki Haddad,yuki.haddad19@mail.com,+1-555-4584,India,Mumbai,Consumer,09-May-2023,silver
+C1050,Richard Okafor,richard.okafor18@testmail.org,unknown,fr,lyon,corporate,2021-07-18,silver
+C-1866 ,Lucas Anderson,lucas.anderson21@example.com,,japan,Tokyo,corporate,29.09.2022,silver
+C1442,Ahmed Williams,ahmed.williams27@example.com,unknown,CANADA,Calgary,CORPORATE,2024-07-13,Bronze
+C-1389 ,patricia  ivanov,patricia.ivanov56@example.com,,DE,Berlin,Home Office,07/28/2021,Bronze
+c-2301,Thabo Wang,thabo.wang43@testmail.org,unknown,France,lyon,corporate,2022-04-06,Silver
+c-1159,  James Rodriguez,james.rodriguez14@testmail.org,(555) 495-8179,AU,Perth,CORPORATE,2021-01-03,
+C-1944,Kwame Johnson,kwame.johnson61@example.com,,india ,Mumbai,Home-Office,2021-03-19,Platinum
+C-1913,david  ivanov,david.ivanov47@testmail.org,+1-555-4215,FRANCE,Paris,Consumer,18-May-2024,Silver
+C-1861,Sofia Wilson,sofia.wilson96@example.com,unknown,us,New York,home office,2023-11-23,Gold
+C-1735 ,Linda Williams,linda.williams48@mail.com,unknown,AUS,BRISBANE,Corporate,2022-06-13,
+C-2026,  Ahmed Davis,ahmed.davis99@testmail.org,+1-555-2987,Canada,Toronto,CONSUMER,2021-07-04,
+C1790,Mary Silva,mary.silva96@example.com,+1-555-2572,South Africa,cape town,Consumer,2023-11-30,Platinum
+C-2152,Thabo Kim,thabo.kim53@example.com,(555) 929-5387,RSA,Pretoria,Consumer,2021-04-04,Bronze
+c-2189,Thabo Mensah, thabo.mensah89@example.com ,unknown,Germany,HAMBURG,Home Office,2021-12-30,silver
+C2380,Mary Wilson,mary.wilson93@testmail.org,5553192587,Japan,Nagoya,consumer,24-Sep-2023,gold
+C-1316,Yuki Williams,yuki.williams72@mail.com,5557405029,Great Britain,Bristol ,corporate,2024-03-09,NULL
+C1593,Sarah Taylor,sarah.taylor29@example.com,unknown,IN,Chennai,HOME OFFICE,,gold
+c-1086,Jennifer Rodriguez,jennifer.rodriguez39@testmail.org,(555) 614-3762,IN,Mumbai,Consumer,29.12.2023,Gold
+C-1641 ,Amara Okafor,amara.okafor91@mail.com,(555) 925-8172,CANADA,VANCOUVER,,2022-12-20,NULL
+C1150,William Dube,william.dube42#example.com,,Great Britain,London,corporate,2021-10-31,Platinum
+C-1893,John Taylor,john.taylor1@mail.com,unknown,united states,CHICAGO,Corporate,2022-06-10,NULL
+C-1939,William Wang,william.wang18@testmail.org,(555) 253-6037,CANADA,Calgary,Home-Office,17/09/2024,
+C-1002 ,William Tanaka  ,william.tanaka44@example.com,unknown,U.S.A.,New York,HOME OFFICE,2021/07/09,bronze
+c-1019,Karen Mensah,karen.mensah36@example.com,unknown,ZA,Johannesburg,corporate,26.07.2022,Gold
+C2180,Thomas Ivanov,thomas.ivanov48@testmail.org,5553496733,United Kingdom,London,Home-Office,15/09/2023,gold
+c-1648,N/A,barbara.mensah94@example.com,,FR,Nice,CORPORATE,2022-11-11,Silver
+c-1487,Linda Ivanov,linda.ivanov21@testmail.org,unknown,South Africa,Johannesburg,consumer,2023-06-12,Platinum
+c-2184,patricia  garcia,patricia.garcia56@mail.com,(555) 812-1309,USA,CHICAGO,consumer,2024-08-18,Platinum
+C1747,Joseph Taylor,,unknown,south africa,Johannesburg,home office,2024-09-30,Bronze
+C-2099,Elizabeth Dube,elizabeth.dube65@example.com,+1-555-7175,U.S.A.,Seattle,Consumer,03/03/2023,Gold
+C1153,Jessica Patel,jessica.patel12@mail.com,(555) 529-4267,united states,Seattle,Home Office,2023-02-24,NULL
+c-1275,Priya Okafor,priya.okafor14@mail.com,,india ,Chennai,Corporate,13.02.2024,Platinum
+C-1841,Lucas Kim  ,lucas.kim68@testmail.org,+1-555-6609,CANADA,VANCOUVER,Consumer,08/08/2021,Platinum
+c-1247,Elizabeth Hernandez,elizabeth.hernandez58@testmail.org,5558246678,BRAZIL,Sao Paulo,consumer,24-Mar-2024,NULL
+C1882,Richard Hernandez,richard.hernandez87@example.com,,GERMANY,Berlin,corporate,13.03.2021,Platinum
+c-1036,Patricia Jones, patricia.jones32@example.com ,,England,Bristol ,Home-Office,2021-08-31,Bronze
+C-1504,Charles Tanaka,charles.tanaka83@testmail.org,(555) 176-9103,India,delhi,Home Office,2022-02-26,silver
+C1839,Susan Tanaka,susan.tanaka3@example.com,(555) 221-3324,US,CHICAGO,HOME OFFICE,2022-04-14,Silver
+C-1569 ,Michael Jones,michael.jones36@testmail.org,(555) 314-3754,JP,Tokyo,Home-Office,2024-06-15,Bronze
+c-2211,  William Silva,william.silva38@example.com,unknown,GERMANY,Berlin,HOME OFFICE,,bronze
+C2055,Ahmed Brown,ahmed.brown69@testmail.org,+1-555-8883,US,CHICAGO,Corporate,"Apr 16, 2022",
+C-1356,John Moore,john.moore93@testmail.org,+1-555-6823,United Kingdom,Bristol ,CONSUMER,2022-06-03,Platinum
+C-1470 ,Yuki Williams,yuki.williams29@testmail.org,+1-555-4853,fr,Nice,consumer,2021-06-28,Silver
+C2337,William Brown,william.brown98@example.com,5559640441,INDIA,Chennai,corporate,2024-04-18,Platinum
+c-1804,,jennifer.okafor97@mail.com,,England,LEEDS,Corporate,2022-05-03,NULL
+C1249,Sofia Anderson,sofia.anderson4@mail.com,,United Kingdom,manchester,CORPORATE,13-Dec-2021,bronze
+C-2017 ,  Kwame Taylor, kwame.taylor32@example.com ,,USA,Seattle,Corporate,2021-10-07,
+c-1734,James Jones,james.jones20@mail.com,(555) 315-1009,India,BANGALORE,consumer,2024/01/26,Silver
+c-1644,Sofia Jackson,sofia.jackson81@testmail.org,,australia,BRISBANE,Corporate,2023-03-04,Silver
+C-2019,Linda Thomas,linda.thomas9@mail.com,,Canada,montreal,corporate,"Jan 13, 2021",Silver
+C1683,Kwame Haddad,kwame.haddad61@example.com,(555) 478-7832,IN,delhi,CORPORATE,2021/02/06,
+C-1762 ,LERATO RODRIGUEZ,,unknown,australia,melbourne,corporate,2021-11-21,Platinum
+C-1964 ,Amara Miller,amara.miller51@mail.com,(555) 263-6186,U.K.,manchester,home office,"Jul 23, 2024",Silver
+C-1141,Thomas Miller,thomas.miller37@testmail.org,unknown,us,Seattle,consumer,24/10/2023,silver
+C-1521,Patricia Ivanov,patricia.ivanov31@testmail.org,(555) 979-3018,Canada,montreal,Corporate,18-Jun-2022,NULL
+C2265,Barbara Rodriguez,barbara.rodriguez58@testmail.org,(555) 754-8586,united states,New York,Home-Office,2023-10-04,Silver
+C-1458 ,Kwame Martinez,kwame.martinez6@example.com,5556827390,England,London,consumer,28/01/2022,NULL
+C1716,David Dube,david.dube71@mail.com,+1-555-8580,japan,osaka,CORPORATE,02/23/2022,
+c-1044,Lerato Kim,lerato.kim98@testmail.org,unknown,JAPAN,osaka,Home Office,n/a,
+C-1708 ,BARBARA SILVA,barbara.silva44@testmail.org,+1-555-9083,CANADA,montreal,Home-Office,2024-04-10,gold
+c-2325,Priya Kim,priya.kim4@example.com,5558974542,Germany,HAMBURG,Consumer,03/09/2023,
+C-1187 ,Nina Williams  ,nina.williams84@example.com,+1-555-7609,australia,melbourne,home office,2021-07-30,Bronze
+C-2201 ,Lucas Johnson,lucas.johnson76@example.com,5552339450,England,London,consumer,2022-02-25,Silver
+c-1155,Yuki Lopez,yuki.lopez90@mail.com,unknown,FRANCE,Nice,CONSUMER,2024-04-26,silver
+C-2059,Priya Dube,priya.dube19@mail.com,unknown,U.S., Houston,corporate,2022-02-14,gold
+C1996,Omar Jones,omar.jones44@example.com,+1-555-1475,fr,Nice,Consumer,2024-06-02,gold
+c-1073,Sofia Garcia  ,sofia.garcia83@mail.com,5553091745,Brazil,Sao Paulo,HOME OFFICE,2023-01-31,silver
+C-2046 ,N/A,sofia.brown15@testmail.org,5557445760,England,Bristol ,HOME OFFICE,2023-08-21,silver
+C2339,Sofia Lopez,sofia.lopez95@testmail.org,5556461593,Japan,osaka,consumer,05.06.2023,Gold
+C1657,Jessica Okafor,jessica.okafor81@mail.com,,JAPAN,KYOTO,Corporate,24/02/2022,Bronze
+C-1270 ,Kwame Ivanov,kwame.ivanov19@example.com,,France,Paris,Consumer,11/24/2023,bronze
+C-1180,Nina Wilson,nina.wilson89@testmail.org,unknown,CA,montreal,consumer,07/14/2024,Gold
+C-1763,Thabo Dube,thabo.dube58@example.com,,USA, Houston,Consumer,07/19/2022,Platinum
+c-1761,Michael Hernandez  ,michael.hernandez16@mail.com,,CANADA,montreal,CORPORATE,10/28/2022,silver
+C1977,  Michael Kim,michael.kim78@mail.com,5552856717,BRAZIL,BRASILIA,Corporate,2023-04-20,
+C-2216 ,Sarah Lopez  ,sarah.lopez57@mail.com,unknown,Australia,melbourne,Consumer,2021-07-10,Platinum
+C1162,Lucas Williams,lucas.williams13@example.com,,U.S.,New York,Home Office,2022/02/28,Gold
+C-1146 ,,jennifer.jackson73@mail.com,(555) 575-7033,RSA,cape town,Home Office,,NULL
+c-1626,  Yuki Silva,yuki.silva12@mail.com,unknown,US,los angeles,Consumer,16/05/2021,Gold
+C-1806,Thabo Jackson,thabo.jackson64@testmail.org,(555) 291-2231,Canada,Calgary,Home-Office,2023-11-18,silver
+C-1699,James Patel,james.patel90@mail.com,unknown,australia,Perth,HOME OFFICE,04/20/2022,gold
+C1613,Susan Wang,susan.wang49@mail.com,,fr,Paris,CONSUMER,17/02/2024,
+C2224,James Martinez,james.martinez30@example.com,5552266155,fr,Nice,corporate,2023-02-28,bronze
+C-1312,Karen Brown,karen.brown59@mail.com,5559512910,brasil,rio de janeiro,Home-Office,"Nov 16, 2021",
+C-1560 ,Linda Mensah  ,linda.mensah35@example.com,+1-555-2210,INDIA,Mumbai,Home Office,06/06/2021,Gold
+c-2332,Priya Williams,priya.williams40@mail.com,unknown,us,New York,HOME OFFICE,2022-09-22,Gold
+c-1547,Ahmed Smith,ahmed.smith61@testmail.org,+1-555-3070,GERMANY,Berlin,HOME OFFICE,2021/07/26,gold
+C2297,Thabo Novak,thabo.novak41@example.com,5552851849,india ,BANGALORE,CORPORATE,2021-10-04,NULL
+C-1111,Amara Anderson,amara.anderson34@testmail.org,5554291551,south africa,Pretoria,Corporate,04/11/2024,gold
+C-2022,Linda Hernandez,linda.hernandez97@testmail.org,unknown,England,Bristol ,home office,2022-08-08,Bronze
+C-2095 ,Patricia Rodriguez,patricia.rodriguez52@testmail.org,(555) 516-7402,Australia,Sydney,CONSUMER,26.06.2023,Bronze
+c-2349,Kwame Haddad,kwame.haddad72@mail.com,5557943611,US,los angeles,CONSUMER,11/12/2023,NULL
+C-1731,Charles Lopez,charles.lopez56@example.com,+1-555-5816,England,London,Corporate,10/05/2024,Bronze
+C-1749 ,James Wang,james.wang3@example.com,,FRANCE,Nice,CONSUMER,23-Sep-2021,Gold
+c-1184,Sofia Patel,sofia.patel21#example.com,(555) 704-8908,AU,BRISBANE,CONSUMER,01/08/2021,Platinum
+C1999,Ahmed Smith,ahmed.smith34@mail.com,,UK,Bristol ,consumer,22-Jul-2021,Bronze
+C-1059 ,elizabeth  wang,elizabeth.wang12@mail.com,unknown,RSA,DURBAN,Home Office,07/17/2021,Platinum
+C1197,James Brown,james.brown80@example.com,5557473923,australia,Sydney,CORPORATE,23/03/2021,
+C-1669 ,Linda Jackson,linda.jackson36@testmail.org,+1-555-2857,Canada,montreal,home office,2022-05-26,Bronze
+C-1271,Ahmed Novak,ahmed.novak3@testmail.org,5554230379,ZA,DURBAN,consumer,2022-10-02,bronze
+C-2271 ,Karen Davis,karen.davis5@mail.com,+1-555-6006,INDIA,BANGALORE,CONSUMER,2021-02-18,
+C-2385,Nina Ivanov,nina.ivanov90@mail.com,unknown,CANADA,VANCOUVER,home office,2021-01-10,NULL
+c-1099,Lerato Novak,lerato.novak15@mail.com,+1-555-8518,brasil,rio de janeiro,Corporate,2021/11/29,Platinum
+c-1819,Michael Miller,michael.miller61@testmail.org,5558504899,France,Paris,corporate,2023-12-11,bronze
+C-1149,Sarah Davis  ,sarah.davis14@example.com,,Australia,BRISBANE,Corporate,05/08/2021,bronze
+c-1664,Chen Davis,chen.davis50@mail.com,5558243337,BR,Sao Paulo,HOME OFFICE,25.11.2021,Silver
+C1092,Amara Ivanov,amara.ivanov39@testmail.org,,Deutschland,HAMBURG,Consumer,11/20/2022,Platinum
+C-1532,  Yuki Wang,yuki.wang90@example.com,,Brazil,BRASILIA,CORPORATE,2023-05-31,Bronze
+C-2267 ,  James Dube,james.dube34@example.com,5558570421,USA, Houston,corporate,28-Feb-2023,gold
+C1815,Priya Mensah,priya.mensah88@testmail.org,(555) 908-7412,Deutschland,Berlin,CONSUMER,03/25/2024,gold
+c-1113,Elizabeth Smith,elizabeth.smith86@testmail.org,unknown,England,London,,17/09/2023,Gold
+C-1323,Robert Martinez,robert.martinez27@testmail.org,+1-555-4027,USA,CHICAGO,CORPORATE,2022/02/14,silver
+C-1940 , John Nkosi ,john.nkosi62@example.com,+1-555-4037,canada,VANCOUVER,HOME OFFICE,13/06/2021,NULL
+C-1391 ,Priya Anderson,priya.anderson6@example.com,5559608821,IN,delhi,corporate,2021-09-19,Bronze
+C-1767,Mary Tanaka,mary.tanaka6@example.com,unknown,BRAZIL,BRASILIA,Corporate,2023-08-15,Gold
+C-2372,James Wang,james.wang47@testmail.org,+1-555-6976,FRANCE,MARSEILLE,Home Office,14-Jun-2023,Gold
+C-2168,Robert Haddad,robert.haddad80@mail.com,5554894340,japan,KYOTO,corporate,07.01.2024,Gold
+c-1045,  Yuki Wang,yuki.wang76@mail.com,+1-555-8213,CANADA,Calgary,CONSUMER,"Jul 25, 2021",Gold
+C1520,Karen Patel,karen.patel80@testmail.org,unknown,Germany,Berlin,consumer,"Feb 16, 2022",
+C-1975,Omar Taylor,omar.taylor14@example.com,(555) 258-9287,GERMANY,munich,HOME OFFICE,02-Jun-2021,silver
+C-2126 ,Sarah Anderson,sarah.anderson53@example.com,5551046574,JP,Tokyo,Home Office,24/05/2022,Bronze
+C-1313 ,Linda Haddad  ,linda.haddad40@example.com,5552551575,South Africa,cape town,Corporate,03-Apr-2023,silver
+C-1367,Omar Silva,omar.silva8@testmail.org,unknown,U.S.,CHICAGO,CORPORATE,2024-09-14,Gold
+C1208,Robert Moore,robert.moore46@mail.com,(555) 718-1108,JAPAN,osaka,HOME OFFICE,2023-09-25,Silver
+c-1636,Lucas Nkosi,lucas.nkosi98@mail.com,(555) 205-2451,AU,Perth,consumer,2022-04-06,Gold
+c-1867,Mary Anderson,mary.anderson52@mail.com,5556645656,Brazil,Sao Paulo,CORPORATE,2021-09-25,Bronze
+c-1472,  Elizabeth Lopez,elizabeth.lopez54@example.com,5559849143,US, Houston,home office,09-Jan-2022,Gold
+c-1371,Michael Hernandez, michael.hernandez92@example.com ,,FRANCE,Nice,consumer,22/05/2023,NULL
+C1095,Priya Wang,priya.wang72@mail.com,,ZA,Pretoria,corporate,04/06/2022,NULL
+C1427,  Patricia Lopez,patricia.lopez52@testmail.org,5559902483,JP,KYOTO,home office,10/12/2021,Bronze
+C-2317 ,Kwame Wilson,kwame.wilson1@testmail.org,+1-555-2254,gb,London,corporate,2022/11/25,Silver
+C-1698 ,John Thomas,john.thomas74@example.com,,USA,CHICAGO,,2024/09/06,silver
+c-2295,Barbara Haddad,barbara.haddad15@testmail.org,5557430736,RSA,cape town,Consumer,2024-08-11,Silver
+C-1477,Yuki Thomas  ,yuki.thomas81@example.com,unknown,us,Seattle,CORPORATE,2022-04-20,Gold
+C-2364,Thomas Davis,thomas.davis62@example.com,5559396686,india ,BANGALORE,CORPORATE,21.12.2021,
+c-2358,Robert Brown,robert.brown57@testmail.org,+1-555-3515,JP,Tokyo,CORPORATE,07-Jul-2024,silver
+C1505,Amara Silva,amara.silva14@example.com,(555) 494-8412,JAPAN,osaka,Home Office,2022-03-25,bronze
+C-1454,Sarah Silva,sarah.silva55@example.com,(555) 817-9230,FRANCE,lyon,Home Office,n/a,silver
+c-1202,Sofia Novak,sofia.novak25@example.com,unknown,France,MARSEILLE,corporate,07-Jan-2022,
+C-2047 ,Nina Novak  ,nina.novak24@mail.com,5557146104,US,Seattle,CONSUMER,01/26/2024,Gold
+c-1509,Susan Garcia,susan.garcia94@example.com,(555) 615-8811,AUS,BRISBANE,CONSUMER,2021/07/13,Silver
+C-1406 ,Susan Martinez,susan.martinez74@mail.com,(555) 614-8519,Germany,munich,Home Office,2024-04-18,gold
+c-1936,,michael.mensah30@testmail.org,+1-555-2999,India,delhi,CONSUMER,2022-09-17,Gold
+C1685,lerato  taylor,lerato.taylor25@mail.com,(555) 968-1967,UK,London,Home-Office,2021-10-21,Gold
+C-1456,  Jessica Hernandez,jessica.hernandez42@example.com,(555) 386-2650,CA,Calgary,corporate,08/08/2022,NULL
+C-2143,William Smith,william.smith85@mail.com,+1-555-7611,CA,Calgary,Home-Office,07/23/2024,bronze
+C-1961,Elizabeth Lopez,elizabeth.lopez46@example.com,+1-555-6215,JP,osaka,home office,10-May-2024,silver
+C-2052,Karen Jackson,karen.jackson98@mail.com,unknown,FR,Paris,Corporate,2023-10-19,bronze
+C1358,Lerato Martinez,lerato.martinez39@example.com,+1-555-3213,JP,Tokyo,CONSUMER,2021-09-14,NULL
+C-1711,Chen Johnson,chen.johnson2@mail.com,(555) 349-8870,united states, Houston,Corporate,2021-10-08,NULL
+C-1376,Karen Jackson  ,karen.jackson70@testmail.org,+1-555-9548,United States,Seattle,Consumer,2021-04-19,
+c-2209,Linda Lopez  ,linda.lopez23@testmail.org,,U.K.,manchester,CORPORATE,11/14/2021,Gold
+c-1435,Omar Brown,omar.brown7@testmail.org,,BRAZIL,rio de janeiro,Corporate,15-Sep-2022,Bronze
+C1655,Mary Johnson,mary.johnson88@mail.com,5559535334,Brazil,Sao Paulo,CONSUMER,08-Nov-2023,bronze
+C-1568,Priya Patel,priya.patel55@testmail.org,unknown,FRANCE,Paris,consumer,2022-09-19,Gold
+c-1040,John Silva,john.silva24@testmail.org,,japan,KYOTO,CONSUMER,12-Jun-2023,Gold
+c-2204,Jessica Patel,jessica.patel91#example.com,+1-555-2350,DE,Cologne,CONSUMER,2022-05-02,Gold
+C1820,Jennifer Johnson,jennifer.johnson16@testmail.org,,India,BANGALORE,Corporate,26/04/2024,gold
+c-2341,Linda Wilson,linda.wilson88@example.com,,Deutschland,Cologne,Consumer,07/20/2024,
+C-1474, Susan Wilson ,susan.wilson72@testmail.org,,GERMANY,Berlin,Home Office,2021-06-08,bronze
+C-1956,JESSICA NOVAK,JESSICA.NOVAK11@EXAMPLE.COM,(555) 935-8989,South Africa,cape town,CONSUMER,n/a,NULL
+C-1403,David Martinez,david.martinez29@mail.com,5556027078,Japan,Tokyo,CONSUMER,22.05.2023,Platinum
+C-2274,Jennifer Dube,jennifer.dube4@mail.com,5558729583,FRANCE,Nice,Home Office,"Dec 08, 2021",gold
+C-1461,Jessica Martinez,jessica.martinez18@mail.com,+1-555-5079,Brazil,BRASILIA,Home-Office,2021-04-16,NULL
+c-2170,Nina Tanaka,nina.tanaka57@example.com,(555) 502-4414,RSA,Johannesburg,CORPORATE,08/02/2021,Silver
+C-1549,Jennifer Jones,jennifer.jones49@mail.com,(555) 620-5576,germany,Cologne,Home-Office,18/06/2023,NULL
+C-1745,Barbara Anderson,barbara.anderson79@mail.com,(555) 207-8910,FRANCE,lyon,HOME OFFICE,2022-11-22,NULL
+C-1908,William Wilson,william.wilson23@example.com,(555) 478-6795,India,BANGALORE,home office,17-Oct-2021,Silver
+c-1887,Chen Ivanov,chen.ivanov66@mail.com,+1-555-8545,JP,Nagoya,Home-Office,2021-08-30,NULL
+C-1126,N/A,karen.johnson14@testmail.org,5553686631,Great Britain,Bristol ,Corporate,12/03/2021,Silver
+c-1295,  Elizabeth Haddad,elizabeth.haddad84@example.com,(555) 348-3138,Brazil,rio de janeiro,consumer,2023-08-24,bronze
+C-2227 ,Yuki Patel,yuki.patel20@example.com,unknown,USA,New York,Home Office,01/11/2024,Gold
+C-2010 ,Ahmed Jones,ahmed.jones83@mail.com,5557438213,Brazil,Sao Paulo,Corporate,07-Feb-2024,bronze
+C-2269 ,Robert Rodriguez,robert.rodriguez85@mail.com,(555) 303-5385,ZA,cape town,CORPORATE,26.12.2022,Silver
+c-1821,William Novak,william.novak55@mail.com,,canada,VANCOUVER,CONSUMER,30-Apr-2021,NULL
+c-1256,  Joseph Okafor,JOSEPH.OKAFOR62@EXAMPLE.COM,(555) 966-8680,JAPAN,Nagoya,CONSUMER,2021-10-02,Bronze
+C1510,N/A,thabo.anderson10@example.com,unknown,United States, Houston,home office,"Oct 23, 2024",Gold
+C2314,Chen Okafor,chen.okafor2@example.com,5555754314,BR,rio de janeiro,home office,2024-03-11,
+C1361,Lerato Okafor,lerato.okafor93@example.com,(555) 548-4802,Great Britain,LEEDS,home office,2023-08-20,Platinum
+C1582,  David Jones, david.jones99@example.com ,,France,lyon,CONSUMER,2021-10-17,silver
+C-1108 ,Elizabeth Martinez,elizabeth.martinez29@mail.com,unknown,CANADA,Calgary,Corporate,2021-10-23,
+C-1533,Joseph Williams,joseph.williams69@testmail.org,+1-555-1244,France,lyon,corporate,n/a,gold
+C-1652 ,Yuki Dube,YUKI.DUBE32@EXAMPLE.COM,,Australia,BRISBANE,home office,2023/01/19,bronze
+C1666,Sofia Lopez  ,sofia.lopez84@mail.com,5554643644,AUS,Perth,Home Office,2022-09-08,silver
+C-2360,Nina Jackson, nina.jackson73@example.com ,,US,CHICAGO,CONSUMER,03/12/2024,Gold
+C-2002 ,,david.wang16@testmail.org,(555) 110-5073,FR,MARSEILLE,CORPORATE,2022-05-09,Platinum
+C-2031 ,Elizabeth Novak,elizabeth.novak9@mail.com,5554815164,united states,los angeles,CONSUMER,2022-06-21,
+c-1925,Richard Davis,richard.davis41@mail.com,,BR,Sao Paulo,Consumer,,bronze
+c-1299,Chen Kim,chen.kim7@example.com,(555) 801-8772,UK,London,CORPORATE,2021-08-19,gold
+C-2353,Nina Hernandez,nina.hernandez80@mail.com,unknown,canada,VANCOUVER,consumer,"May 20, 2023",Platinum
+c-1639,N/A,mary.miller13@mail.com,5555253262,CA,VANCOUVER,Corporate,"Apr 25, 2023",gold
+c-2321,Jennifer Kim,jennifer.kim11@testmail.org,5559450936,USA, Houston,HOME OFFICE,21/08/2024,silver
+C1139,David Davis,david.davis93@testmail.org,unknown,RSA,cape town,corporate,"Aug 07, 2022",silver
+C-1833,Omar Ivanov,omar.ivanov99@example.com,,Brazil,BRASILIA,Home-Office,18/02/2022,gold
+c-1929,barbara  haddad,barbara.haddad60@testmail.org,(555) 535-1433,Australia,melbourne,HOME OFFICE,04-Feb-2022,
+C-1164 ,PATRICIA MENSAH,PATRICIA.MENSAH61@TESTMAIL.ORG,+1-555-8803,BR,Sao Paulo,home office,28.04.2022,silver
+C-1886 ,  Robert Nkosi,robert.nkosi17@example.com,unknown,AUS,Perth,,28/06/2021,Bronze
+c-1114,Lucas Dube  ,lucas.dube25@testmail.org,,United States,CHICAGO,home office,15.12.2023,silver
+C-2303 ,John Brown,john.brown13@example.com,5552573971,canada,montreal,Home-Office,2024/02/11,
+C-1078 ,Ahmed Tanaka,AHMED.TANAKA59@EXAMPLE.COM,+1-555-5807,germany,HAMBURG,HOME OFFICE,2021-03-17,silver
+c-2177,Mary Okafor,mary.okafor59@mail.com,,India,Mumbai,Corporate,2023-03-21,silver
+C1033,Mary Williams,mary.williams75@mail.com,5556549757,AU,BRISBANE,Corporate,2023-08-28,bronze
+C2153,Joseph Smith,joseph.smith2@testmail.org,unknown,BRAZIL,Sao Paulo,CORPORATE,07/06/2023,bronze
+c-2240,patricia  rodriguez,patricia.rodriguez66@mail.com,unknown,India,BANGALORE,Corporate,05/06/2021,gold
+C-1294 ,jessica  thomas,jessica.thomas40@mail.com,+1-555-8361,U.S.A.,New York,Corporate,12/30/2023,
+C1416,David Rodriguez,david.rodriguez54@testmail.org,(555) 334-6427,south africa,Johannesburg,Corporate,14-Aug-2022,silver
+c-1088,Priya Wilson,priya.wilson31@mail.com,+1-555-5382,South Africa,DURBAN,Home-Office,08.09.2021,Silver
+C1022,Susan Anderson,susan.anderson61@testmail.org,+1-555-2389,INDIA,BANGALORE,Corporate,2021-12-14,
+C-1665 ,Susan Wilson,susan.wilson50@mail.com,unknown,south africa,cape town,Corporate,15.01.2023,gold
+c-1825,Chen Kim,chen.kim9@testmail.org,(555) 824-9902,GERMANY,Berlin,Home-Office,"Mar 24, 2022",Bronze
+C-1484 ,Priya Anderson,priya.anderson90@mail.com,+1-555-7375,FRANCE,MARSEILLE,CORPORATE,,
+C-1953,Sarah Wilson, sarah.wilson85@example.com ,5558815099,GERMANY,Berlin,CORPORATE,2023-09-25,gold
+C1617,Lucas Johnson,lucas.johnson82@example.com,(555) 671-2840,U.S.,Seattle,consumer,04/06/2021,silver
+C-1335,Barbara Novak,barbara.novak64@example.com,unknown,Australia,melbourne,CONSUMER,15-Sep-2024,Gold
+C-1884 ,James Dube  ,james.dube76@mail.com,5551252403,INDIA,Chennai,Corporate,2024-06-20,NULL
+C-1341,Nina Wilson,nina.wilson33@mail.com,,fr,Nice,corporate,"Jul 04, 2021",
+c-1346,Susan Okafor,susan.okafor54@example.com,(555) 129-5754,canada,montreal,home office,17/04/2023,gold
+C-1041,John Taylor,john.taylor52@testmail.org,(555) 573-7770,CA,Calgary,Consumer,03/01/2021,Gold
+C-2219 ,william  lopez,william.lopez28@example.com,5555884127,INDIA,delhi,CORPORATE,2024/09/07,Silver
+c-1511,William Silva  ,william.silva43@mail.com,5559162003,fr,Nice,,02-Oct-2023,NULL
+c-1723,Omar Miller,omar.miller38@example.com,,Germany,Cologne,CORPORATE,17/02/2023,
+c-1169,Mary Garcia,mary.garcia5#example.com,5555596579,DE,Cologne,consumer,2023-07-24,
+C1977,  Michael Kim,michael.kim78@mail.com,5552856717,BRAZIL,BRASILIA,Corporate,2023-04-20,
+C-1986,John Smith,john.smith89@example.com,5556083766,CANADA,Toronto,corporate,08.04.2021,NULL
+C-1219 ,Thomas Tanaka,thomas.tanaka97@mail.com,+1-555-8548,japan,Tokyo,Corporate,2023-07-29,gold
+C-1855 ,Elizabeth Taylor,elizabeth.taylor62@testmail.org,(555) 373-1706,Brazil,rio de janeiro,consumer,2024-07-25,gold
+C-2263 ,Ahmed Jones,ahmed.jones38@example.com,+1-555-4079,australia,Sydney,corporate,2024-01-30,Platinum
+C-1662,Linda Wang,linda.wang22@testmail.org,(555) 139-3350,United States, Houston,,2022-10-21,bronze
+C2158,Yuki Tanaka,yuki.tanaka67@example.com,,BR,BRASILIA,consumer,22.07.2021,NULL
+C-1497,Priya Lopez,priya.lopez33@testmail.org,,Japan,Tokyo,CORPORATE,2023-04-20,silver
+c-2306,Thabo Wang,thabo.wang24@mail.com,+1-555-3812,gb,manchester,Consumer,2021/09/29,Silver
+C-2104,Jennifer Garcia,jennifer.garcia85@example.com,,us,New York,CONSUMER,03/09/2022,silver
+C2179,James Garcia,james.garcia35@mail.com,(555) 996-7542,south africa,cape town,corporate,2024-10-31,silver
+C-1324,Robert Brown,robert.brown22@testmail.org,5558964404,BR,rio de janeiro,consumer,2021-01-09,Platinum
+C-1336,Sofia Hernandez,sofia.hernandez37@testmail.org,(555) 803-4868,Canada,montreal,Corporate,2021-11-25,
+c-1628,Joseph Rodriguez,joseph.rodriguez60@testmail.org,5553209678,FR,MARSEILLE,Home-Office,2024/04/24,Platinum
+c-1919,Jennifer Martinez,jennifer.martinez95@mail.com,unknown,Great Britain,London,home office,09/02/2024,bronze
+C-1559 ,Chen Hernandez,chen.hernandez5@example.com,+1-555-2679,GERMANY,HAMBURG,Corporate,12/15/2023,Bronze
+C2081,  James Rodriguez,james.rodriguez56@example.com,+1-555-2093,CANADA,Toronto,consumer,2022-01-15,silver
+C-2384,Jessica Miller,jessica.miller75@testmail.org,+1-555-1195,DE,Cologne,home office,2023-09-15,gold
+C-1676 , Richard Tanaka ,richard.tanaka87@testmail.org,+1-555-8250,AUS,melbourne,HOME OFFICE,2021-05-06,bronze
+C-1446 ,Charles Rodriguez,charles.rodriguez30@mail.com,+1-555-2424,Brazil,Sao Paulo,consumer,2024-07-25,Gold
+C-2216 ,SARAH LOPEZ  ,SARAH.LOPEZ57@MAIL.COM,unknown,Australia,melbourne,Consumer,2021-07-10,Platinum
+C-2251,Jessica Okafor,jessica.okafor86@example.com,,India,Mumbai,CORPORATE,n/a,bronze
+C-2025,James Garcia,james.garcia88@testmail.org,(555) 467-6387,GERMANY,Berlin,Consumer,2021-10-31,Gold
+C1545,Jessica Dube,jessica.dube89@example.com,unknown,RSA,Johannesburg,home office,2023-07-01,Platinum
+c-2069, William Lopez ,william.lopez32@mail.com,5556559713,Germany,Berlin,Corporate,2021-05-18,Bronze
+C-2397 ,Thabo Nkosi,thabo.nkosi90@example.com,,BR,BRASILIA,home office,05/31/2022,Gold
+C2299,Michael Anderson,michael.anderson65@example.com,unknown,CANADA,Toronto,Corporate,2021-07-01,bronze
+C-1024 ,David Dube,david.dube97@mail.com,(555) 536-9976,AU,Perth,Corporate,2024-06-08,NULL
+c-1027,Ahmed Ivanov,ahmed.ivanov76@testmail.org,,GERMANY,Berlin,CORPORATE,2024-09-19,Platinum
+C-2326 ,Jennifer Martinez,JENNIFER.MARTINEZ97@EXAMPLE.COM,unknown,RSA,Johannesburg,Consumer,2023-08-23,Bronze
+C1863,Yuki Nkosi,yuki.nkosi76@mail.com,unknown,INDIA,Mumbai,home office,2022-10-05,Platinum
+C1673,Yuki Hernandez,yuki.hernandez53@testmail.org,,IN,BANGALORE,home office,2022-12-02,gold
+C-2007,John Novak,john.novak42@testmail.org,5557871859,United Kingdom,LEEDS,Consumer,24/02/2022,Bronze
+C-1530 ,John Hernandez,john.hernandez18@example.com,,United States,Seattle,Consumer,2024-01-26,Platinum
+C-1271,Ahmed Novak,ahmed.novak3@testmail.org,5554230379,ZA,DURBAN,consumer,2022-10-02,bronze
+C1637,Kwame Anderson  ,kwame.anderson63@example.com,+1-555-9109,india ,Chennai,Home Office,n/a,bronze
+c-1812,Jennifer Lopez,jennifer.lopez62@example.com,,Australia,Sydney,home office,10/01/2024,Platinum
+C1374,Sofia Johnson,sofia.johnson63@example.com,,DE,HAMBURG,CORPORATE,08/09/2021,Silver
+c-1378,karen  anderson,karen.anderson24@example.com,(555) 499-2617,DE,HAMBURG,consumer,2021-04-30,silver
+C-1943 ,Sofia Jackson,sofia.jackson56@mail.com,5558552077,Germany,Cologne,Home Office,2023-04-02,Bronze
+C-1233 ,  Nina Rodriguez,nina.rodriguez69#example.com,(555) 204-5622,JAPAN,Tokyo,CONSUMER,,silver
+C-1223,,amara.tanaka75@example.com,unknown,australia,melbourne,Home-Office,2022-10-29,Platinum
+C1496,Barbara Miller  ,barbara.miller76@mail.com,,india ,BANGALORE,Home-Office,2021-12-06,silver
+C-1956,Jessica Novak,jessica.novak11@example.com,(555) 935-8989,South Africa,cape town,CONSUMER,n/a,NULL
+C-1304 ,John Johnson,john.johnson51@mail.com,unknown,Canada,Calgary,CONSUMER,2021-07-20,bronze
+C-1681 ,Mary Wilson,,(555) 949-5549,England,Bristol ,CONSUMER,11/21/2021,gold
+C2391,Ahmed Taylor,ahmed.taylor73@mail.com,unknown,AUS,Perth,consumer,2021-10-23,silver
+C1206,Jennifer Wilson,jennifer.wilson79@testmail.org,(555) 243-8310,BR,BRASILIA,CORPORATE,n/a,
+C-1121 ,Nina Hernandez,nina.hernandez18@mail.com,,ZA,DURBAN,home office,"Oct 19, 2022",gold
+c-1338,JENNIFER WILSON,JENNIFER.WILSON16@TESTMAIL.ORG,(555) 357-9133,RSA,Johannesburg,CORPORATE,09/22/2024,Platinum
+C-1550 , Charles Hernandez ,charles.hernandez95@testmail.org,+1-555-8053,CA,VANCOUVER,corporate,2022-03-08,Silver
+C-1174 ,Charles Brown,charles.brown98@example.com,5554728795,GERMANY,HAMBURG,CORPORATE,10/24/2024,
+C-2220,Yuki Davis,yuki.davis56@mail.com,,brasil,Sao Paulo,CONSUMER,,bronze
+c-1109,jennifer  jackson,jennifer.jackson78@testmail.org,(555) 292-4555,ZA,DURBAN,Consumer,2021-03-22,bronze
+C-1473, Elizabeth Johnson ,elizabeth.johnson51@mail.com,5559420022,gb,manchester,CONSUMER,2024-10-24,Platinum
+c-2228,Chen Anderson  ,chen.anderson20@testmail.org,(555) 122-1656,BRAZIL,rio de janeiro,Corporate,01/10/2022,Silver
+C1845,Jennifer Johnson,jennifer.johnson39@example.com,+1-555-3866,RSA,Pretoria,HOME OFFICE,04/01/2023,
+C-1453,Elizabeth Lopez,elizabeth.lopez44@mail.com,5555856444,DE,Berlin,Corporate,07-May-2024,Silver
+C-1068,Yuki Taylor,yuki.taylor42@testmail.org,+1-555-9214,U.K.,London,CONSUMER,n/a,
+C-1315 ,Priya Martinez  ,priya.martinez57@testmail.org,,south africa,Johannesburg,corporate,2023/05/02,gold
+C-2217 ,William Patel,william.patel64@example.com,(555) 644-5620,JP,KYOTO,corporate,24-Oct-2022,Gold
+C-1536 ,Jessica Tanaka,jessica.tanaka64@example.com,+1-555-5554,United States,CHICAGO,Home Office,2022/07/08,Platinum
+c-1750,Robert Williams,,5558571416,India,Chennai,home office,2021-05-16,bronze
+C-1258,John Moore,john.moore32#example.com,unknown,Brazil,Sao Paulo,Home Office,"Nov 29, 2023",Gold
+C-1284,Jennifer Jones,jennifer.jones36@mail.com,unknown,AUS,Perth,CONSUMER,11-Jun-2022,
+C-1549,Jennifer Jones,jennifer.jones49@mail.com,(555) 620-5576,germany,Cologne,Home-Office,18/06/2023,NULL
+C-2360,Nina Jackson, nina.jackson73@example.com ,,US,CHICAGO,CONSUMER,03/12/2024,Gold
+C-1783,Charles Miller,charles.miller36@mail.com,+1-555-9689,germany,munich,HOME OFFICE,"Nov 17, 2023",Gold
+C-1831 ,Ahmed Silva,ahmed.silva42@example.com,+1-555-9502,France,lyon,Home Office,01-Apr-2024,Bronze
+C-1344 ,Richard Williams,richard.williams74@example.com,,INDIA,BANGALORE,CONSUMER,n/a,Platinum
+C-1590 ,Sarah Lopez,sarah.lopez94@testmail.org,5556479245,Canada,montreal,consumer,11.03.2024,bronze
+C-1262 ,James Okafor,james.okafor53@mail.com,unknown,AUS,Sydney,Consumer,2021-06-12,Bronze
+C-1851 ,Thomas Garcia,thomas.garcia28@mail.com,+1-555-9447,United Kingdom,Bristol ,CONSUMER,04/15/2021,Gold
+C1979,Amara Davis,,5558466730,SOUTH AFRICA,cape town,Home Office,03.09.2022,Gold
+C-1468,Charles Lopez,charles.lopez34@testmail.org,5553459356,INDIA,Chennai,home office,2021-06-06,Platinum
+C-1990 ,Elizabeth Patel,elizabeth.patel83@testmail.org,unknown,fr,lyon,corporate,"May 20, 2022",Silver
+c-1726,Thabo Anderson,thabo.anderson92@example.com,+1-555-2663,india ,BANGALORE,CONSUMER,2021-05-18,Bronze
+C1196,Robert Dube,robert.dube65@example.com,5552542590,south africa,cape town,CORPORATE,2023-05-02,NULL
+C-1859,  Robert Anderson,robert.anderson28@example.com,,Australia,melbourne,Home Office,2024-04-16,silver
+c-1135,Kwame Jackson,kwame.jackson88@example.com,+1-555-2631,INDIA,Chennai,Home Office,04/05/2021,Silver
+C2232,William Rodriguez,,unknown,GERMANY,Cologne,HOME OFFICE,2024/07/04,Silver
+C-1020 ,Michael Okafor,michael.okafor66@example.com,+1-555-4114,us,Seattle,Corporate,2023-02-28,gold
+C1588,James Hernandez,james.hernandez59@mail.com,,DE,HAMBURG,Home-Office,2021-04-10,gold
+C2163,Mary Patel,mary.patel13@example.com,unknown,UK,London,home office,,Platinum
+C-1103 ,Lerato Williams,lerato.williams59@testmail.org,,fr,Paris,Home-Office,2021-04-29,bronze
+C-1063,Priya Anderson,priya.anderson86@mail.com,(555) 504-1897,U.K.,manchester,corporate,2021-04-04,
+C-2284,Charles Lopez,charles.lopez41@example.com,unknown,AUS,Perth,Consumer,22-Jan-2021,Gold
+C-1104,Patricia Ivanov,patricia.ivanov24@example.com,,BRAZIL,Sao Paulo,HOME OFFICE,2024/08/06,bronze
+c-1858,,sarah.jackson29@mail.com,unknown,Canada,Calgary,corporate,2023-12-31,NULL
+C-2191 ,Susan Jackson,susan.jackson71@mail.com,,RSA,cape town,CORPORATE,2022-05-27,
+C-1965 ,Elizabeth Smith,elizabeth.smith19@testmail.org,(555) 769-7043,RSA,DURBAN,CORPORATE,02.10.2021,Platinum
+C-1601 ,  Mary Taylor,mary.taylor93@example.com,,United Kingdom,London,corporate,01/15/2023,bronze
+c-1257,  Sofia Davis,sofia.davis57@testmail.org,,india ,Mumbai,Home Office,2023-10-01,NULL
+C-1608 ,Robert Miller  ,robert.miller70@testmail.org,+1-555-8982,SOUTH AFRICA,cape town,Home-Office,17.03.2022,Gold
+c-2313, Barbara Martinez ,barbara.martinez18@testmail.org,(555) 121-8368,IN,Mumbai,CORPORATE,07-Nov-2022,NULL
+C1039,Linda Taylor,linda.taylor64@mail.com,+1-555-1653,Australia,melbourne,Home-Office,2021-06-14,Gold
+C-2326 ,Jennifer Martinez,JENNIFER.MARTINEZ97@EXAMPLE.COM,unknown,RSA,Johannesburg,Consumer,2023-08-23,Bronze
+C-2094 ,John Wilson,john.wilson88@example.com,+1-555-9252,japan,KYOTO,corporate,2023-11-21,bronze
+C-1554 ,Barbara Haddad,barbara.haddad67@testmail.org,unknown,AUS,melbourne,corporate,03/15/2022,silver
+c-1464,Richard Williams,richard.williams52@example.com,,JAPAN,Tokyo,Consumer,12/15/2023,Bronze
+c-1097,  Patricia Wang,patricia.wang92@mail.com,,FR,lyon,corporate,07/25/2021,bronze
+C2171,Joseph Garcia,joseph.garcia9@testmail.org,,France,Nice,corporate,2022-12-12,
+c-2257,John Garcia,JOHN.GARCIA70@EXAMPLE.COM,+1-555-3944,brasil,BRASILIA,home office,2024-05-14,Platinum
+C-1321 ,Linda Anderson  ,linda.anderson3@mail.com,,brasil,Sao Paulo,Consumer,2022-12-15,Silver
+c-1089,Amara Miller,amara.miller40@mail.com,(555) 502-9281,south africa,DURBAN,corporate,2021/02/17,
+C2327,Chen Wilson  ,chen.wilson93@mail.com,5558091166,CANADA,VANCOUVER,Corporate,2022-12-05,Platinum
+C-2386 ,Omar Taylor,OMAR.TAYLOR50@EXAMPLE.COM,(555) 417-6318,Australia,Perth,Consumer,2022-07-28,Platinum
+C2062,Chen Brown,chen.brown30@example.com,(555) 206-7960,Deutschland,munich,CONSUMER,07.02.2023,NULL
+C1457,Kwame Lopez,kwame.lopez31@testmail.org,+1-555-4441,GERMANY,Berlin,Corporate,2022-07-20,bronze
+C1630,Sarah Patel,sarah.patel63@testmail.org,5559708598,United Kingdom,LEEDS,Consumer,2023-07-24,silver
+C-1465,Jessica Silva,jessica.silva2@example.com,(555) 973-2392,DE,Cologne,corporate,2024-01-16,Bronze
+C-1832,Richard Garcia,richard.garcia78@testmail.org,5558354627,BR,BRASILIA,CORPORATE,2023-08-12,silver
+C-1692 ,,joseph.nkosi75@mail.com,unknown,France,MARSEILLE,CORPORATE,2023-11-09,silver
+C-1226,Thomas Lopez,thomas.lopez78@example.com,5556957741,RSA,Pretoria,home office,2024-03-27,Gold
+C-1976,Barbara Taylor,barbara.taylor95@testmail.org,+1-555-7652,South Africa,Pretoria,CORPORATE,2021-02-10,NULL
+c-1742,  Jessica Taylor,jessica.taylor16#example.com,+1-555-2764,fr,MARSEILLE,Home-Office,30/10/2021,Platinum
+C-1771,William Lopez,william.lopez14@example.com,+1-555-4469,US,los angeles,CONSUMER,19/11/2021,NULL
+c-2237,Thomas Silva,thomas.silva58@testmail.org,unknown,canada,Calgary,consumer,2024-03-26,gold
+c-1338,Jennifer Wilson,jennifer.wilson16@testmail.org,(555) 357-9133,RSA,Johannesburg,CORPORATE,09/22/2024,Platinum
+c-2015,James Rodriguez  ,james.rodriguez80@example.com,,India,Chennai,home office,,NULL
+C2063,Michael Novak,michael.novak10@example.com,,U.S.,New York,consumer,2023-05-15,Bronze
+c-1948,Sarah Brown,sarah.brown98@testmail.org,,Japan,Nagoya,HOME OFFICE,2023-07-02,Platinum
+c-2276,Priya Hernandez,priya.hernandez54@example.com,,south africa,cape town,Home Office,"Aug 29, 2023",bronze
+C-1624 ,  David Tanaka,david.tanaka95@testmail.org,,GERMANY,munich,CONSUMER,"Aug 24, 2022",Silver
+c-1702,James Rodriguez,james.rodriguez63@example.com,,UK,LEEDS,consumer,10/29/2022,Silver
+C2290,Thomas Dube,thomas.dube61@example.com,+1-555-7478,JP,Nagoya,consumer,2024-06-17,bronze
+c-1405,Charles Miller,charles.miller48@testmail.org,(555) 434-7731,Canada,montreal,home office,2021-01-23,silver
+C1627,Amara Wang, amara.wang64@example.com ,(555) 228-4593,GERMANY,munich,consumer,2024-03-15,bronze
+C2302,Amara Silva,AMARA.SILVA77@EXAMPLE.COM,,DE,munich,consumer,13.01.2022,silver
+c-1392,Elizabeth Johnson,elizabeth.johnson55@mail.com,5552147624,BR,BRASILIA,home office,2022-02-05,gold
+c-1609,Sarah Thomas,sarah.thomas83@mail.com,unknown,CA,Calgary,CONSUMER,2022-06-26,NULL
+C1529,yuki  tanaka,yuki.tanaka37@example.com,5559389396,india ,Mumbai,consumer,31.12.2023,Gold
+C1352,  Thabo Taylor,thabo.taylor84@testmail.org,+1-555-6323,australia,BRISBANE,consumer,07/17/2023,bronze
+c-1984,,priya.anderson58@mail.com,5551770481,BRAZIL,BRASILIA,Home-Office,"Jan 27, 2021",gold
+C-1945,Amara Miller,amara.miller23@mail.com,,FR,lyon,Corporate,2022/12/18,Gold
+C-1245,Elizabeth Brown  ,elizabeth.brown75@example.com,unknown,BRAZIL,BRASILIA,consumer,"Apr 23, 2022",Silver
+C1890,Kwame Anderson,kwame.anderson18@mail.com,5556504576,France,Paris,HOME OFFICE,2023/08/21,NULL
+C-2323,Michael Jackson  ,michael.jackson57@testmail.org,(555) 588-1783,France,Nice,CORPORATE,2023/05/14,Silver
+c-1483,  Thomas Patel,thomas.patel39@testmail.org,(555) 637-4507,India,Mumbai,Home Office,14-Jul-2023,Silver
+c-1921,Patricia Lopez,patricia.lopez5@testmail.org,,SOUTH AFRICA,Johannesburg,corporate,09/05/2022,Platinum
+C1685,LERATO  TAYLOR,LERATO.TAYLOR25@MAIL.COM,(555) 968-1967,UK,London,Home-Office,2021-10-21,Gold
+C-1963 ,Charles Martinez,charles.martinez67@mail.com,+1-555-6416,INDIA,Mumbai,Home-Office,08-Nov-2023,gold
+C-2178 ,Priya Haddad,priya.haddad98@example.com,5557302010,United Kingdom,LEEDS,Consumer,2024/08/02,NULL
+C-2338,Richard Davis,richard.davis7@example.com,5551987944,U.K.,London,HOME OFFICE,19-Oct-2022,Bronze
+C-1616 ,Barbara Hernandez,barbara.hernandez91@mail.com,,FR,Nice,HOME OFFICE,07.06.2022,gold
+C-1365,Lerato Haddad,lerato.haddad16@example.com,,brasil,rio de janeiro,consumer,19-Jun-2023,Platinum
+c-1144,Patricia Thomas,patricia.thomas74@testmail.org,+1-555-4742,South Africa,cape town,CORPORATE,2021-08-25,Bronze
+C-1995,Patricia Brown,patricia.brown36@mail.com,,BR,BRASILIA,Home-Office,14.10.2023,silver
